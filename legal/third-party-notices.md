@@ -45,7 +45,7 @@ Gemma is provided under and subject to the Gemma Terms of Use found at ai.google
 | cloud_firestore_web | 5.7.3 | BSD-3-Clause | dependency |
 | code_assets | 2.1.0 | BSD-3-Clause | dependency |
 | collection | 1.19.1 | BSD-3-Clause | dependency |
-| crypto | 3.0.7 | BSD-3-Clause | dependency |
+| crypto | 3.0.8 | BSD-3-Clause | app |
 | device_info_plus | 13.3.0 | BSD-3-Clause | app |
 | device_info_plus_platform_interface | 8.1.0 | BSD-3-Clause | dependency |
 | dinja | 1.0.0 | MIT | dependency |
@@ -147,6 +147,14 @@ Gemma is provided under and subject to the Gemma Terms of Use found at ai.google
 | term_glyph | 1.2.2 | BSD-3-Clause | dependency |
 | test_api | 0.7.12 | BSD-3-Clause | dependency |
 | typed_data | 1.4.0 | BSD-3-Clause | dependency |
+| url_launcher | 6.3.3 | BSD-3-Clause | app |
+| url_launcher_android | 6.3.33 | BSD-3-Clause | dependency |
+| url_launcher_ios | 6.4.2 | BSD-3-Clause | dependency |
+| url_launcher_linux | 3.2.3 | BSD-3-Clause | dependency |
+| url_launcher_macos | 3.2.6 | BSD-3-Clause | dependency |
+| url_launcher_platform_interface | 2.3.2 | BSD-3-Clause | dependency |
+| url_launcher_web | 2.4.3 | BSD-3-Clause | dependency |
+| url_launcher_windows | 3.1.6 | BSD-3-Clause | dependency |
 | uuid | 4.6.0 | MIT | dependency |
 | vector_math | 2.4.3 | BSD-3-Clause | dependency |
 | vm_service | 15.3.0 | BSD-3-Clause | dependency |
@@ -160,11 +168,11 @@ Gemma is provided under and subject to the Gemma Terms of Use found at ai.google
 
 | Requirement |
 |---|
-| fastapi==0.115.6 |
-| uvicorn[standard]==0.32.1 |
-| python-dotenv==1.0.1 |
-| python-multipart==0.0.20 |
-| PyJWT==2.10.1 |
-| cryptography>=43,<47 |
+| fastapi==0.162.0 |
+| uvicorn[standard]==0.54.0 |
+| python-dotenv==1.2.4 |
+| python-multipart==0.0.32 |
+| PyJWT==2.15.1 |
+| cryptography>=50.0.2,<51 |
 
 Python packages are installed by the server operator from PyPI under their own licences (FastAPI MIT, Uvicorn BSD-3-Clause, python-dotenv BSD-3-Clause, python-multipart Apache-2.0, PyJWT MIT, cryptography Apache-2.0 or BSD-3-Clause, plus their own dependencies).

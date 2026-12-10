@@ -22,7 +22,6 @@ class ExerciseSession {
   final List<Exercise> _queue;
   final List<ExerciseResult> _results = [];
   var _index = 0;
-  var _retriesStarted = false;
   late final int _firstPassLength = _queue.length;
 
   /// Exercises still to ask plus those already asked, including any retries
@@ -54,10 +53,7 @@ class ExerciseSession {
     var result = _evaluator.evaluate(current, response);
     if (isRetry) result = result.asRetry();
     _results.add(result);
-    if (retryMissed && !result.isCorrect && !isRetry) {
-      _queue.add(current);
-      _retriesStarted = true;
-    }
+    if (retryMissed && !result.isCorrect && !isRetry) _queue.add(current);
     return result;
   }
 
@@ -65,7 +61,4 @@ class ExerciseSession {
     if (checked == null) throw StateError('Check the answer before advancing.');
     _index++;
   }
-
-  /// True once at least one miss has been queued for a retry.
-  bool get hasRetries => _retriesStarted;
 }

@@ -3,7 +3,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:sprichst/app/app_controller.dart';
 import 'package:sprichst/data/ai/hybrid_ai_repository.dart';
-import 'package:sprichst/data/ai/mock_ai_repository.dart';
+import 'support/mock_ai_repository.dart';
 import 'package:sprichst/data/on_device/on_device_ai_repository.dart';
 import 'package:sprichst/domain/models/learning_models.dart';
 import 'package:sprichst/domain/repositories/ai_exceptions.dart';

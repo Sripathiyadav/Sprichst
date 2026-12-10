@@ -13,9 +13,6 @@ abstract final class Breakpoints {
   /// Page content narrower than this stacks the heading and its trailing widget.
   static const narrowContent = 480.0;
 
-  /// Below this width a page heading stacks its trailing widget underneath.
-  static const stackTrailing = 360.0;
-
   /// Content at least this wide fits two compact stat tiles side by side.
   static const twoStatTiles = 340.0;
 

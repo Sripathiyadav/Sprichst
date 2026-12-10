@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:sprichst/app/app_controller.dart';
 import 'package:sprichst/core/services/review_scheduler.dart';
-import 'package:sprichst/data/ai/mock_ai_repository.dart';
+import 'support/mock_ai_repository.dart';
 import 'package:sprichst/data/profile_codec.dart';
 import 'package:sprichst/domain/learning/adaptive_planner.dart';
 import 'package:sprichst/domain/learning/exercise_evaluator.dart';

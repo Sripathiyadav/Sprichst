@@ -1,5 +1,5 @@
-import '../../domain/models/learning_models.dart';
-import '../../domain/repositories/learning_repository.dart';
+import 'package:sprichst/domain/models/learning_models.dart';
+import 'package:sprichst/domain/repositories/learning_repository.dart';
 
 class MockAIRepository implements AIRepository {
   @override

@@ -14,7 +14,6 @@ abstract final class AppMotion {
   static Duration standard(BuildContext context) => _d(context, 200);
   static Duration emphasis(BuildContext context) => _d(context, 320);
   static const curve = Curves.easeOutCubic;
-  static const exitCurve = Curves.easeInCubic;
 
   static Duration _d(BuildContext context, int ms) =>
       MediaQuery.disableAnimationsOf(context)

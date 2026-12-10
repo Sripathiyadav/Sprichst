@@ -28,6 +28,8 @@
 <ul>
 <li>No secret keys of ours in the app. The Firebase web configuration is an identifier, not a secret; access is controlled by sign-in and the database rules below. If you add your own AI provider key, it is kept in your device's secure storage, shown only masked, never logged, never synced and never part of your profile. Anyone who can unlock your device could use it, so you can remove it in the app and revoke it in your provider's console any time.</li>
 <li>Inputs are cleaned and size-limited before they leave the device (control and invisible formatting characters removed; length caps for names, messages and learning context).</li>
+<li>Models and voices you download for the on-device coach are checked against a published SHA-256 checksum before they are used; a file that does not match is deleted.</li>
+<li>On Android the app's data is kept out of cloud backup and device-to-device transfer.</li>
 <li>No third-party scripts, fonts, analytics or session replay; a Content-Security-Policy restricts what the web app may load and contact.</li>
 <li>The web app is served with HSTS, no-sniff, frame denial, strict referrer and permissions policies.</li>
 </ul>

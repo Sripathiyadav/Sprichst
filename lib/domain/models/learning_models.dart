@@ -251,8 +251,6 @@ class Exercise {
           3,
       };
 
-  bool get isExamStyle => examPart != null;
-
   List<String> get acceptedAnswers => [answer, ...alternatives];
 }
 

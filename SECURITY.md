@@ -12,6 +12,8 @@ Please report security problems privately to **sripathiyadav66@gmail.com** (or t
 | Row-level security: users read and write only their own data; strict schema on every write; deny by default | `firebase/firestore.rules`, `firebase/storage.rules`; `cd firebase && npm test` runs them in the Firestore emulator, including the exact document the app writes |
 | Validate inputs on both sides | `lib/shared/input_rules.dart` (client), `ai-server/app/security.py` and pydantic models (server); `test/input_validation_test.dart`, `ai-server/tests/test_security.py` |
 | No raw SQL | There is no SQL database. `ai-server/tests/test_no_raw_sql.py` and `test/security_audit_test.dart` fail on SQL drivers or string-built queries |
+| Downloaded models are pinned: an exact commit and a SHA-256 per file, verified before use | `lib/data/on_device/model_catalogue.dart`, `on_device_runtime_io.dart`; `test/on_device_ai_test.dart` |
+| No app data in Android backup or device transfer | `android/app/src/main/AndroidManifest.xml`, `res/xml/data_extraction_rules.xml` |
 | No tracking, analytics, session replay or third-party fonts / CDNs | `test/privacy_audit_test.dart` |
 | Authenticated, rate-limited AI server | `AUTH_REQUIRED=1`, `RATE_LIMIT_PER_MINUTE`; see `docs/SETUP.md` |
 

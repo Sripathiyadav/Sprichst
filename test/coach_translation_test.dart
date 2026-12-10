@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:sprichst/app/app_controller.dart';
-import 'package:sprichst/data/ai/mock_ai_repository.dart';
+import 'support/mock_ai_repository.dart';
 import 'package:sprichst/domain/models/learning_models.dart';
 
 import 'support/fakes.dart';

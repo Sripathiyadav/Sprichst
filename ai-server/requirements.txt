@@ -1,7 +1,7 @@
-fastapi==0.115.6
-uvicorn[standard]==0.32.1
-python-dotenv==1.0.1
-python-multipart==0.0.20
+fastapi==0.162.0
+uvicorn[standard]==0.54.0
+python-dotenv==1.2.4
+python-multipart==0.0.32
 # Verifies Firebase ID tokens when AUTH_REQUIRED=1 (see app/security.py).
-PyJWT==2.10.1
-cryptography>=43,<47
+PyJWT==2.15.1
+cryptography>=50.0.2,<51

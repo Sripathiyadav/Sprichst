@@ -3,7 +3,7 @@ import 'dart:typed_data';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:sprichst/data/ai/hybrid_ai_repository.dart';
-import 'package:sprichst/data/ai/mock_ai_repository.dart';
+import 'support/mock_ai_repository.dart';
 import 'package:sprichst/data/on_device/model_catalogue.dart';
 import 'package:sprichst/data/on_device/model_manager.dart';
 import 'package:sprichst/data/on_device/on_device_ai_repository.dart';
@@ -35,6 +35,20 @@ void main() {
       final big = tutorModels.last;
       expect(fitFor(big, 3800, recommendedTutor(3800)), ModelFit.tight);
       expect(fitFor(big, 7680, recommendedTutor(7680)), ModelFit.recommended);
+    });
+
+    test('every download is pinned to a checksum, and to a commit on HF', () {
+      final all = [
+        ...tutorModels,
+        ...speechRecognitionModels,
+        ...voiceModels.values
+      ];
+      for (final file in all.expand((m) => m.files)) {
+        expect(file.sha256, matches(RegExp(r'^[0-9a-f]{64}$')),
+            reason: file.url);
+        expect(file.url, startsWith('https://'));
+        expect(file.url, isNot(contains('/resolve/main/')));
+      }
     });
 
     test('every voice in the picker can be downloaded', () {

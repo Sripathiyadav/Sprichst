@@ -13,7 +13,7 @@ import 'package:sprichst/data/ai/cloud_ai_repository.dart';
 import 'package:sprichst/data/ai/cloud_ai_settings.dart';
 import 'package:sprichst/data/ai/cloud_providers.dart';
 import 'package:sprichst/data/ai/hybrid_ai_repository.dart';
-import 'package:sprichst/data/ai/mock_ai_repository.dart';
+import 'support/mock_ai_repository.dart';
 import 'package:sprichst/data/on_device/model_manager.dart';
 import 'package:sprichst/data/on_device/on_device_ai_repository.dart';
 import 'package:sprichst/domain/models/learning_models.dart';

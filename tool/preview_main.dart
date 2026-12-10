@@ -15,7 +15,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:sprichst/app/app.dart';
 import 'package:sprichst/app/app_controller.dart';
-import 'package:sprichst/data/ai/mock_ai_repository.dart';
+import '../test/support/mock_ai_repository.dart';
 import 'package:sprichst/data/local/local_learning_repository.dart';
 import 'package:sprichst/domain/learning/achievements.dart';
 import 'package:sprichst/domain/learning/exercise_evaluator.dart';

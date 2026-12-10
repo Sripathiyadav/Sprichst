@@ -10,7 +10,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:sprichst/app/app.dart';
 import 'package:sprichst/app/app_controller.dart';
 import 'package:sprichst/data/ai/cloud_ai_settings.dart';
-import 'package:sprichst/data/ai/mock_ai_repository.dart';
+import 'mock_ai_repository.dart';
 import 'package:sprichst/data/curriculum_parser.dart';
 import 'package:sprichst/domain/learning/study_time.dart';
 import 'package:sprichst/domain/models/dialogue_models.dart';

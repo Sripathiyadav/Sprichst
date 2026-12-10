@@ -5,7 +5,7 @@ import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
 import 'package:sprichst/app/app_controller.dart';
 import 'package:sprichst/data/ai/http_ai_repository.dart';
-import 'package:sprichst/data/ai/mock_ai_repository.dart';
+import 'support/mock_ai_repository.dart';
 import 'package:sprichst/data/on_device/on_device_ai_repository.dart';
 import 'package:sprichst/domain/learning/conversation_guard.dart';
 import 'package:sprichst/domain/models/learning_models.dart';

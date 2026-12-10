@@ -4,6 +4,7 @@ import 'dart:isolate';
 import 'dart:typed_data';
 
 import 'package:archive/archive_io.dart';
+import 'package:crypto/crypto.dart';
 import 'package:device_info_plus/device_info_plus.dart';
 import 'package:http/http.dart' as http;
 import 'package:llamadart/llamadart.dart';
@@ -99,7 +100,15 @@ class IoOnDeviceRuntime implements OnDeviceRuntime {
       final before = done;
       await _fetch(file, File('${target.path}.part'),
           onProgress: (n) => onProgress(before + n), cancel: cancel);
-      await File('${target.path}.part').rename(target.path);
+      final part = File('${target.path}.part');
+      // Only a file that matches its published checksum is kept and loaded.
+      final digest = await _sha256Of(part.path);
+      if (digest != file.sha256) {
+        await part.delete();
+        throw const HttpException(
+            'The download did not match the expected file, so it was removed. Please try again.');
+      }
+      await part.rename(target.path);
       done += file.bytes;
       if (file.archive) {
         await _unpack(target.path, dir.path);
@@ -135,6 +144,10 @@ class IoOnDeviceRuntime implements OnDeviceRuntime {
       await folder.delete(recursive: true);
     }
   }
+
+  // Its own method so the isolate's closure carries only the path.
+  Future<String> _sha256Of(String path) => Isolate.run(
+      () async => (await sha256.bind(File(path).openRead()).first).toString());
 
   /// Streams [file] into [part], resuming from what is already there.
   Future<void> _fetch(
