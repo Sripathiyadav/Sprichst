@@ -33,17 +33,17 @@ Gemma is provided under and subject to the Gemma Terms of Use found at ai.google
 | Package | Version | Licence | Used for |
 |---|---|---|---|
 | _flutterfire_internals | 1.3.77 | BSD-3-Clause | dependency |
-| archive | 4.5.1 | BSD-2-Clause | app |
+| archive | 4.7.1 | BSD-3-Clause | app |
 | args | 2.7.0 | BSD-3-Clause | dependency |
 | async | 2.13.1 | BSD-3-Clause | dependency |
 | audio_session | 0.2.4 | MIT | dependency |
 | boolean_selector | 2.1.2 | BSD-3-Clause | dependency |
 | characters | 1.4.1 | BSD-3-Clause | dependency |
 | clock | 1.1.3 | Apache-2.0 | dependency |
-| cloud_firestore | 6.10.0 | BSD-3-Clause | app |
+| cloud_firestore | 6.10.2 | BSD-3-Clause | app |
 | cloud_firestore_platform_interface | 8.0.7 | BSD-3-Clause | dependency |
 | cloud_firestore_web | 5.7.3 | BSD-3-Clause | dependency |
-| code_assets | 2.1.0 | BSD-3-Clause | dependency |
+| code_assets | 1.2.1 | BSD-3-Clause | dependency |
 | collection | 1.19.1 | BSD-3-Clause | dependency |
 | crypto | 3.0.8 | BSD-3-Clause | app |
 | device_info_plus | 13.3.0 | BSD-3-Clause | app |
@@ -53,11 +53,11 @@ Gemma is provided under and subject to the Gemma Terms of Use found at ai.google
 | ffi | 2.2.0 | BSD-3-Clause | dependency |
 | ffi_leak_tracker | 0.1.2 | BSD-3-Clause | dependency |
 | file | 7.0.1 | BSD-3-Clause | dependency |
-| firebase_auth | 6.7.0 | BSD-3-Clause | app |
+| firebase_auth | 6.7.1 | BSD-3-Clause | app |
 | firebase_auth_platform_interface | 9.1.0 | BSD-3-Clause | dependency |
 | firebase_auth_web | 6.3.0 | BSD-3-Clause | dependency |
-| firebase_core | 4.15.0 | BSD-3-Clause | app |
-| firebase_core_platform_interface | 8.1.1 | BSD-3-Clause | dependency |
+| firebase_core | 4.15.2 | BSD-3-Clause | app |
+| firebase_core_platform_interface | 8.2.0 | BSD-3-Clause | dependency |
 | firebase_core_web | 3.12.0 | BSD-3-Clause | dependency |
 | fixnum | 1.1.1 | BSD-3-Clause | dependency |
 | flutter | 0.0.0 | BSD-3-Clause (Flutter SDK) | app |
@@ -72,15 +72,15 @@ Gemma is provided under and subject to the Gemma Terms of Use found at ai.google
 | flutter_test | 0.0.0 | BSD-3-Clause (Flutter SDK) | tests and tools |
 | flutter_web_plugins | 0.0.0 | BSD-3-Clause (Flutter SDK) | dependency |
 | google_sign_in | 7.2.0 | BSD-3-Clause | app |
-| google_sign_in_android | 7.2.17 | BSD-3-Clause | dependency |
-| google_sign_in_ios | 6.3.6 | BSD-3-Clause | dependency |
+| google_sign_in_android | 7.2.20 | BSD-3-Clause | dependency |
+| google_sign_in_ios | 6.4.0 | BSD-3-Clause | dependency |
 | google_sign_in_platform_interface | 3.1.0 | BSD-3-Clause | dependency |
 | google_sign_in_web | 1.1.3 | Project-owned stub | app |
-| hooks | 2.2.0 | BSD-3-Clause | dependency |
+| hooks | 2.0.2 | BSD-3-Clause | dependency |
 | http | 1.6.0 | BSD-3-Clause | app |
 | http_parser | 4.1.2 | BSD-3-Clause | dependency |
-| jni | 1.1.0 | BSD-3-Clause | dependency |
-| jni_flutter | 1.0.4+1 | BSD-3-Clause | dependency |
+| jni | 1.2.1 | BSD-3-Clause | dependency |
+| jni_flutter | 1.1.0 | BSD-3-Clause | dependency |
 | jni_util | 1.0.0 | BSD-3-Clause | dependency |
 | just_audio | 0.10.6 | Apache-2.0 (and MIT) | app |
 | just_audio_platform_interface | 4.6.0 | MIT | dependency |
@@ -92,11 +92,11 @@ Gemma is provided under and subject to the Gemma Terms of Use found at ai.google
 | llamadart | 0.8.24 | MIT | app |
 | llamadart_llama_cpp_flutter | 0.0.19 | MIT | app |
 | logging | 1.3.0 | BSD-3-Clause | dependency |
-| lottie | 3.6.1 | MIT | app |
+| lottie | 3.8.2 | MIT | app |
 | matcher | 0.12.20 | BSD-3-Clause | dependency |
 | material_color_utilities | 0.13.0 | Apache-2.0 | app |
-| meta | 1.19.0 | BSD-3-Clause | dependency |
-| objective_c | 9.6.2 | BSD-3-Clause | dependency |
+| meta | 1.18.3 | BSD-3-Clause | dependency |
+| objective_c | 9.5.0 | BSD-3-Clause | dependency |
 | package_config | 3.0.0 | BSD-3-Clause | dependency |
 | path | 1.9.1 | BSD-3-Clause | dependency |
 | path_provider | 2.1.6 | BSD-3-Clause | app |
@@ -107,21 +107,20 @@ Gemma is provided under and subject to the Gemma Terms of Use found at ai.google
 | path_provider_windows | 2.3.0 | BSD-3-Clause | dependency |
 | platform | 3.2.0 | BSD-3-Clause | dependency |
 | plugin_platform_interface | 2.1.8 | BSD-3-Clause | dependency |
-| posix | 6.5.2 | MIT | dependency |
+| posix | 6.5.4 | MIT | dependency |
 | pub_semver | 2.2.1 | BSD-3-Clause | dependency |
-| record | 7.1.2 | BSD-3-Clause | app |
-| record_android | 2.2.0 | BSD-3-Clause | dependency |
-| record_ios | 2.1.1 | BSD-3-Clause | dependency |
-| record_linux | 2.1.3 | BSD-3-Clause | dependency |
-| record_macos | 2.1.1 | BSD-3-Clause | dependency |
-| record_platform_interface | 2.1.0 | BSD-3-Clause | dependency |
-| record_use | 1.1.1 | BSD-3-Clause | dependency |
-| record_web | 2.1.3 | BSD-3-Clause | dependency |
-| record_windows | 2.3.0 | BSD-3-Clause | dependency |
+| record | 7.2.0 | BSD-3-Clause | app |
+| record_android | 2.3.0 | BSD-3-Clause | dependency |
+| record_darwin | 2.0.0 | BSD-3-Clause | dependency |
+| record_linux | 2.2.0 | BSD-3-Clause | dependency |
+| record_platform_interface | 2.2.0 | BSD-3-Clause | dependency |
+| record_use | 0.6.0 | BSD-3-Clause | dependency |
+| record_web | 2.2.0 | BSD-3-Clause | dependency |
+| record_windows | 2.4.0 | BSD-3-Clause | dependency |
 | riverpod | 2.6.1 | MIT | dependency |
 | rxdart | 0.28.0 | Apache-2.0 | dependency |
 | shared_preferences | 2.5.6 | BSD-3-Clause | app |
-| shared_preferences_android | 2.4.28 | BSD-3-Clause | dependency |
+| shared_preferences_android | 2.5.5 | BSD-3-Clause | dependency |
 | shared_preferences_foundation | 2.5.7 | BSD-3-Clause | dependency |
 | shared_preferences_linux | 2.4.1 | BSD-3-Clause | dependency |
 | shared_preferences_platform_interface | 2.4.2 | BSD-3-Clause | dependency |
@@ -143,22 +142,22 @@ Gemma is provided under and subject to the Gemma Terms of Use found at ai.google
 | state_notifier | 1.0.0 | MIT | dependency |
 | stream_channel | 2.1.4 | BSD-3-Clause | dependency |
 | string_scanner | 1.4.1 | BSD-3-Clause | dependency |
-| synchronized | 3.4.2 | MIT | dependency |
+| synchronized | 3.6.1+2 | MIT | dependency |
 | term_glyph | 1.2.2 | BSD-3-Clause | dependency |
 | test_api | 0.7.12 | BSD-3-Clause | dependency |
 | typed_data | 1.4.0 | BSD-3-Clause | dependency |
 | url_launcher | 6.3.3 | BSD-3-Clause | app |
-| url_launcher_android | 6.3.33 | BSD-3-Clause | dependency |
+| url_launcher_android | 6.3.35 | BSD-3-Clause | dependency |
 | url_launcher_ios | 6.4.2 | BSD-3-Clause | dependency |
 | url_launcher_linux | 3.2.3 | BSD-3-Clause | dependency |
 | url_launcher_macos | 3.2.6 | BSD-3-Clause | dependency |
 | url_launcher_platform_interface | 2.3.2 | BSD-3-Clause | dependency |
 | url_launcher_web | 2.4.3 | BSD-3-Clause | dependency |
-| url_launcher_windows | 3.1.6 | BSD-3-Clause | dependency |
-| uuid | 4.6.0 | MIT | dependency |
-| vector_math | 2.4.3 | BSD-3-Clause | dependency |
-| vm_service | 15.3.0 | BSD-3-Clause | dependency |
-| web | 1.1.1 | BSD-3-Clause | app |
+| url_launcher_windows | 3.1.7 | BSD-3-Clause | dependency |
+| uuid | 4.7.0 | MIT | dependency |
+| vector_math | 2.4.0 | BSD-3-Clause | dependency |
+| vm_service | 15.4.0 | BSD-3-Clause | dependency |
+| web | 1.1.2 | BSD-3-Clause | app |
 | win32 | 6.4.0 | BSD-3-Clause | dependency |
 | win32_registry | 3.0.3 | BSD-3-Clause | dependency |
 | xdg_directories | 1.1.0 | BSD-3-Clause | dependency |
