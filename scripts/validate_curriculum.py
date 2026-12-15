@@ -50,9 +50,10 @@ def check_exercise(lesson_id: str, exercise: dict) -> list[str]:
     if kind == "listening" and not text(exercise.get("audioText")):
         errors.append(f"{where}: a listening task needs audioText")
     if kind == "wordOrder":
-        bank = sorted(options)
+        # Tiles keep their capital letter, so a moved first word may be lower case.
+        bank = sorted(o.lower() for o in options)
         for answer in answers:
-            if sorted(str(answer).split(" ")) != bank:
+            if sorted(str(answer).lower().split(" ")) != bank:
                 errors.append(f"{where}: '{answer}' must use exactly the word bank")
     if kind == "cloze":
         gaps = exercise.get("gaps", [])

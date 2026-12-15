@@ -61,7 +61,12 @@ class ExerciseEvaluator {
     final given = _normalise(response);
     final accepted = [for (final a in exercise.acceptedAnswers) _normalise(a)];
 
-    if (accepted.contains(given)) {
+    // Word-order tiles keep their capital letter wherever they are placed, so
+    // case cannot be the learner's mistake there.
+    final tiles = exercise.kind == ExerciseKind.wordOrder;
+    if (accepted.contains(given) ||
+        (tiles &&
+            accepted.any((a) => a.toLowerCase() == given.toLowerCase()))) {
       return _result(exercise, response, true, exercise.explanation);
     }
 
