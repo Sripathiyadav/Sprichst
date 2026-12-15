@@ -143,8 +143,9 @@ void main() {
     }
   });
 
-  test('every level from A1 to B2 has a real body of lessons', () {
+  test('every level from Pre-A1 to B2 has a real body of lessons', () {
     for (final entry in {
+      CefrLevel.preA1: 15,
       CefrLevel.a1: 10,
       CefrLevel.a2: 10,
       CefrLevel.b1: 8,
