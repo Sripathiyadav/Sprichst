@@ -2394,6 +2394,678 @@
       ]
     },
     {
+      "id": "pre_a1_colours",
+      "level": "preA1",
+      "unit": "First words",
+      "title": "Colours around you",
+      "durationMinutes": 8,
+      "objective": "Name more colours and say what colour something is.",
+      "introduction": "Put a colour after ist and it needs no ending: Die Katze ist grau. rosa and orange never change at all. bunt means many colours at once.",
+      "examples": [
+        "Der Tisch ist braun. — The table is brown.",
+        "Die Blume ist rosa. — The flower is pink.",
+        "Das Bild ist bunt. — The picture is colourful."
+      ],
+      "exercises": [
+        {
+          "id": "pa1_colour_1",
+          "kind": "multipleChoice",
+          "prompt": "What colour is “grau”?",
+          "options": [
+            "grey",
+            "green",
+            "brown"
+          ],
+          "answer": "grey",
+          "explanation": "grau is grey. grün is green and braun is brown.",
+          "skills": [
+            "colours"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_colour_2",
+          "kind": "multipleChoice",
+          "prompt": "A picture has red, blue, green and yellow in it. It is …",
+          "options": [
+            "bunt",
+            "braun",
+            "grau"
+          ],
+          "answer": "bunt",
+          "explanation": "bunt means colourful, with many colours.",
+          "skills": [
+            "colours"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_colour_3",
+          "kind": "listening",
+          "prompt": "Listen. What colour is the bag?",
+          "audioText": "Meine Tasche ist braun.",
+          "options": [
+            "brown",
+            "pink",
+            "orange"
+          ],
+          "answer": "brown",
+          "explanation": "braun is brown.",
+          "skills": [
+            "colours"
+          ],
+          "area": "listening"
+        },
+        {
+          "id": "pa1_colour_4",
+          "kind": "fillBlank",
+          "prompt": "Type the German word for “pink”:",
+          "answer": "rosa",
+          "explanation": "rosa is pink. It never takes an ending.",
+          "skills": [
+            "colours"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_colour_5",
+          "kind": "translation",
+          "prompt": "Translate into German: “The table is brown.”",
+          "answer": "Der Tisch ist braun",
+          "explanation": "der Tisch + ist braun. The colour after ist has no ending.",
+          "skills": [
+            "colours",
+            "sein"
+          ],
+          "area": "writing"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "grau",
+          "en": "grey",
+          "example": "Die Katze ist grau.",
+          "exampleEn": "The cat is grey."
+        },
+        {
+          "de": "braun",
+          "en": "brown",
+          "example": "Der Tisch ist braun.",
+          "exampleEn": "The table is brown."
+        },
+        {
+          "de": "orange",
+          "en": "orange",
+          "example": "Die Tasche ist orange.",
+          "exampleEn": "The bag is orange."
+        },
+        {
+          "de": "rosa",
+          "en": "pink",
+          "example": "Die Blume ist rosa.",
+          "exampleEn": "The flower is pink."
+        },
+        {
+          "de": "bunt",
+          "en": "colourful",
+          "example": "Das Bild ist bunt.",
+          "exampleEn": "The picture is colourful."
+        }
+      ],
+      "topics": [
+        "Describing things",
+        "Everyday life"
+      ],
+      "requires": [
+        "pre_a1_signs"
+      ]
+    },
+    {
+      "id": "pre_a1_relatives",
+      "level": "preA1",
+      "unit": "First words",
+      "title": "Mum, dad and relatives",
+      "durationMinutes": 8,
+      "objective": "Name close relatives with the words families really use.",
+      "introduction": "Children and adults alike say Mama and Papa at home. Onkel, Tante, Cousin and Cousine are easy to remember because they look like English and French. Cousin is a man, Cousine a woman.",
+      "examples": [
+        "Das ist meine Mama. — This is my mum.",
+        "Mein Onkel wohnt in Wien. — My uncle lives in Vienna.",
+        "die Tante, die Cousine — the aunt, the (female) cousin"
+      ],
+      "exercises": [
+        {
+          "id": "pa1_relative_1",
+          "kind": "multipleChoice",
+          "prompt": "What is “die Tante”?",
+          "options": [
+            "aunt",
+            "uncle",
+            "grandma"
+          ],
+          "answer": "aunt",
+          "explanation": "die Tante is the aunt; der Onkel is the uncle.",
+          "skills": [
+            "family_words"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_relative_2",
+          "kind": "multipleChoice",
+          "prompt": "Your female cousin is …",
+          "options": [
+            "die Cousine",
+            "der Cousin",
+            "die Tante"
+          ],
+          "answer": "die Cousine",
+          "explanation": "die Cousine is a female cousin; der Cousin is a male cousin.",
+          "skills": [
+            "family_words"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_relative_3",
+          "kind": "multipleChoice",
+          "prompt": "Which article goes with “Onkel”?",
+          "options": [
+            "der",
+            "die",
+            "das"
+          ],
+          "answer": "der",
+          "explanation": "der Onkel: men in the family are der words.",
+          "skills": [
+            "family_words",
+            "definite_articles"
+          ],
+          "area": "grammar"
+        },
+        {
+          "id": "pa1_relative_4",
+          "kind": "listening",
+          "prompt": "Listen. Who is in Berlin?",
+          "audioText": "Mein Papa ist in Berlin. Meine Mama ist zu Hause.",
+          "options": [
+            "dad",
+            "mum",
+            "uncle"
+          ],
+          "answer": "dad",
+          "explanation": "Papa is dad. Mama is at home.",
+          "skills": [
+            "family_words"
+          ],
+          "area": "listening"
+        },
+        {
+          "id": "pa1_relative_5",
+          "kind": "translation",
+          "prompt": "Translate into German: “This is my mum.”",
+          "answer": "Das ist meine Mama",
+          "explanation": "Das ist meine Mama. Mama is a die word, so it is meine.",
+          "skills": [
+            "family_words"
+          ],
+          "area": "writing",
+          "alternatives": [
+            "Das ist meine Mutter"
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Mama",
+          "en": "mum",
+          "article": "die",
+          "example": "Das ist meine Mama.",
+          "exampleEn": "This is my mum."
+        },
+        {
+          "de": "Papa",
+          "en": "dad",
+          "article": "der",
+          "example": "Papa kocht heute.",
+          "exampleEn": "Dad is cooking today."
+        },
+        {
+          "de": "Onkel",
+          "en": "uncle",
+          "article": "der",
+          "example": "Mein Onkel wohnt in Wien.",
+          "exampleEn": "My uncle lives in Vienna."
+        },
+        {
+          "de": "Tante",
+          "en": "aunt",
+          "article": "die",
+          "example": "Die Tante heißt Rosa.",
+          "exampleEn": "The aunt is called Rosa."
+        },
+        {
+          "de": "Cousine",
+          "en": "cousin (female)",
+          "article": "die",
+          "example": "Meine Cousine ist zehn.",
+          "exampleEn": "My cousin is ten."
+        }
+      ],
+      "topics": [
+        "Family"
+      ],
+      "requires": [
+        "pre_a1_colours"
+      ]
+    },
+    {
+      "id": "pre_a1_home_things",
+      "level": "preA1",
+      "unit": "First words",
+      "title": "Around the house",
+      "durationMinutes": 8,
+      "objective": "Name a few things you see at home, with their articles.",
+      "introduction": "Look around your room and name what you see in German. Say the article every time: das Fenster, der Spiegel, die Treppe. Saying it aloud is the fastest way to remember it.",
+      "examples": [
+        "das Fenster — the window",
+        "Der Spiegel ist im Bad. — The mirror is in the bathroom.",
+        "Die Treppe ist hier. — The stairs are here."
+      ],
+      "exercises": [
+        {
+          "id": "pa1_home_1",
+          "kind": "multipleChoice",
+          "prompt": "What is “das Fenster”?",
+          "options": [
+            "the window",
+            "the door",
+            "the floor"
+          ],
+          "answer": "the window",
+          "explanation": "das Fenster is the window; die Tür is the door.",
+          "skills": [
+            "home"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_home_2",
+          "kind": "multipleChoice",
+          "prompt": "Which article goes with “Spiegel”?",
+          "options": [
+            "der",
+            "die",
+            "das"
+          ],
+          "answer": "der",
+          "explanation": "der Spiegel, the mirror.",
+          "skills": [
+            "home",
+            "definite_articles"
+          ],
+          "area": "grammar"
+        },
+        {
+          "id": "pa1_home_3",
+          "kind": "fillBlank",
+          "prompt": "Type the article: “___ Treppe”",
+          "answer": "die",
+          "explanation": "die Treppe, the stairs. In German it is one word, not plural.",
+          "skills": [
+            "home",
+            "definite_articles"
+          ],
+          "area": "grammar"
+        },
+        {
+          "id": "pa1_home_4",
+          "kind": "listening",
+          "prompt": "Listen. Where is the cat?",
+          "audioText": "Die Katze ist auf dem Teppich.",
+          "options": [
+            "on the rug",
+            "at the window",
+            "on the stairs"
+          ],
+          "answer": "on the rug",
+          "explanation": "der Teppich is the rug or carpet.",
+          "skills": [
+            "home"
+          ],
+          "area": "listening"
+        },
+        {
+          "id": "pa1_home_5",
+          "kind": "translation",
+          "prompt": "Translate into German: “The window is open.”",
+          "answer": "Das Fenster ist offen",
+          "explanation": "das Fenster + ist offen.",
+          "skills": [
+            "home"
+          ],
+          "area": "writing"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Fenster",
+          "en": "window",
+          "article": "das",
+          "example": "Das Fenster ist offen.",
+          "exampleEn": "The window is open."
+        },
+        {
+          "de": "Spiegel",
+          "en": "mirror",
+          "article": "der",
+          "example": "Der Spiegel ist im Bad.",
+          "exampleEn": "The mirror is in the bathroom."
+        },
+        {
+          "de": "Treppe",
+          "en": "stairs, staircase",
+          "article": "die",
+          "example": "Die Treppe ist hier.",
+          "exampleEn": "The stairs are here."
+        },
+        {
+          "de": "Teppich",
+          "en": "rug, carpet",
+          "article": "der",
+          "example": "Der Teppich ist rot.",
+          "exampleEn": "The rug is red."
+        },
+        {
+          "de": "Boden",
+          "en": "floor",
+          "article": "der",
+          "example": "Das Buch liegt auf dem Boden.",
+          "exampleEn": "The book is on the floor."
+        }
+      ],
+      "topics": [
+        "Home"
+      ],
+      "requires": [
+        "pre_a1_relatives"
+      ]
+    },
+    {
+      "id": "pre_a1_farm_animals",
+      "level": "preA1",
+      "unit": "First words",
+      "title": "Animals on the farm",
+      "durationMinutes": 8,
+      "objective": "Name farm animals and what they say.",
+      "introduction": "Animal words are a fun way to practise articles. German animals make their own sounds too: a cow says muh, a duck says quak and a sheep says mäh.",
+      "examples": [
+        "die Kuh — the cow",
+        "Das Schaf sagt mäh. — The sheep says baa.",
+        "Der Hase ist schnell. — The hare is fast."
+      ],
+      "exercises": [
+        {
+          "id": "pa1_farm_1",
+          "kind": "multipleChoice",
+          "prompt": "What is “das Schwein”?",
+          "options": [
+            "the pig",
+            "the sheep",
+            "the cow"
+          ],
+          "answer": "the pig",
+          "explanation": "das Schwein is the pig. Schwein gehabt! also means “lucky!”",
+          "skills": [
+            "animals"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_farm_2",
+          "kind": "multipleChoice",
+          "prompt": "Which animal says “muh”?",
+          "options": [
+            "die Kuh",
+            "die Ente",
+            "das Schaf"
+          ],
+          "answer": "die Kuh",
+          "explanation": "die Kuh says muh. The duck says quak and the sheep says mäh.",
+          "skills": [
+            "animals"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_farm_3",
+          "kind": "multipleChoice",
+          "prompt": "Which article goes with “Ente”?",
+          "options": [
+            "der",
+            "die",
+            "das"
+          ],
+          "answer": "die",
+          "explanation": "die Ente, the duck.",
+          "skills": [
+            "animals",
+            "definite_articles"
+          ],
+          "area": "grammar"
+        },
+        {
+          "id": "pa1_farm_4",
+          "kind": "listening",
+          "prompt": "Listen. Which animal is in the garden?",
+          "audioText": "Im Garten ist ein Hase.",
+          "options": [
+            "a hare",
+            "a duck",
+            "a pig"
+          ],
+          "answer": "a hare",
+          "explanation": "der Hase is a hare or rabbit.",
+          "skills": [
+            "animals"
+          ],
+          "area": "listening"
+        },
+        {
+          "id": "pa1_farm_5",
+          "kind": "translation",
+          "prompt": "Translate into German: “The cow is big.”",
+          "answer": "Die Kuh ist groß",
+          "explanation": "die Kuh + ist groß.",
+          "skills": [
+            "animals"
+          ],
+          "area": "writing"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Kuh",
+          "en": "cow",
+          "article": "die",
+          "example": "Die Kuh ist groß.",
+          "exampleEn": "The cow is big."
+        },
+        {
+          "de": "Schwein",
+          "en": "pig",
+          "article": "das",
+          "example": "Das Schwein ist rosa.",
+          "exampleEn": "The pig is pink."
+        },
+        {
+          "de": "Schaf",
+          "en": "sheep",
+          "article": "das",
+          "example": "Das Schaf sagt mäh.",
+          "exampleEn": "The sheep says baa."
+        },
+        {
+          "de": "Hase",
+          "en": "hare, rabbit",
+          "article": "der",
+          "example": "Der Hase ist schnell.",
+          "exampleEn": "The hare is fast."
+        },
+        {
+          "de": "Ente",
+          "en": "duck",
+          "article": "die",
+          "example": "Die Ente schwimmt.",
+          "exampleEn": "The duck is swimming."
+        }
+      ],
+      "topics": [
+        "Everyday life"
+      ],
+      "requires": [
+        "pre_a1_home_things"
+      ]
+    },
+    {
+      "id": "pre_a1_phone_wifi",
+      "level": "preA1",
+      "unit": "First words",
+      "title": "Phone and Wi-Fi",
+      "durationMinutes": 8,
+      "objective": "Ask for the Wi-Fi password and talk about your phone battery.",
+      "introduction": "Travellers need these words on day one. Germans say WLAN (VEE-lahn) for Wi-Fi, and das Passwort for the password. To charge your phone you need das Ladegerät.",
+      "examples": [
+        "Gibt es hier WLAN? — Is there Wi-Fi here?",
+        "Wie ist das Passwort? — What is the password?",
+        "Mein Handy ist leer. — My phone is dead."
+      ],
+      "exercises": [
+        {
+          "id": "pa1_phone_1",
+          "kind": "multipleChoice",
+          "prompt": "What do Germans call Wi-Fi?",
+          "options": [
+            "das WLAN",
+            "das Wifi-Netz",
+            "das Telefon"
+          ],
+          "answer": "das WLAN",
+          "explanation": "Wi-Fi is das WLAN, said “VEE-lahn”.",
+          "skills": [
+            "travel"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_phone_2",
+          "kind": "multipleChoice",
+          "prompt": "You need the Wi-Fi password in a café. What do you ask?",
+          "options": [
+            "Wie ist das Passwort?",
+            "Wie heißt du?",
+            "Wo ist der Ausgang?"
+          ],
+          "answer": "Wie ist das Passwort?",
+          "explanation": "Wie ist das Passwort? asks for the password.",
+          "skills": [
+            "travel",
+            "questions"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_phone_3",
+          "kind": "listening",
+          "prompt": "Listen. What does the person need?",
+          "audioText": "Mein Handy ist leer. Haben Sie ein Ladegerät?",
+          "options": [
+            "a charger",
+            "a password",
+            "a new phone"
+          ],
+          "answer": "a charger",
+          "explanation": "das Ladegerät is a charger.",
+          "skills": [
+            "travel"
+          ],
+          "area": "listening"
+        },
+        {
+          "id": "pa1_phone_4",
+          "kind": "fillBlank",
+          "prompt": "Type the German word for “screen” (it is a der word):",
+          "answer": "Bildschirm",
+          "explanation": "der Bildschirm: Bild (picture) + Schirm (screen).",
+          "skills": [
+            "travel"
+          ],
+          "area": "vocabulary",
+          "alternatives": [
+            "der Bildschirm"
+          ]
+        },
+        {
+          "id": "pa1_phone_5",
+          "kind": "translation",
+          "prompt": "Translate into German: “What is the password?”",
+          "answer": "Wie ist das Passwort?",
+          "explanation": "German asks Wie ist …? (how is) for a password, not Was ist …?",
+          "skills": [
+            "travel",
+            "questions"
+          ],
+          "area": "writing",
+          "alternatives": [
+            "Was ist das Passwort?"
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "WLAN",
+          "en": "Wi-Fi",
+          "article": "das",
+          "example": "Gibt es hier WLAN?",
+          "exampleEn": "Is there Wi-Fi here?"
+        },
+        {
+          "de": "Passwort",
+          "en": "password",
+          "article": "das",
+          "example": "Wie ist das Passwort?",
+          "exampleEn": "What is the password?"
+        },
+        {
+          "de": "Ladegerät",
+          "en": "charger",
+          "article": "das",
+          "example": "Haben Sie ein Ladegerät?",
+          "exampleEn": "Do you have a charger?"
+        },
+        {
+          "de": "Bildschirm",
+          "en": "screen",
+          "article": "der",
+          "example": "Der Bildschirm ist kaputt.",
+          "exampleEn": "The screen is broken."
+        },
+        {
+          "de": "laden",
+          "en": "to charge (a battery), to load",
+          "example": "Mein Handy lädt.",
+          "exampleEn": "My phone is charging."
+        }
+      ],
+      "topics": [
+        "Travel",
+        "Everyday life"
+      ],
+      "requires": [
+        "pre_a1_farm_animals"
+      ]
+    },
+    {
       "id": "pre_a1_first_conversation",
       "level": "preA1",
       "unit": "Putting it together",
@@ -2550,7 +3222,7 @@
         "Introductions"
       ],
       "requires": [
-        "pre_a1_signs",
+        "pre_a1_phone_wifi",
         "pre_a1_not_understanding"
       ]
     },
