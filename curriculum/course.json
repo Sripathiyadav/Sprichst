@@ -331,6 +331,2902 @@
       ]
     },
     {
+      "id": "pre_a1_cognates",
+      "level": "preA1",
+      "unit": "Sounds of German",
+      "title": "Words you already know",
+      "durationMinutes": 8,
+      "objective": "Recognise German words that look like English and read them the German way.",
+      "introduction": "Many German words look like English ones, so you already know more than you think. Read them with German sounds: every letter is spoken, and a noun always starts with a capital letter.",
+      "examples": [
+        "das Taxi — the taxi",
+        "das Restaurant — the restaurant",
+        "Das Telefon ist hier. — The phone is here."
+      ],
+      "exercises": [
+        {
+          "id": "pa1_cognate_1",
+          "kind": "multipleChoice",
+          "prompt": "What does “das Telefon” mean?",
+          "options": [
+            "the television",
+            "the telephone",
+            "the table"
+          ],
+          "answer": "the telephone",
+          "explanation": "Telefon is the telephone. It looks like English, with an f instead of ph.",
+          "skills": [
+            "cognates"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_cognate_2",
+          "kind": "multipleChoice",
+          "prompt": "Which German word means “supermarket”?",
+          "options": [
+            "der Supermarkt",
+            "die Post",
+            "das Kino"
+          ],
+          "answer": "der Supermarkt",
+          "explanation": "der Supermarkt is the supermarket. Markt is a market.",
+          "skills": [
+            "cognates"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_cognate_3",
+          "kind": "listening",
+          "prompt": "Listen. What is on the left?",
+          "audioText": "Das Restaurant ist hier links.",
+          "options": [
+            "das Restaurant",
+            "das Telefon",
+            "das Taxi"
+          ],
+          "answer": "das Restaurant",
+          "explanation": "das Restaurant is said almost like in French: the t at the end is silent.",
+          "skills": [
+            "cognates"
+          ],
+          "area": "listening"
+        },
+        {
+          "id": "pa1_cognate_4",
+          "kind": "fillBlank",
+          "prompt": "Type the German word for “photo” (it is a das word):",
+          "answer": "Foto",
+          "explanation": "das Foto is spelled with f. Nouns start with a capital letter.",
+          "skills": [
+            "cognates"
+          ],
+          "area": "vocabulary",
+          "alternatives": [
+            "das Foto"
+          ]
+        },
+        {
+          "id": "pa1_cognate_5",
+          "kind": "translation",
+          "prompt": "Translate into German: “The taxi is here.”",
+          "answer": "Das Taxi ist hier",
+          "explanation": "das Taxi + ist hier. Taxi is a das word.",
+          "skills": [
+            "cognates"
+          ],
+          "area": "writing"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Taxi",
+          "en": "taxi",
+          "article": "das",
+          "example": "Das Taxi ist da.",
+          "exampleEn": "The taxi is there."
+        },
+        {
+          "de": "Restaurant",
+          "en": "restaurant",
+          "article": "das",
+          "example": "Das Restaurant ist gut.",
+          "exampleEn": "The restaurant is good."
+        },
+        {
+          "de": "Telefon",
+          "en": "telephone",
+          "article": "das",
+          "example": "Das Telefon klingelt.",
+          "exampleEn": "The phone is ringing."
+        },
+        {
+          "de": "Supermarkt",
+          "en": "supermarket",
+          "article": "der",
+          "example": "Der Supermarkt ist groß.",
+          "exampleEn": "The supermarket is big."
+        },
+        {
+          "de": "Foto",
+          "en": "photo",
+          "article": "das",
+          "example": "Das Foto ist schön.",
+          "exampleEn": "The photo is beautiful."
+        }
+      ],
+      "topics": [
+        "Everyday life",
+        "Travel"
+      ],
+      "requires": [
+        "pre_a1_greetings"
+      ]
+    },
+    {
+      "id": "pre_a1_umlauts",
+      "level": "preA1",
+      "unit": "Sounds of German",
+      "title": "Ä, ö and ü",
+      "durationMinutes": 10,
+      "objective": "Hear and write the three umlauts ä, ö and ü.",
+      "introduction": "German has three extra vowels: ä, ö and ü. The two dots change the sound, and they change the meaning too: schon means “already”, schön means “beautiful”. On a phone, hold down a, o or u to type them.",
+      "examples": [
+        "die Tür — the door",
+        "Das Mädchen hört Musik. — The girl is listening to music.",
+        "Hier ist ein Löffel. — Here is a spoon."
+      ],
+      "exercises": [
+        {
+          "id": "pa1_umlaut_1",
+          "kind": "listening",
+          "prompt": "Listen. Which word comes at the end?",
+          "audioText": "Das ist schön!",
+          "options": [
+            "schon",
+            "schön",
+            "Schuh"
+          ],
+          "answer": "schön",
+          "explanation": "schön has ö and means beautiful. schon, with a plain o, means already.",
+          "skills": [
+            "umlauts"
+          ],
+          "area": "listening"
+        },
+        {
+          "id": "pa1_umlaut_2",
+          "kind": "multipleChoice",
+          "prompt": "Which word means “door”?",
+          "options": [
+            "die Tür",
+            "die Uhr",
+            "das Tor"
+          ],
+          "answer": "die Tür",
+          "explanation": "die Tür is the door. Keep the dots: ü.",
+          "skills": [
+            "umlauts"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_umlaut_3",
+          "kind": "multipleChoice",
+          "prompt": "Mädchen means “girl”. Which article does it take?",
+          "options": [
+            "der",
+            "die",
+            "das"
+          ],
+          "answer": "das",
+          "explanation": "Words ending in -chen are always das, even das Mädchen.",
+          "skills": [
+            "umlauts",
+            "definite_articles"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_umlaut_4",
+          "kind": "fillBlank",
+          "prompt": "Add the missing letter: “der L_ffel” (spoon)",
+          "answer": "ö",
+          "explanation": "Löffel is spelled with ö.",
+          "skills": [
+            "umlauts"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_umlaut_5",
+          "kind": "translation",
+          "prompt": "Translate into German: “I listen to music.”",
+          "answer": "Ich höre Musik",
+          "explanation": "hören becomes ich höre. The ö stays in every form.",
+          "skills": [
+            "umlauts"
+          ],
+          "area": "writing"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Tür",
+          "en": "door",
+          "article": "die",
+          "example": "Die Tür ist offen.",
+          "exampleEn": "The door is open."
+        },
+        {
+          "de": "Mädchen",
+          "en": "girl",
+          "article": "das",
+          "example": "Das Mädchen heißt Lena.",
+          "exampleEn": "The girl is called Lena."
+        },
+        {
+          "de": "hören",
+          "en": "to hear, to listen to",
+          "example": "Ich höre Musik.",
+          "exampleEn": "I listen to music."
+        },
+        {
+          "de": "Löffel",
+          "en": "spoon",
+          "article": "der",
+          "example": "Hier ist ein Löffel.",
+          "exampleEn": "Here is a spoon."
+        },
+        {
+          "de": "Übung",
+          "en": "exercise",
+          "article": "die",
+          "example": "Die Übung ist leicht.",
+          "exampleEn": "The exercise is easy."
+        }
+      ],
+      "topics": [
+        "Everyday life"
+      ],
+      "requires": [
+        "pre_a1_cognates"
+      ]
+    },
+    {
+      "id": "pre_a1_vowel_pairs",
+      "level": "preA1",
+      "unit": "Sounds of German",
+      "title": "Ei or ie?",
+      "durationMinutes": 8,
+      "objective": "Read ei and ie correctly and spell words with them.",
+      "introduction": "Two letter pairs trip up almost every beginner. Say the second letter: ei sounds like English “eye” (das Eis), and ie sounds like “ee” (die Liebe). drei and vier follow the same rule.",
+      "examples": [
+        "das Eis — the ice cream",
+        "die Liebe — love",
+        "drei, vier — three, four"
+      ],
+      "exercises": [
+        {
+          "id": "pa1_vowel_1",
+          "kind": "multipleChoice",
+          "prompt": "How does “ei” in “das Eis” sound?",
+          "options": [
+            "like “eye”",
+            "like “ee”",
+            "like “ay” in “day”"
+          ],
+          "answer": "like “eye”",
+          "explanation": "ei sounds like “eye”. ie is the one that sounds like “ee”.",
+          "skills": [
+            "vowel_pairs"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_vowel_2",
+          "kind": "listening",
+          "prompt": "Listen. How many ice creams does the person order?",
+          "audioText": "Drei Eis, bitte.",
+          "options": [
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": "3",
+          "explanation": "drei (ei, like “eye”) is three. vier (ie, like “ee”) would be four.",
+          "skills": [
+            "vowel_pairs",
+            "listening_numbers"
+          ],
+          "area": "listening"
+        },
+        {
+          "id": "pa1_vowel_3",
+          "kind": "multipleChoice",
+          "prompt": "Which spelling of “game” is right?",
+          "options": [
+            "das Spiel",
+            "das Speil",
+            "das Spil"
+          ],
+          "answer": "das Spiel",
+          "explanation": "Spiel has a long ee sound, so it is written ie.",
+          "skills": [
+            "vowel_pairs"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_vowel_4",
+          "kind": "fillBlank",
+          "prompt": "Complete with ei or ie: “die S__fe” (soap)",
+          "answer": "ei",
+          "explanation": "Seife sounds like “zye-fe”, so it is ei.",
+          "skills": [
+            "vowel_pairs"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_vowel_5",
+          "kind": "translation",
+          "prompt": "Translate into German: “An ice cream, please.”",
+          "answer": "Ein Eis, bitte",
+          "explanation": "Ein Eis, bitte. Eis has ei, like “eye”.",
+          "skills": [
+            "vowel_pairs"
+          ],
+          "area": "writing",
+          "alternatives": [
+            "Ein Eis bitte"
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Eis",
+          "en": "ice cream, ice",
+          "article": "das",
+          "example": "Ein Eis, bitte!",
+          "exampleEn": "An ice cream, please!"
+        },
+        {
+          "de": "Spiel",
+          "en": "game",
+          "article": "das",
+          "example": "Das Spiel ist toll.",
+          "exampleEn": "The game is great."
+        },
+        {
+          "de": "Liebe",
+          "en": "love",
+          "article": "die",
+          "example": "Liebe ist schön.",
+          "exampleEn": "Love is beautiful."
+        },
+        {
+          "de": "weiß",
+          "en": "white",
+          "example": "Der Schnee ist weiß.",
+          "exampleEn": "The snow is white."
+        },
+        {
+          "de": "Seife",
+          "en": "soap",
+          "article": "die",
+          "example": "Die Seife ist im Bad.",
+          "exampleEn": "The soap is in the bathroom."
+        }
+      ],
+      "topics": [
+        "Everyday life"
+      ],
+      "requires": [
+        "pre_a1_umlauts"
+      ]
+    },
+    {
+      "id": "pre_a1_consonants",
+      "level": "preA1",
+      "unit": "Sounds of German",
+      "title": "Sch, ch and ß",
+      "durationMinutes": 10,
+      "objective": "Read sch, ch and ß, and know when to write ss or ß.",
+      "introduction": "sch sounds like English “sh”: die Schule. ch is soft after e and i (ich) and throaty after a, o and u (lachen). ß is a sharp s: you write it after a long vowel or after ei and au (die Straße, weiß), and ss after a short vowel (die Tasse).",
+      "examples": [
+        "die Schule — the school",
+        "Ich lache. — I laugh.",
+        "die Tasse, die Straße — the cup, the street"
+      ],
+      "exercises": [
+        {
+          "id": "pa1_consonant_1",
+          "kind": "multipleChoice",
+          "prompt": "Which English sound is “sch”, as in “die Schule”?",
+          "options": [
+            "sh",
+            "sk",
+            "ch as in “chair”"
+          ],
+          "answer": "sh",
+          "explanation": "sch is always “sh”: Schule, Schiff.",
+          "skills": [
+            "consonant_sounds"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_consonant_2",
+          "kind": "multipleChoice",
+          "prompt": "Which spelling of “cup” is right?",
+          "options": [
+            "die Tasse",
+            "die Taße",
+            "die Tase"
+          ],
+          "answer": "die Tasse",
+          "explanation": "The a in Tasse is short, so it takes ss. After a long vowel you write ß, as in Straße.",
+          "skills": [
+            "consonant_sounds"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_consonant_3",
+          "kind": "listening",
+          "prompt": "Listen. What is big?",
+          "audioText": "Das Schiff ist groß.",
+          "options": [
+            "das Schiff",
+            "der Fisch",
+            "die Schule"
+          ],
+          "answer": "das Schiff",
+          "explanation": "das Schiff starts with sch and ends with a short i and ff.",
+          "skills": [
+            "consonant_sounds"
+          ],
+          "area": "listening"
+        },
+        {
+          "id": "pa1_consonant_4",
+          "kind": "fillBlank",
+          "prompt": "Complete with ss or ß: “wei__” (white)",
+          "answer": "ß",
+          "explanation": "After ei you write ß: weiß.",
+          "skills": [
+            "consonant_sounds"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_consonant_5",
+          "kind": "translation",
+          "prompt": "Translate into German: “I laugh.”",
+          "answer": "Ich lache",
+          "explanation": "lachen becomes ich lache. ch after a sounds throaty.",
+          "skills": [
+            "consonant_sounds"
+          ],
+          "area": "writing"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Schule",
+          "en": "school",
+          "article": "die",
+          "example": "Die Schule beginnt um acht.",
+          "exampleEn": "School starts at eight."
+        },
+        {
+          "de": "Schiff",
+          "en": "ship",
+          "article": "das",
+          "example": "Das Schiff ist groß.",
+          "exampleEn": "The ship is big."
+        },
+        {
+          "de": "ich",
+          "en": "I",
+          "example": "Ich heiße Tom.",
+          "exampleEn": "My name is Tom."
+        },
+        {
+          "de": "lachen",
+          "en": "to laugh",
+          "example": "Wir lachen viel.",
+          "exampleEn": "We laugh a lot."
+        },
+        {
+          "de": "Tasse",
+          "en": "cup",
+          "article": "die",
+          "example": "Eine Tasse Tee, bitte.",
+          "exampleEn": "A cup of tea, please."
+        }
+      ],
+      "topics": [
+        "Everyday life"
+      ],
+      "requires": [
+        "pre_a1_vowel_pairs"
+      ]
+    },
+    {
+      "id": "pre_a1_hello_goodbye",
+      "level": "preA1",
+      "unit": "Polite basics",
+      "title": "Hello and goodbye, all day",
+      "durationMinutes": 8,
+      "objective": "Greet people and say goodbye, politely or casually, at any time of day.",
+      "introduction": "Guten Tag works all day, with anyone. Auf Wiedersehen is the polite goodbye, and Tschüss is for friends and shops. Gute Nacht is only for leaving at night or going to bed.",
+      "examples": [
+        "Guten Tag, Herr Kim! — Hello, Mr Kim!",
+        "Auf Wiedersehen! — Goodbye!",
+        "Gute Nacht! — Good night!"
+      ],
+      "exercises": [
+        {
+          "id": "pa1_hello_1",
+          "kind": "multipleChoice",
+          "prompt": "You walk into a bank at 2 pm. What do you say?",
+          "options": [
+            "Guten Tag!",
+            "Gute Nacht!",
+            "Tschüss!"
+          ],
+          "answer": "Guten Tag!",
+          "explanation": "Guten Tag is the greeting for the daytime. Gute Nacht and Tschüss are goodbyes.",
+          "skills": [
+            "greetings"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_hello_2",
+          "kind": "multipleChoice",
+          "prompt": "You leave a meeting with people you don’t know well. What do you say?",
+          "options": [
+            "Auf Wiedersehen!",
+            "Guten Tag!",
+            "Gute Nacht!"
+          ],
+          "answer": "Auf Wiedersehen!",
+          "explanation": "Auf Wiedersehen is the polite goodbye. Guten Tag is a greeting, and Gute Nacht is for bedtime.",
+          "skills": [
+            "greetings",
+            "politeness"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_hello_3",
+          "kind": "multipleChoice",
+          "prompt": "Read. When do Anna and Ben meet again?",
+          "options": [
+            "today",
+            "tomorrow",
+            "tonight"
+          ],
+          "context": "Anna: Hallo, Ben!\nBen: Hallo, Anna! Wie geht's?\nAnna: Gut, danke. Tschüss, bis morgen!\nBen: Tschüss!",
+          "answer": "tomorrow",
+          "explanation": "Anna says bis morgen: see you tomorrow.",
+          "skills": [
+            "greetings",
+            "reading_dialogues"
+          ],
+          "area": "reading"
+        },
+        {
+          "id": "pa1_hello_4",
+          "kind": "fillBlank",
+          "prompt": "Complete the polite goodbye: “Auf ___!”",
+          "answer": "Wiedersehen",
+          "explanation": "Auf Wiedersehen means “until we see each other again”.",
+          "skills": [
+            "greetings"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_hello_5",
+          "kind": "speaking",
+          "prompt": "Say in German: “Good night!”",
+          "answer": "Gute Nacht",
+          "explanation": "Gute Nacht is for the end of the evening.",
+          "skills": [
+            "greetings",
+            "speaking_practice"
+          ],
+          "area": "speaking"
+        },
+        {
+          "id": "pa1_hello_6",
+          "kind": "translation",
+          "prompt": "Translate into German: “Have a nice day!”",
+          "answer": "Schönen Tag noch",
+          "explanation": "Schönen Tag noch! is what shop staff often say as you leave.",
+          "skills": [
+            "greetings"
+          ],
+          "area": "writing",
+          "alternatives": [
+            "Einen schönen Tag noch"
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Guten Tag",
+          "en": "hello, good day",
+          "example": "Guten Tag, Frau Berg!",
+          "exampleEn": "Hello, Ms Berg!"
+        },
+        {
+          "de": "Auf Wiedersehen",
+          "en": "goodbye (polite)",
+          "example": "Auf Wiedersehen und danke!",
+          "exampleEn": "Goodbye and thank you!"
+        },
+        {
+          "de": "Gute Nacht",
+          "en": "good night",
+          "example": "Gute Nacht, schlaf gut!",
+          "exampleEn": "Good night, sleep well!"
+        },
+        {
+          "de": "Bis morgen!",
+          "en": "see you tomorrow!",
+          "example": "Tschüss, Lea! Bis morgen!",
+          "exampleEn": "Bye, Lea! See you tomorrow!"
+        },
+        {
+          "de": "Schönen Tag noch!",
+          "en": "have a nice day!",
+          "example": "Danke, schönen Tag noch!",
+          "exampleEn": "Thanks, have a nice day!"
+        }
+      ],
+      "topics": [
+        "Everyday life",
+        "Travel"
+      ],
+      "requires": [
+        "pre_a1_greetings"
+      ]
+    },
+    {
+      "id": "pre_a1_du_sie",
+      "level": "preA1",
+      "unit": "Polite basics",
+      "title": "Du or Sie?",
+      "durationMinutes": 10,
+      "objective": "Choose between du and Sie, and ask a name both ways.",
+      "introduction": "German has two words for “you”. Use du with friends, family and children. Use Sie, always with a capital S, with adults you don’t know, at work and in shops. When in doubt, say Sie.",
+      "examples": [
+        "Wie heißt du? — What’s your name? (to a friend)",
+        "Wie heißen Sie? — What’s your name? (polite)",
+        "Wie geht es Ihnen? — How are you? (polite)"
+      ],
+      "exercises": [
+        {
+          "id": "pa1_dusie_1",
+          "kind": "multipleChoice",
+          "prompt": "You ask a child for their name. What do you say?",
+          "options": [
+            "Wie heißt du?",
+            "Wie heißen Sie?",
+            "Wie geht es Ihnen?"
+          ],
+          "answer": "Wie heißt du?",
+          "explanation": "Children get du: Wie heißt du?",
+          "skills": [
+            "formal_register",
+            "introductions"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_dusie_2",
+          "kind": "multipleChoice",
+          "prompt": "You ask a hotel receptionist for their name. What do you say?",
+          "options": [
+            "Wie heißen Sie?",
+            "Wie heißt du?",
+            "Wie geht's?"
+          ],
+          "answer": "Wie heißen Sie?",
+          "explanation": "An adult you don’t know gets Sie: Wie heißen Sie?",
+          "skills": [
+            "formal_register",
+            "introductions"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_dusie_3",
+          "kind": "fillBlank",
+          "prompt": "Complete the polite question: “Wie geht es ___?”",
+          "answer": "Ihnen",
+          "explanation": "Wie geht es Ihnen? is polite. With friends you say Wie geht's? Ihnen, like Sie, has a capital letter.",
+          "skills": [
+            "formal_register"
+          ],
+          "area": "grammar"
+        },
+        {
+          "id": "pa1_dusie_4",
+          "kind": "wordOrder",
+          "prompt": "Build the polite question: “What is your name?”",
+          "options": [
+            "Sie",
+            "heißen",
+            "Wie"
+          ],
+          "answer": "Wie heißen Sie",
+          "explanation": "The question word comes first, then the verb: Wie heißen Sie?",
+          "skills": [
+            "formal_register",
+            "word_order"
+          ],
+          "area": "grammar"
+        },
+        {
+          "id": "pa1_dusie_5",
+          "kind": "multipleChoice",
+          "prompt": "Frau Weber is your new boss. Which question fits?",
+          "options": [
+            "Wie geht es Ihnen, Frau Weber?",
+            "Wie heißt du, Frau Weber?",
+            "Bist du Frau Weber?"
+          ],
+          "answer": "Wie geht es Ihnen, Frau Weber?",
+          "explanation": "With Frau and a surname you always use Sie and Ihnen.",
+          "skills": [
+            "formal_register",
+            "politeness"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_dusie_6",
+          "kind": "translation",
+          "prompt": "Translate into German: “Good day, Mrs Klein!”",
+          "answer": "Guten Tag, Frau Klein",
+          "explanation": "Frau is Mrs or Ms; Herr is Mr.",
+          "skills": [
+            "formal_register",
+            "greetings"
+          ],
+          "area": "writing",
+          "alternatives": [
+            "Guten Tag Frau Klein"
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "du",
+          "en": "you (informal)",
+          "example": "Bist du Max?",
+          "exampleEn": "Are you Max?"
+        },
+        {
+          "de": "Frau",
+          "en": "woman; Mrs, Ms",
+          "article": "die",
+          "example": "Frau Schmidt ist Lehrerin.",
+          "exampleEn": "Ms Schmidt is a teacher."
+        },
+        {
+          "de": "siezen",
+          "en": "to address someone as Sie",
+          "example": "Im Büro siezen wir uns.",
+          "exampleEn": "At the office we say Sie to each other."
+        },
+        {
+          "de": "Wie heißen Sie?",
+          "en": "What is your name? (polite)",
+          "example": "Guten Tag! Wie heißen Sie?",
+          "exampleEn": "Hello! What is your name?"
+        },
+        {
+          "de": "Wie geht es Ihnen?",
+          "en": "How are you? (polite)",
+          "example": "Guten Morgen, Herr Kim! Wie geht es Ihnen?",
+          "exampleEn": "Good morning, Mr Kim! How are you?"
+        }
+      ],
+      "topics": [
+        "Everyday life",
+        "Work"
+      ],
+      "requires": [
+        "pre_a1_introductions",
+        "pre_a1_hello_goodbye"
+      ]
+    },
+    {
+      "id": "pre_a1_not_understanding",
+      "level": "preA1",
+      "unit": "Polite basics",
+      "title": "When you don’t understand",
+      "durationMinutes": 8,
+      "objective": "Ask someone to repeat, slow down, or explain a word.",
+      "introduction": "Nobody understands everything at first. These phrases keep a conversation going: ask for a repeat, ask what a word means, or check if English is possible.",
+      "examples": [
+        "Wie bitte? — Sorry? / Pardon?",
+        "Noch einmal, bitte. — Once more, please.",
+        "Was heißt das? — What does that mean?"
+      ],
+      "exercises": [
+        {
+          "id": "pa1_understand_1",
+          "kind": "multipleChoice",
+          "prompt": "You did not hear what someone said. What do you say?",
+          "options": [
+            "Wie bitte?",
+            "Wie heißt du?",
+            "Bitte schön!"
+          ],
+          "answer": "Wie bitte?",
+          "explanation": "Wie bitte? asks someone to say it again.",
+          "skills": [
+            "asking_for_help"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_understand_2",
+          "kind": "multipleChoice",
+          "prompt": "What does “Ich verstehe nicht” mean?",
+          "options": [
+            "I don’t understand.",
+            "I don’t know.",
+            "I don’t speak German."
+          ],
+          "answer": "I don’t understand.",
+          "explanation": "verstehen means to understand; nicht makes it negative.",
+          "skills": [
+            "asking_for_help"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_understand_3",
+          "kind": "listening",
+          "prompt": "Listen. What does the speaker want?",
+          "audioText": "Wie bitte? Noch einmal, bitte. Langsam, bitte.",
+          "options": [
+            "to hear it again, slowly",
+            "to pay",
+            "to say goodbye"
+          ],
+          "answer": "to hear it again, slowly",
+          "explanation": "Noch einmal means once more, and langsam means slowly.",
+          "skills": [
+            "asking_for_help"
+          ],
+          "area": "listening"
+        },
+        {
+          "id": "pa1_understand_4",
+          "kind": "fillBlank",
+          "prompt": "Complete: “Was ___ das?” (What does that mean?)",
+          "answer": "heißt",
+          "explanation": "Was heißt das? uses heißen, the verb from Wie heißt du?",
+          "skills": [
+            "asking_for_help"
+          ],
+          "area": "grammar"
+        },
+        {
+          "id": "pa1_understand_5",
+          "kind": "speaking",
+          "prompt": "Say in German: “Once more, please.”",
+          "answer": "Noch einmal, bitte",
+          "explanation": "Noch einmal, bitte. You will also hear noch mal.",
+          "skills": [
+            "asking_for_help",
+            "speaking_practice"
+          ],
+          "area": "speaking",
+          "alternatives": [
+            "Noch mal, bitte",
+            "Nochmal, bitte"
+          ]
+        },
+        {
+          "id": "pa1_understand_6",
+          "kind": "translation",
+          "prompt": "Translate into German (polite): “Do you speak English?”",
+          "answer": "Sprechen Sie Englisch?",
+          "explanation": "The verb comes first in a yes/no question: Sprechen Sie …?",
+          "skills": [
+            "asking_for_help",
+            "formal_register"
+          ],
+          "area": "writing"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Wie bitte?",
+          "en": "Sorry? Pardon?",
+          "example": "Wie bitte? Ich verstehe nicht.",
+          "exampleEn": "Sorry? I don’t understand."
+        },
+        {
+          "de": "Noch einmal, bitte.",
+          "en": "once more, please",
+          "example": "Noch einmal, bitte. Langsam!",
+          "exampleEn": "Once more, please. Slowly!"
+        },
+        {
+          "de": "Ich verstehe nicht.",
+          "en": "I don’t understand.",
+          "example": "Entschuldigung, ich verstehe nicht.",
+          "exampleEn": "Sorry, I don’t understand."
+        },
+        {
+          "de": "Was heißt das?",
+          "en": "What does that mean?",
+          "example": "Was heißt das auf Englisch?",
+          "exampleEn": "What is that in English?"
+        },
+        {
+          "de": "Sprechen Sie Englisch?",
+          "en": "Do you speak English? (polite)",
+          "example": "Entschuldigung, sprechen Sie Englisch?",
+          "exampleEn": "Excuse me, do you speak English?"
+        }
+      ],
+      "topics": [
+        "Everyday life",
+        "Travel"
+      ],
+      "requires": [
+        "pre_a1_du_sie"
+      ]
+    },
+    {
+      "id": "pre_a1_people",
+      "level": "preA1",
+      "unit": "First words",
+      "title": "People around you",
+      "durationMinutes": 8,
+      "objective": "Name the people around you, each with der, die or das.",
+      "introduction": "Every German noun has an article: der, die or das. Learn it with the word, like a surname: der Mann, die Frau, das Baby. Die Leute is always plural.",
+      "examples": [
+        "der Mann, die Frau, das Kind — the man, the woman, the child",
+        "Das ist meine Familie. — This is my family.",
+        "Die Leute hier sind nett. — The people here are nice."
+      ],
+      "exercises": [
+        {
+          "id": "pa1_people_1",
+          "kind": "multipleChoice",
+          "prompt": "Which article goes with “Mann”?",
+          "options": [
+            "der",
+            "die",
+            "das"
+          ],
+          "answer": "der",
+          "explanation": "der Mann: man is a der word.",
+          "skills": [
+            "family_words",
+            "definite_articles"
+          ],
+          "area": "grammar"
+        },
+        {
+          "id": "pa1_people_2",
+          "kind": "multipleChoice",
+          "prompt": "What does “die Leute” mean?",
+          "options": [
+            "people",
+            "children",
+            "parents"
+          ],
+          "answer": "people",
+          "explanation": "die Leute means people. It is always plural.",
+          "skills": [
+            "family_words"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_people_3",
+          "kind": "multipleChoice",
+          "prompt": "Which article goes with “Baby”?",
+          "options": [
+            "der",
+            "die",
+            "das"
+          ],
+          "answer": "das",
+          "explanation": "das Baby, like das Kind.",
+          "skills": [
+            "family_words",
+            "definite_articles"
+          ],
+          "area": "grammar"
+        },
+        {
+          "id": "pa1_people_4",
+          "kind": "fillBlank",
+          "prompt": "Type the article: “___ Familie”",
+          "answer": "die",
+          "explanation": "die Familie. Many nouns ending in -e are die words.",
+          "skills": [
+            "family_words",
+            "definite_articles"
+          ],
+          "area": "grammar"
+        },
+        {
+          "id": "pa1_people_5",
+          "kind": "translation",
+          "prompt": "Translate into German: “the man and the woman”",
+          "answer": "der Mann und die Frau",
+          "explanation": "der Mann und die Frau. und means and.",
+          "skills": [
+            "family_words",
+            "definite_articles"
+          ],
+          "area": "writing",
+          "alternatives": [
+            "Der Mann und die Frau"
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Mann",
+          "en": "man",
+          "article": "der",
+          "example": "Der Mann heißt Paul.",
+          "exampleEn": "The man is called Paul."
+        },
+        {
+          "de": "Familie",
+          "en": "family",
+          "article": "die",
+          "example": "Meine Familie ist groß.",
+          "exampleEn": "My family is big."
+        },
+        {
+          "de": "Leute",
+          "en": "people",
+          "article": "die",
+          "example": "Die Leute sind nett.",
+          "exampleEn": "The people are nice."
+        },
+        {
+          "de": "Baby",
+          "en": "baby",
+          "article": "das",
+          "example": "Das Baby schläft.",
+          "exampleEn": "The baby is sleeping."
+        },
+        {
+          "de": "Opa",
+          "en": "grandpa",
+          "article": "der",
+          "example": "Mein Opa ist achtzig.",
+          "exampleEn": "My grandpa is eighty."
+        }
+      ],
+      "topics": [
+        "Family",
+        "Everyday life"
+      ],
+      "requires": [
+        "pre_a1_du_sie"
+      ]
+    },
+    {
+      "id": "pre_a1_classroom",
+      "level": "preA1",
+      "unit": "First words",
+      "title": "In the classroom",
+      "durationMinutes": 8,
+      "objective": "Name things in a classroom with der, die or das.",
+      "introduction": "Classroom words come back in every course. Notice the article each time: der Stift, die Tafel, das Heft. For most nouns there is no simple rule, so learn the article together with the word.",
+      "examples": [
+        "der Stift — the pen",
+        "die Tafel — the board",
+        "das Heft — the exercise book"
+      ],
+      "exercises": [
+        {
+          "id": "pa1_class_1",
+          "kind": "multipleChoice",
+          "prompt": "What is “der Stift”?",
+          "options": [
+            "a pen",
+            "a book",
+            "a chair"
+          ],
+          "answer": "a pen",
+          "explanation": "der Stift is a pen or pencil.",
+          "skills": [
+            "classroom"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_class_2",
+          "kind": "multipleChoice",
+          "prompt": "Which article goes with “Tafel”?",
+          "options": [
+            "der",
+            "die",
+            "das"
+          ],
+          "answer": "die",
+          "explanation": "die Tafel, the board.",
+          "skills": [
+            "classroom",
+            "definite_articles"
+          ],
+          "area": "grammar"
+        },
+        {
+          "id": "pa1_class_3",
+          "kind": "fillBlank",
+          "prompt": "Type the article: “___ Heft”",
+          "answer": "das",
+          "explanation": "das Heft, the exercise book.",
+          "skills": [
+            "classroom",
+            "definite_articles"
+          ],
+          "area": "grammar"
+        },
+        {
+          "id": "pa1_class_4",
+          "kind": "listening",
+          "prompt": "Listen. What is the person looking for?",
+          "audioText": "Wo ist der Radiergummi?",
+          "options": [
+            "the eraser",
+            "the pen",
+            "the board"
+          ],
+          "answer": "the eraser",
+          "explanation": "der Radiergummi is the eraser. Wo ist …? asks where something is.",
+          "skills": [
+            "classroom"
+          ],
+          "area": "listening"
+        },
+        {
+          "id": "pa1_class_5",
+          "kind": "translation",
+          "prompt": "Translate into German: “the pen and the exercise book”",
+          "answer": "der Stift und das Heft",
+          "explanation": "der Stift und das Heft.",
+          "skills": [
+            "classroom",
+            "definite_articles"
+          ],
+          "area": "writing",
+          "alternatives": [
+            "Der Stift und das Heft"
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Stift",
+          "en": "pen, pencil",
+          "article": "der",
+          "example": "Hast du einen Stift?",
+          "exampleEn": "Do you have a pen?"
+        },
+        {
+          "de": "Heft",
+          "en": "exercise book",
+          "article": "das",
+          "example": "Das Heft ist neu.",
+          "exampleEn": "The exercise book is new."
+        },
+        {
+          "de": "Tafel",
+          "en": "board",
+          "article": "die",
+          "example": "Das Wort steht an der Tafel.",
+          "exampleEn": "The word is on the board."
+        },
+        {
+          "de": "Radiergummi",
+          "en": "eraser",
+          "article": "der",
+          "example": "Wo ist der Radiergummi?",
+          "exampleEn": "Where is the eraser?"
+        },
+        {
+          "de": "Blatt",
+          "en": "sheet (of paper)",
+          "article": "das",
+          "example": "Ein Blatt Papier, bitte.",
+          "exampleEn": "A sheet of paper, please."
+        }
+      ],
+      "topics": [
+        "Study",
+        "Everyday life"
+      ],
+      "requires": [
+        "pre_a1_people"
+      ]
+    },
+    {
+      "id": "pre_a1_what_is_this",
+      "level": "preA1",
+      "unit": "First words",
+      "title": "What is this? Who is that?",
+      "durationMinutes": 10,
+      "objective": "Ask what something is and who someone is, and answer with Das ist … .",
+      "introduction": "Das ist … means both “this is” and “that is”. It works for things and for people: Das ist ein Stift. Das ist Tom. Ask Was ist das? about things and Wer ist das? about people.",
+      "examples": [
+        "Was ist das? — What is this?",
+        "Das ist ein Stift. — This is a pen.",
+        "Wer ist das? Das ist Anna. — Who is that? That is Anna."
+      ],
+      "exercises": [
+        {
+          "id": "pa1_this_1",
+          "kind": "multipleChoice",
+          "prompt": "You point at a person in a photo. What do you ask?",
+          "options": [
+            "Wer ist das?",
+            "Was ist das?",
+            "Wie bitte?"
+          ],
+          "answer": "Wer ist das?",
+          "explanation": "wer asks about people, was about things.",
+          "skills": [
+            "questions"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_this_2",
+          "kind": "multipleChoice",
+          "prompt": "You point at an object you don’t know. What do you ask?",
+          "options": [
+            "Was ist das?",
+            "Wer ist das?",
+            "Wie heißt du?"
+          ],
+          "answer": "Was ist das?",
+          "explanation": "was asks about things.",
+          "skills": [
+            "questions"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_this_3",
+          "kind": "wordOrder",
+          "prompt": "Build the answer: “That is a pen.”",
+          "options": [
+            "Stift",
+            "ist",
+            "Das",
+            "ein"
+          ],
+          "answer": "Das ist ein Stift",
+          "explanation": "Das ist ein Stift. The verb ist comes second.",
+          "skills": [
+            "word_order"
+          ],
+          "area": "grammar"
+        },
+        {
+          "id": "pa1_this_4",
+          "kind": "fillBlank",
+          "prompt": "Complete: “___ ist das? — Das ist Tom.”",
+          "answer": "Wer",
+          "explanation": "Tom is a person, so the question is Wer ist das?",
+          "skills": [
+            "questions"
+          ],
+          "area": "grammar"
+        },
+        {
+          "id": "pa1_this_5",
+          "kind": "multipleChoice",
+          "prompt": "Read. Who is the last person Tom shows Lena?",
+          "options": [
+            "his grandpa",
+            "his brother",
+            "his teacher"
+          ],
+          "context": "Lena: Was ist das?\nTom: Das ist ein Foto. Das ist meine Familie.\nLena: Und wer ist das?\nTom: Das ist mein Opa.",
+          "answer": "his grandpa",
+          "explanation": "Tom says Das ist mein Opa: that is my grandpa.",
+          "skills": [
+            "questions",
+            "reading_dialogues"
+          ],
+          "area": "reading"
+        },
+        {
+          "id": "pa1_this_6",
+          "kind": "translation",
+          "prompt": "Translate into German: “Who is that?”",
+          "answer": "Wer ist das?",
+          "explanation": "Wer ist das? is for people.",
+          "skills": [
+            "questions"
+          ],
+          "area": "writing"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Was ist das?",
+          "en": "What is this? What is that?",
+          "example": "Was ist das? Das ist ein Heft.",
+          "exampleEn": "What is this? It is an exercise book."
+        },
+        {
+          "de": "Wer ist das?",
+          "en": "Who is that?",
+          "example": "Wer ist das? Das ist Anna.",
+          "exampleEn": "Who is that? That is Anna."
+        },
+        {
+          "de": "Das ist",
+          "en": "this is, that is",
+          "example": "Das ist mein Bruder.",
+          "exampleEn": "This is my brother."
+        },
+        {
+          "de": "da",
+          "en": "there",
+          "example": "Der Bus ist da.",
+          "exampleEn": "The bus is there."
+        },
+        {
+          "de": "dort",
+          "en": "over there",
+          "example": "Dort ist der Bahnhof.",
+          "exampleEn": "The station is over there."
+        }
+      ],
+      "topics": [
+        "Everyday life"
+      ],
+      "requires": [
+        "pre_a1_classroom"
+      ]
+    },
+    {
+      "id": "pre_a1_feelings",
+      "level": "preA1",
+      "unit": "First words",
+      "title": "How do you feel?",
+      "durationMinutes": 8,
+      "objective": "Say how you feel with Ich bin … .",
+      "introduction": "Ich bin means “I am”. Add one word and you can say how you feel: Ich bin hungrig. Ask a friend with Bist du …? You will also hear Ich habe Hunger, which means the same as Ich bin hungrig.",
+      "examples": [
+        "Ich bin hungrig. — I am hungry.",
+        "Ich bin satt. — I am full.",
+        "Bist du wach? — Are you awake?"
+      ],
+      "exercises": [
+        {
+          "id": "pa1_feel_1",
+          "kind": "multipleChoice",
+          "prompt": "What does “Ich bin durstig” mean?",
+          "options": [
+            "I am thirsty.",
+            "I am hungry.",
+            "I am tired."
+          ],
+          "answer": "I am thirsty.",
+          "explanation": "durstig means thirsty; hungrig means hungry.",
+          "skills": [
+            "feelings"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_feel_2",
+          "kind": "multipleChoice",
+          "prompt": "After a big meal someone offers you more. What do you say?",
+          "options": [
+            "Danke, ich bin satt.",
+            "Ich bin hungrig.",
+            "Ich bin durstig."
+          ],
+          "answer": "Danke, ich bin satt.",
+          "explanation": "satt means full after eating.",
+          "skills": [
+            "feelings"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_feel_3",
+          "kind": "fillBlank",
+          "prompt": "Complete: “Ich ___ wach.” (I am awake.)",
+          "answer": "bin",
+          "explanation": "With ich, sein becomes bin: ich bin.",
+          "skills": [
+            "feelings",
+            "sein"
+          ],
+          "area": "grammar"
+        },
+        {
+          "id": "pa1_feel_4",
+          "kind": "wordOrder",
+          "prompt": "Build the sentence: “I am glad.”",
+          "options": [
+            "froh",
+            "bin",
+            "Ich"
+          ],
+          "answer": "Ich bin froh",
+          "explanation": "Ich bin froh. The verb bin comes second.",
+          "skills": [
+            "feelings",
+            "word_order"
+          ],
+          "area": "grammar"
+        },
+        {
+          "id": "pa1_feel_5",
+          "kind": "translation",
+          "prompt": "Translate into German: “I am hungry.”",
+          "answer": "Ich bin hungrig",
+          "explanation": "Ich bin hungrig. Ich habe Hunger is just as good.",
+          "skills": [
+            "feelings"
+          ],
+          "area": "writing",
+          "alternatives": [
+            "Ich habe Hunger"
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "hungrig",
+          "en": "hungry",
+          "example": "Ich bin sehr hungrig.",
+          "exampleEn": "I am very hungry."
+        },
+        {
+          "de": "durstig",
+          "en": "thirsty",
+          "example": "Bist du durstig?",
+          "exampleEn": "Are you thirsty?"
+        },
+        {
+          "de": "satt",
+          "en": "full (after eating)",
+          "example": "Danke, ich bin satt.",
+          "exampleEn": "Thanks, I am full."
+        },
+        {
+          "de": "wach",
+          "en": "awake",
+          "example": "Bist du schon wach?",
+          "exampleEn": "Are you awake yet?"
+        },
+        {
+          "de": "froh",
+          "en": "glad",
+          "example": "Ich bin froh, dass du da bist.",
+          "exampleEn": "I am glad you are here."
+        }
+      ],
+      "topics": [
+        "Everyday life",
+        "Food"
+      ],
+      "requires": [
+        "pre_a1_what_is_this"
+      ]
+    },
+    {
+      "id": "pre_a1_drinks",
+      "level": "preA1",
+      "unit": "First words",
+      "title": "Drinks",
+      "durationMinutes": 8,
+      "objective": "Name everyday drinks and ask for one with bitte.",
+      "introduction": "To order, name the drink and add bitte: Ein Bier, bitte. Eine Cola, bitte. With a der word it becomes einen: Einen Tee, bitte. You will learn why in A1.",
+      "examples": [
+        "Eine Cola, bitte. — A cola, please.",
+        "Einen Tee, bitte. — A tea, please.",
+        "Der Wein ist gut. — The wine is good."
+      ],
+      "exercises": [
+        {
+          "id": "pa1_drink_1",
+          "kind": "multipleChoice",
+          "prompt": "What is “der Saft”?",
+          "options": [
+            "juice",
+            "tea",
+            "wine"
+          ],
+          "answer": "juice",
+          "explanation": "der Saft is juice, for example Orangensaft.",
+          "skills": [
+            "food_words"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_drink_2",
+          "kind": "multipleChoice",
+          "prompt": "Which article goes with “Cola”?",
+          "options": [
+            "der",
+            "die",
+            "das"
+          ],
+          "answer": "die",
+          "explanation": "die Cola, so you order eine Cola.",
+          "skills": [
+            "food_words",
+            "definite_articles"
+          ],
+          "area": "grammar"
+        },
+        {
+          "id": "pa1_drink_3",
+          "kind": "multipleChoice",
+          "prompt": "Which order is correct?",
+          "options": [
+            "Eine Cola, bitte.",
+            "Ein Cola, bitte.",
+            "Einen Cola, bitte."
+          ],
+          "answer": "Eine Cola, bitte.",
+          "explanation": "Cola is a die word, so it is eine Cola.",
+          "skills": [
+            "ordering_food"
+          ],
+          "area": "grammar"
+        },
+        {
+          "id": "pa1_drink_4",
+          "kind": "listening",
+          "prompt": "Listen. What does the guest order?",
+          "audioText": "Ein Bier und einen Tee, bitte.",
+          "options": [
+            "a beer and a tea",
+            "a wine and a tea",
+            "a beer and a juice"
+          ],
+          "answer": "a beer and a tea",
+          "explanation": "Ein Bier und einen Tee: a beer and a tea.",
+          "skills": [
+            "ordering_food"
+          ],
+          "area": "listening"
+        },
+        {
+          "id": "pa1_drink_5",
+          "kind": "translation",
+          "prompt": "Translate into German: “A beer, please.”",
+          "answer": "Ein Bier, bitte",
+          "explanation": "das Bier, so it is ein Bier.",
+          "skills": [
+            "ordering_food"
+          ],
+          "area": "writing",
+          "alternatives": [
+            "Ein Bier bitte"
+          ]
+        },
+        {
+          "id": "pa1_drink_6",
+          "kind": "speaking",
+          "prompt": "Say in German: “A cola, please.”",
+          "answer": "Eine Cola, bitte",
+          "explanation": "Eine Cola, bitte. Short and polite.",
+          "skills": [
+            "ordering_food",
+            "speaking_practice"
+          ],
+          "area": "speaking"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Tee",
+          "en": "tea",
+          "article": "der",
+          "example": "Der Tee ist heiß.",
+          "exampleEn": "The tea is hot."
+        },
+        {
+          "de": "Saft",
+          "en": "juice",
+          "article": "der",
+          "example": "Der Saft ist kalt.",
+          "exampleEn": "The juice is cold."
+        },
+        {
+          "de": "Cola",
+          "en": "cola",
+          "article": "die",
+          "example": "Eine Cola, bitte.",
+          "exampleEn": "A cola, please."
+        },
+        {
+          "de": "Bier",
+          "en": "beer",
+          "article": "das",
+          "example": "Ein Bier, bitte.",
+          "exampleEn": "A beer, please."
+        },
+        {
+          "de": "Wein",
+          "en": "wine",
+          "article": "der",
+          "example": "Der Wein ist gut.",
+          "exampleEn": "The wine is good."
+        }
+      ],
+      "topics": [
+        "Food",
+        "Travel"
+      ],
+      "requires": [
+        "pre_a1_feelings"
+      ]
+    },
+    {
+      "id": "pre_a1_food",
+      "level": "preA1",
+      "unit": "First words",
+      "title": "Food you know",
+      "durationMinutes": 8,
+      "objective": "Name some popular foods with their articles.",
+      "introduction": "Food words are good for practising articles. die Nudeln is plural, like English “noodles”, so it takes sind: Die Nudeln sind lecker.",
+      "examples": [
+        "die Pizza — the pizza",
+        "Die Wurst ist lecker. — The sausage is tasty.",
+        "Die Nudeln sind fertig. — The pasta is ready."
+      ],
+      "exercises": [
+        {
+          "id": "pa1_food_1",
+          "kind": "multipleChoice",
+          "prompt": "What is “das Hähnchen”?",
+          "options": [
+            "chicken",
+            "sausage",
+            "fish"
+          ],
+          "answer": "chicken",
+          "explanation": "das Hähnchen is chicken. Like Mädchen, it ends in -chen, so it is das.",
+          "skills": [
+            "food_words"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_food_2",
+          "kind": "multipleChoice",
+          "prompt": "Which article goes with “Joghurt”?",
+          "options": [
+            "der",
+            "die",
+            "das"
+          ],
+          "answer": "der",
+          "explanation": "der Joghurt. In Austria you may also hear das Joghurt.",
+          "skills": [
+            "food_words",
+            "definite_articles"
+          ],
+          "area": "grammar"
+        },
+        {
+          "id": "pa1_food_3",
+          "kind": "fillBlank",
+          "prompt": "Complete: “Die Nudeln ___ lecker.” (are)",
+          "answer": "sind",
+          "explanation": "Nudeln is plural, so the verb is sind.",
+          "skills": [
+            "food_words",
+            "sein"
+          ],
+          "area": "grammar"
+        },
+        {
+          "id": "pa1_food_4",
+          "kind": "multipleChoice",
+          "prompt": "Read the menu. Which dish comes with rice?",
+          "options": [
+            "Hähnchen",
+            "Pizza",
+            "Nudeln"
+          ],
+          "context": "Speisekarte\nPizza Margherita: 9,50 €\nNudeln mit Tomaten: 8,00 €\nHähnchen mit Reis: 11,00 €",
+          "answer": "Hähnchen",
+          "explanation": "Hähnchen mit Reis: chicken with rice.",
+          "skills": [
+            "food_words",
+            "reading_notices"
+          ],
+          "area": "reading"
+        },
+        {
+          "id": "pa1_food_5",
+          "kind": "translation",
+          "prompt": "Translate into German: “The pizza is good.”",
+          "answer": "Die Pizza ist gut",
+          "explanation": "die Pizza, so: Die Pizza ist gut.",
+          "skills": [
+            "food_words"
+          ],
+          "area": "writing"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Pizza",
+          "en": "pizza",
+          "article": "die",
+          "example": "Die Pizza ist heiß.",
+          "exampleEn": "The pizza is hot."
+        },
+        {
+          "de": "Wurst",
+          "en": "sausage",
+          "article": "die",
+          "example": "Die Wurst ist lecker.",
+          "exampleEn": "The sausage is tasty."
+        },
+        {
+          "de": "Nudeln",
+          "en": "pasta, noodles",
+          "article": "die",
+          "example": "Die Nudeln sind fertig.",
+          "exampleEn": "The pasta is ready."
+        },
+        {
+          "de": "Hähnchen",
+          "en": "chicken (to eat)",
+          "article": "das",
+          "example": "Das Hähnchen ist gut.",
+          "exampleEn": "The chicken is good."
+        },
+        {
+          "de": "Joghurt",
+          "en": "yoghurt",
+          "article": "der",
+          "example": "Der Joghurt ist im Kühlschrank.",
+          "exampleEn": "The yoghurt is in the fridge."
+        }
+      ],
+      "topics": [
+        "Food",
+        "Everyday life"
+      ],
+      "requires": [
+        "pre_a1_drinks"
+      ]
+    },
+    {
+      "id": "pre_a1_counting",
+      "level": "preA1",
+      "unit": "First words",
+      "title": "Zero and counting",
+      "durationMinutes": 8,
+      "objective": "Say zero, read numbers digit by digit, and do simple sums.",
+      "introduction": "null is zero. Phone numbers are read one digit at a time: null, eins, sieben, drei. On the phone many people say zwo instead of zwei, so it does not sound like drei.",
+      "examples": [
+        "null, eins, zwei, drei — zero, one, two, three",
+        "Zwei plus drei ist fünf. — Two plus three is five.",
+        "Die Hausnummer ist sieben. — The house number is seven."
+      ],
+      "exercises": [
+        {
+          "id": "pa1_count_1",
+          "kind": "multipleChoice",
+          "prompt": "Which number is “null”?",
+          "options": [
+            "0",
+            "10",
+            "100"
+          ],
+          "answer": "0",
+          "explanation": "null is zero.",
+          "skills": [
+            "numbers"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_count_2",
+          "kind": "multipleChoice",
+          "prompt": "Vier plus fünf ist …",
+          "options": [
+            "neun",
+            "acht",
+            "zehn"
+          ],
+          "answer": "neun",
+          "explanation": "4 + 5 = 9: vier plus fünf ist neun.",
+          "skills": [
+            "numbers"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_count_3",
+          "kind": "listening",
+          "prompt": "Listen. Which number do you hear?",
+          "audioText": "Meine Nummer ist null, eins, sieben, drei.",
+          "options": [
+            "0173",
+            "0137",
+            "0183"
+          ],
+          "answer": "0173",
+          "explanation": "null, eins, sieben, drei: 0173.",
+          "skills": [
+            "numbers",
+            "listening_numbers"
+          ],
+          "area": "listening"
+        },
+        {
+          "id": "pa1_count_4",
+          "kind": "fillBlank",
+          "prompt": "Type the German word for 0:",
+          "answer": "null",
+          "explanation": "null is zero.",
+          "skills": [
+            "numbers"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_count_5",
+          "kind": "translation",
+          "prompt": "Translate into German: “Three plus three is six.”",
+          "answer": "Drei plus drei ist sechs",
+          "explanation": "Drei plus drei ist sechs. You will also hear sind.",
+          "skills": [
+            "numbers"
+          ],
+          "area": "writing",
+          "alternatives": [
+            "Drei plus drei sind sechs"
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "null",
+          "en": "zero",
+          "example": "Null Fehler, super!",
+          "exampleEn": "Zero mistakes, great!"
+        },
+        {
+          "de": "plus",
+          "en": "plus",
+          "example": "Zwei plus drei ist fünf.",
+          "exampleEn": "Two plus three is five."
+        },
+        {
+          "de": "zählen",
+          "en": "to count",
+          "example": "Das Kind zählt bis zehn.",
+          "exampleEn": "The child counts to ten."
+        },
+        {
+          "de": "Nummer",
+          "en": "number (of a phone, room, house)",
+          "article": "die",
+          "example": "Die Nummer ist falsch.",
+          "exampleEn": "The number is wrong."
+        },
+        {
+          "de": "Hausnummer",
+          "en": "house number",
+          "article": "die",
+          "example": "Die Hausnummer ist acht.",
+          "exampleEn": "The house number is eight."
+        }
+      ],
+      "topics": [
+        "Numbers",
+        "Everyday life"
+      ],
+      "requires": [
+        "pre_a1_numbers",
+        "pre_a1_food"
+      ]
+    },
+    {
+      "id": "pre_a1_signs",
+      "level": "preA1",
+      "unit": "First words",
+      "title": "Signs you will see",
+      "durationMinutes": 8,
+      "objective": "Understand the one-word signs on doors and in buildings.",
+      "introduction": "Many signs are a single word. Eingang and Ausgang show the way in and out, Ziehen and Drücken are on doors, and Damen and Herren are on toilet doors.",
+      "examples": [
+        "Eingang — entrance",
+        "Ziehen — pull",
+        "Damen / Herren — ladies / gents"
+      ],
+      "exercises": [
+        {
+          "id": "pa1_sign_1",
+          "kind": "multipleChoice",
+          "prompt": "A door says “Ziehen”. What do you do?",
+          "options": [
+            "pull",
+            "push",
+            "wait"
+          ],
+          "answer": "pull",
+          "explanation": "Ziehen means pull. Drücken means push.",
+          "skills": [
+            "reading_signs"
+          ],
+          "area": "reading"
+        },
+        {
+          "id": "pa1_sign_2",
+          "kind": "multipleChoice",
+          "prompt": "You want to leave the building. Which sign do you follow?",
+          "options": [
+            "Ausgang",
+            "Eingang",
+            "Kasse"
+          ],
+          "answer": "Ausgang",
+          "explanation": "Ausgang is the exit: aus means out.",
+          "skills": [
+            "reading_signs"
+          ],
+          "area": "reading"
+        },
+        {
+          "id": "pa1_sign_3",
+          "kind": "multipleChoice",
+          "prompt": "Which toilet door is for women?",
+          "options": [
+            "Damen",
+            "Herren",
+            "Kasse"
+          ],
+          "answer": "Damen",
+          "explanation": "Damen means ladies; Herren means gentlemen.",
+          "skills": [
+            "reading_signs"
+          ],
+          "area": "reading"
+        },
+        {
+          "id": "pa1_sign_4",
+          "kind": "multipleChoice",
+          "prompt": "Read the sign. Where is the entrance?",
+          "options": [
+            "on the left",
+            "on the right",
+            "straight ahead"
+          ],
+          "context": "Kino Astra\nEingang: links ←\nAusgang: rechts →",
+          "answer": "on the left",
+          "explanation": "links means left and rechts means right.",
+          "skills": [
+            "reading_signs"
+          ],
+          "area": "reading"
+        },
+        {
+          "id": "pa1_sign_5",
+          "kind": "fillBlank",
+          "prompt": "The opposite of “Eingang” is “___”.",
+          "answer": "Ausgang",
+          "explanation": "ein means in, aus means out: Eingang and Ausgang.",
+          "skills": [
+            "reading_signs"
+          ],
+          "area": "vocabulary"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Eingang",
+          "en": "entrance",
+          "article": "der",
+          "example": "Der Eingang ist links.",
+          "exampleEn": "The entrance is on the left."
+        },
+        {
+          "de": "Ausgang",
+          "en": "exit",
+          "article": "der",
+          "example": "Wo ist der Ausgang?",
+          "exampleEn": "Where is the exit?"
+        },
+        {
+          "de": "ziehen",
+          "en": "to pull",
+          "example": "Hier ziehen, nicht drücken.",
+          "exampleEn": "Pull here, don’t push."
+        },
+        {
+          "de": "Damen",
+          "en": "ladies (on signs)",
+          "article": "die",
+          "example": "Die Toilette für Damen ist oben.",
+          "exampleEn": "The ladies’ toilet is upstairs."
+        },
+        {
+          "de": "Herren",
+          "en": "gentlemen, gents (on signs)",
+          "article": "die",
+          "example": "Die Toilette für Herren ist unten.",
+          "exampleEn": "The gents’ toilet is downstairs."
+        }
+      ],
+      "topics": [
+        "Town",
+        "Travel"
+      ],
+      "requires": [
+        "pre_a1_counting"
+      ]
+    },
+    {
+      "id": "pre_a1_colours",
+      "level": "preA1",
+      "unit": "First words",
+      "title": "Colours around you",
+      "durationMinutes": 8,
+      "objective": "Name more colours and say what colour something is.",
+      "introduction": "Put a colour after ist and it needs no ending: Die Katze ist grau. rosa and orange never change at all. bunt means many colours at once.",
+      "examples": [
+        "Der Tisch ist braun. — The table is brown.",
+        "Die Blume ist rosa. — The flower is pink.",
+        "Das Bild ist bunt. — The picture is colourful."
+      ],
+      "exercises": [
+        {
+          "id": "pa1_colour_1",
+          "kind": "multipleChoice",
+          "prompt": "What colour is “grau”?",
+          "options": [
+            "grey",
+            "green",
+            "brown"
+          ],
+          "answer": "grey",
+          "explanation": "grau is grey. grün is green and braun is brown.",
+          "skills": [
+            "colours"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_colour_2",
+          "kind": "multipleChoice",
+          "prompt": "A picture has red, blue, green and yellow in it. It is …",
+          "options": [
+            "bunt",
+            "braun",
+            "grau"
+          ],
+          "answer": "bunt",
+          "explanation": "bunt means colourful, with many colours.",
+          "skills": [
+            "colours"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_colour_3",
+          "kind": "listening",
+          "prompt": "Listen. What colour is the bag?",
+          "audioText": "Meine Tasche ist braun.",
+          "options": [
+            "brown",
+            "pink",
+            "orange"
+          ],
+          "answer": "brown",
+          "explanation": "braun is brown.",
+          "skills": [
+            "colours"
+          ],
+          "area": "listening"
+        },
+        {
+          "id": "pa1_colour_4",
+          "kind": "fillBlank",
+          "prompt": "Type the German word for “pink”:",
+          "answer": "rosa",
+          "explanation": "rosa is pink. It never takes an ending.",
+          "skills": [
+            "colours"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_colour_5",
+          "kind": "translation",
+          "prompt": "Translate into German: “The table is brown.”",
+          "answer": "Der Tisch ist braun",
+          "explanation": "der Tisch + ist braun. The colour after ist has no ending.",
+          "skills": [
+            "colours",
+            "sein"
+          ],
+          "area": "writing"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "grau",
+          "en": "grey",
+          "example": "Die Katze ist grau.",
+          "exampleEn": "The cat is grey."
+        },
+        {
+          "de": "braun",
+          "en": "brown",
+          "example": "Der Tisch ist braun.",
+          "exampleEn": "The table is brown."
+        },
+        {
+          "de": "orange",
+          "en": "orange",
+          "example": "Die Tasche ist orange.",
+          "exampleEn": "The bag is orange."
+        },
+        {
+          "de": "rosa",
+          "en": "pink",
+          "example": "Die Blume ist rosa.",
+          "exampleEn": "The flower is pink."
+        },
+        {
+          "de": "bunt",
+          "en": "colourful",
+          "example": "Das Bild ist bunt.",
+          "exampleEn": "The picture is colourful."
+        }
+      ],
+      "topics": [
+        "Describing things",
+        "Everyday life"
+      ],
+      "requires": [
+        "pre_a1_signs"
+      ]
+    },
+    {
+      "id": "pre_a1_relatives",
+      "level": "preA1",
+      "unit": "First words",
+      "title": "Mum, dad and relatives",
+      "durationMinutes": 8,
+      "objective": "Name close relatives with the words families really use.",
+      "introduction": "Children and adults alike say Mama and Papa at home. Onkel, Tante, Cousin and Cousine are easy to remember because they look like English and French. Cousin is a man, Cousine a woman.",
+      "examples": [
+        "Das ist meine Mama. — This is my mum.",
+        "Mein Onkel wohnt in Wien. — My uncle lives in Vienna.",
+        "die Tante, die Cousine — the aunt, the (female) cousin"
+      ],
+      "exercises": [
+        {
+          "id": "pa1_relative_1",
+          "kind": "multipleChoice",
+          "prompt": "What is “die Tante”?",
+          "options": [
+            "aunt",
+            "uncle",
+            "grandma"
+          ],
+          "answer": "aunt",
+          "explanation": "die Tante is the aunt; der Onkel is the uncle.",
+          "skills": [
+            "family_words"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_relative_2",
+          "kind": "multipleChoice",
+          "prompt": "Your female cousin is …",
+          "options": [
+            "die Cousine",
+            "der Cousin",
+            "die Tante"
+          ],
+          "answer": "die Cousine",
+          "explanation": "die Cousine is a female cousin; der Cousin is a male cousin.",
+          "skills": [
+            "family_words"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_relative_3",
+          "kind": "multipleChoice",
+          "prompt": "Which article goes with “Onkel”?",
+          "options": [
+            "der",
+            "die",
+            "das"
+          ],
+          "answer": "der",
+          "explanation": "der Onkel: men in the family are der words.",
+          "skills": [
+            "family_words",
+            "definite_articles"
+          ],
+          "area": "grammar"
+        },
+        {
+          "id": "pa1_relative_4",
+          "kind": "listening",
+          "prompt": "Listen. Who is in Berlin?",
+          "audioText": "Mein Papa ist in Berlin. Meine Mama ist zu Hause.",
+          "options": [
+            "dad",
+            "mum",
+            "uncle"
+          ],
+          "answer": "dad",
+          "explanation": "Papa is dad. Mama is at home.",
+          "skills": [
+            "family_words"
+          ],
+          "area": "listening"
+        },
+        {
+          "id": "pa1_relative_5",
+          "kind": "translation",
+          "prompt": "Translate into German: “This is my mum.”",
+          "answer": "Das ist meine Mama",
+          "explanation": "Das ist meine Mama. Mama is a die word, so it is meine.",
+          "skills": [
+            "family_words"
+          ],
+          "area": "writing",
+          "alternatives": [
+            "Das ist meine Mutter"
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Mama",
+          "en": "mum",
+          "article": "die",
+          "example": "Das ist meine Mama.",
+          "exampleEn": "This is my mum."
+        },
+        {
+          "de": "Papa",
+          "en": "dad",
+          "article": "der",
+          "example": "Papa kocht heute.",
+          "exampleEn": "Dad is cooking today."
+        },
+        {
+          "de": "Onkel",
+          "en": "uncle",
+          "article": "der",
+          "example": "Mein Onkel wohnt in Wien.",
+          "exampleEn": "My uncle lives in Vienna."
+        },
+        {
+          "de": "Tante",
+          "en": "aunt",
+          "article": "die",
+          "example": "Die Tante heißt Rosa.",
+          "exampleEn": "The aunt is called Rosa."
+        },
+        {
+          "de": "Cousine",
+          "en": "cousin (female)",
+          "article": "die",
+          "example": "Meine Cousine ist zehn.",
+          "exampleEn": "My cousin is ten."
+        }
+      ],
+      "topics": [
+        "Family"
+      ],
+      "requires": [
+        "pre_a1_colours"
+      ]
+    },
+    {
+      "id": "pre_a1_home_things",
+      "level": "preA1",
+      "unit": "First words",
+      "title": "Around the house",
+      "durationMinutes": 8,
+      "objective": "Name a few things you see at home, with their articles.",
+      "introduction": "Look around your room and name what you see in German. Say the article every time: das Fenster, der Spiegel, die Treppe. Saying it aloud is the fastest way to remember it.",
+      "examples": [
+        "das Fenster — the window",
+        "Der Spiegel ist im Bad. — The mirror is in the bathroom.",
+        "Die Treppe ist hier. — The stairs are here."
+      ],
+      "exercises": [
+        {
+          "id": "pa1_home_1",
+          "kind": "multipleChoice",
+          "prompt": "What is “das Fenster”?",
+          "options": [
+            "the window",
+            "the door",
+            "the floor"
+          ],
+          "answer": "the window",
+          "explanation": "das Fenster is the window; die Tür is the door.",
+          "skills": [
+            "home"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_home_2",
+          "kind": "multipleChoice",
+          "prompt": "Which article goes with “Spiegel”?",
+          "options": [
+            "der",
+            "die",
+            "das"
+          ],
+          "answer": "der",
+          "explanation": "der Spiegel, the mirror.",
+          "skills": [
+            "home",
+            "definite_articles"
+          ],
+          "area": "grammar"
+        },
+        {
+          "id": "pa1_home_3",
+          "kind": "fillBlank",
+          "prompt": "Type the article: “___ Treppe”",
+          "answer": "die",
+          "explanation": "die Treppe, the stairs. In German it is one word, not plural.",
+          "skills": [
+            "home",
+            "definite_articles"
+          ],
+          "area": "grammar"
+        },
+        {
+          "id": "pa1_home_4",
+          "kind": "listening",
+          "prompt": "Listen. Where is the cat?",
+          "audioText": "Die Katze ist auf dem Teppich.",
+          "options": [
+            "on the rug",
+            "at the window",
+            "on the stairs"
+          ],
+          "answer": "on the rug",
+          "explanation": "der Teppich is the rug or carpet.",
+          "skills": [
+            "home"
+          ],
+          "area": "listening"
+        },
+        {
+          "id": "pa1_home_5",
+          "kind": "translation",
+          "prompt": "Translate into German: “The window is open.”",
+          "answer": "Das Fenster ist offen",
+          "explanation": "das Fenster + ist offen.",
+          "skills": [
+            "home"
+          ],
+          "area": "writing"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Fenster",
+          "en": "window",
+          "article": "das",
+          "example": "Das Fenster ist offen.",
+          "exampleEn": "The window is open."
+        },
+        {
+          "de": "Spiegel",
+          "en": "mirror",
+          "article": "der",
+          "example": "Der Spiegel ist im Bad.",
+          "exampleEn": "The mirror is in the bathroom."
+        },
+        {
+          "de": "Treppe",
+          "en": "stairs, staircase",
+          "article": "die",
+          "example": "Die Treppe ist hier.",
+          "exampleEn": "The stairs are here."
+        },
+        {
+          "de": "Teppich",
+          "en": "rug, carpet",
+          "article": "der",
+          "example": "Der Teppich ist rot.",
+          "exampleEn": "The rug is red."
+        },
+        {
+          "de": "Boden",
+          "en": "floor",
+          "article": "der",
+          "example": "Das Buch liegt auf dem Boden.",
+          "exampleEn": "The book is on the floor."
+        }
+      ],
+      "topics": [
+        "Home"
+      ],
+      "requires": [
+        "pre_a1_relatives"
+      ]
+    },
+    {
+      "id": "pre_a1_farm_animals",
+      "level": "preA1",
+      "unit": "First words",
+      "title": "Animals on the farm",
+      "durationMinutes": 8,
+      "objective": "Name farm animals and what they say.",
+      "introduction": "Animal words are a fun way to practise articles. German animals make their own sounds too: a cow says muh, a duck says quak and a sheep says mäh.",
+      "examples": [
+        "die Kuh — the cow",
+        "Das Schaf sagt mäh. — The sheep says baa.",
+        "Der Hase ist schnell. — The hare is fast."
+      ],
+      "exercises": [
+        {
+          "id": "pa1_farm_1",
+          "kind": "multipleChoice",
+          "prompt": "What is “das Schwein”?",
+          "options": [
+            "the pig",
+            "the sheep",
+            "the cow"
+          ],
+          "answer": "the pig",
+          "explanation": "das Schwein is the pig. Schwein gehabt! also means “lucky!”",
+          "skills": [
+            "animals"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_farm_2",
+          "kind": "multipleChoice",
+          "prompt": "Which animal says “muh”?",
+          "options": [
+            "die Kuh",
+            "die Ente",
+            "das Schaf"
+          ],
+          "answer": "die Kuh",
+          "explanation": "die Kuh says muh. The duck says quak and the sheep says mäh.",
+          "skills": [
+            "animals"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_farm_3",
+          "kind": "multipleChoice",
+          "prompt": "Which article goes with “Ente”?",
+          "options": [
+            "der",
+            "die",
+            "das"
+          ],
+          "answer": "die",
+          "explanation": "die Ente, the duck.",
+          "skills": [
+            "animals",
+            "definite_articles"
+          ],
+          "area": "grammar"
+        },
+        {
+          "id": "pa1_farm_4",
+          "kind": "listening",
+          "prompt": "Listen. Which animal is in the garden?",
+          "audioText": "Im Garten ist ein Hase.",
+          "options": [
+            "a hare",
+            "a duck",
+            "a pig"
+          ],
+          "answer": "a hare",
+          "explanation": "der Hase is a hare or rabbit.",
+          "skills": [
+            "animals"
+          ],
+          "area": "listening"
+        },
+        {
+          "id": "pa1_farm_5",
+          "kind": "translation",
+          "prompt": "Translate into German: “The cow is big.”",
+          "answer": "Die Kuh ist groß",
+          "explanation": "die Kuh + ist groß.",
+          "skills": [
+            "animals"
+          ],
+          "area": "writing"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Kuh",
+          "en": "cow",
+          "article": "die",
+          "example": "Die Kuh ist groß.",
+          "exampleEn": "The cow is big."
+        },
+        {
+          "de": "Schwein",
+          "en": "pig",
+          "article": "das",
+          "example": "Das Schwein ist rosa.",
+          "exampleEn": "The pig is pink."
+        },
+        {
+          "de": "Schaf",
+          "en": "sheep",
+          "article": "das",
+          "example": "Das Schaf sagt mäh.",
+          "exampleEn": "The sheep says baa."
+        },
+        {
+          "de": "Hase",
+          "en": "hare, rabbit",
+          "article": "der",
+          "example": "Der Hase ist schnell.",
+          "exampleEn": "The hare is fast."
+        },
+        {
+          "de": "Ente",
+          "en": "duck",
+          "article": "die",
+          "example": "Die Ente schwimmt.",
+          "exampleEn": "The duck is swimming."
+        }
+      ],
+      "topics": [
+        "Everyday life"
+      ],
+      "requires": [
+        "pre_a1_home_things"
+      ]
+    },
+    {
+      "id": "pre_a1_phone_wifi",
+      "level": "preA1",
+      "unit": "First words",
+      "title": "Phone and Wi-Fi",
+      "durationMinutes": 8,
+      "objective": "Ask for the Wi-Fi password and talk about your phone battery.",
+      "introduction": "Travellers need these words on day one. Germans say WLAN (VEE-lahn) for Wi-Fi, and das Passwort for the password. To charge your phone you need das Ladegerät, das Kabel and a free Steckdose.",
+      "examples": [
+        "Gibt es hier WLAN? — Is there Wi-Fi here?",
+        "Wie ist das Passwort? — What is the password?",
+        "Mein Handy ist leer. — My phone is dead."
+      ],
+      "exercises": [
+        {
+          "id": "pa1_phone_1",
+          "kind": "multipleChoice",
+          "prompt": "What do Germans call Wi-Fi?",
+          "options": [
+            "das WLAN",
+            "das Wifi-Netz",
+            "das Telefon"
+          ],
+          "answer": "das WLAN",
+          "explanation": "Wi-Fi is das WLAN, said “VEE-lahn”.",
+          "skills": [
+            "travel"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_phone_2",
+          "kind": "multipleChoice",
+          "prompt": "You need the Wi-Fi password in a café. What do you ask?",
+          "options": [
+            "Wie ist das Passwort?",
+            "Wie heißt du?",
+            "Wo ist der Ausgang?"
+          ],
+          "answer": "Wie ist das Passwort?",
+          "explanation": "Wie ist das Passwort? asks for the password.",
+          "skills": [
+            "travel",
+            "questions"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_phone_3",
+          "kind": "listening",
+          "prompt": "Listen. What does the person need?",
+          "audioText": "Mein Handy ist leer. Haben Sie ein Ladegerät?",
+          "options": [
+            "a charger",
+            "a password",
+            "a new phone"
+          ],
+          "answer": "a charger",
+          "explanation": "das Ladegerät is a charger.",
+          "skills": [
+            "travel"
+          ],
+          "area": "listening"
+        },
+        {
+          "id": "pa1_phone_4",
+          "kind": "fillBlank",
+          "prompt": "Type the German word for “socket” (it is a die word):",
+          "answer": "Steckdose",
+          "explanation": "die Steckdose: stecken (to plug in) + Dose (box).",
+          "skills": [
+            "travel"
+          ],
+          "area": "vocabulary",
+          "alternatives": [
+            "die Steckdose"
+          ]
+        },
+        {
+          "id": "pa1_phone_5",
+          "kind": "translation",
+          "prompt": "Translate into German: “What is the password?”",
+          "answer": "Wie ist das Passwort?",
+          "explanation": "German asks Wie ist …? (how is) for a password, not Was ist …?",
+          "skills": [
+            "travel",
+            "questions"
+          ],
+          "area": "writing",
+          "alternatives": [
+            "Was ist das Passwort?"
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "WLAN",
+          "en": "Wi-Fi",
+          "article": "das",
+          "example": "Gibt es hier WLAN?",
+          "exampleEn": "Is there Wi-Fi here?"
+        },
+        {
+          "de": "Steckdose",
+          "en": "socket, power outlet",
+          "article": "die",
+          "example": "Wo ist hier eine Steckdose?",
+          "exampleEn": "Where is there a socket here?"
+        },
+        {
+          "de": "Ladegerät",
+          "en": "charger",
+          "article": "das",
+          "example": "Haben Sie ein Ladegerät?",
+          "exampleEn": "Do you have a charger?"
+        },
+        {
+          "de": "Kabel",
+          "en": "cable",
+          "article": "das",
+          "example": "Das Kabel ist zu kurz.",
+          "exampleEn": "The cable is too short."
+        },
+        {
+          "de": "laden",
+          "en": "to charge (a battery), to load",
+          "example": "Mein Handy lädt.",
+          "exampleEn": "My phone is charging."
+        }
+      ],
+      "topics": [
+        "Travel",
+        "Everyday life"
+      ],
+      "requires": [
+        "pre_a1_farm_animals"
+      ]
+    },
+    {
+      "id": "pre_a1_first_conversation",
+      "level": "preA1",
+      "unit": "Putting it together",
+      "title": "My first conversation",
+      "durationMinutes": 10,
+      "objective": "Greet someone, introduce yourself, and order a drink in one short conversation.",
+      "introduction": "Time to put the pieces together. You meet someone in a café: you greet them, say your name, ask theirs, and order. Every line uses something you have already learned.",
+      "examples": [
+        "Guten Tag! Ich heiße Mia. — Hello! My name is Mia.",
+        "Freut mich! — Nice to meet you!",
+        "Ein Wasser, bitte. Danke! — A water, please. Thank you!"
+      ],
+      "exercises": [
+        {
+          "id": "pa1_conv_1",
+          "kind": "cloze",
+          "prompt": "Complete the conversation.",
+          "context": "A: Guten Tag! Ich {1} Mia.\nB: Guten Tag, freut mich! Ich heiße Jonas.\nA: {2} geht es Ihnen?\nB: Gut, {3}!",
+          "gaps": [
+            {
+              "options": [
+                "heiße",
+                "heißt",
+                "heißen"
+              ],
+              "answer": "heiße"
+            },
+            {
+              "options": [
+                "Wie",
+                "Was",
+                "Wer"
+              ],
+              "answer": "Wie"
+            },
+            {
+              "options": [
+                "danke",
+                "bitte",
+                "tschüss"
+              ],
+              "answer": "danke"
+            }
+          ],
+          "answer": "heiße, Wie, danke",
+          "explanation": "Ich heiße …, Wie geht es Ihnen?, and Gut, danke.",
+          "skills": [
+            "introductions",
+            "greetings"
+          ],
+          "area": "reading"
+        },
+        {
+          "id": "pa1_conv_2",
+          "kind": "multipleChoice",
+          "prompt": "The waiter asks: “Was möchten Sie trinken?” What is a good answer?",
+          "options": [
+            "Ein Wasser, bitte.",
+            "Ich heiße Wasser.",
+            "Gute Nacht, danke."
+          ],
+          "answer": "Ein Wasser, bitte.",
+          "explanation": "Was möchten Sie trinken? means What would you like to drink?",
+          "skills": [
+            "ordering_food"
+          ],
+          "area": "vocabulary"
+        },
+        {
+          "id": "pa1_conv_3",
+          "kind": "listening",
+          "prompt": "Listen. Where is Leon from?",
+          "audioText": "Guten Abend! Ich heiße Leon. Ich komme aus Spanien.",
+          "options": [
+            "Spain",
+            "Switzerland",
+            "Sweden"
+          ],
+          "answer": "Spain",
+          "explanation": "Ich komme aus Spanien: I come from Spain.",
+          "skills": [
+            "introductions",
+            "listening_dialogues"
+          ],
+          "area": "listening"
+        },
+        {
+          "id": "pa1_conv_4",
+          "kind": "wordOrder",
+          "prompt": "Build the polite question: “How are you?”",
+          "options": [
+            "es",
+            "Ihnen",
+            "geht",
+            "Wie"
+          ],
+          "answer": "Wie geht es Ihnen",
+          "explanation": "Wie geht es Ihnen? is the polite form.",
+          "skills": [
+            "formal_register",
+            "word_order"
+          ],
+          "area": "grammar"
+        },
+        {
+          "id": "pa1_conv_5",
+          "kind": "speaking",
+          "prompt": "Introduce yourself: say “Hello! My name is Sam.” in German.",
+          "answer": "Hallo! Ich heiße Sam",
+          "explanation": "Hallo! Ich heiße Sam. Use your own name next time.",
+          "skills": [
+            "introductions",
+            "speaking_practice"
+          ],
+          "area": "speaking",
+          "alternatives": [
+            "Hallo, ich heiße Sam"
+          ]
+        },
+        {
+          "id": "pa1_conv_6",
+          "kind": "translation",
+          "prompt": "Translate into German: “Goodbye and thank you!”",
+          "answer": "Auf Wiedersehen und danke",
+          "explanation": "Auf Wiedersehen und danke! is a polite way to leave.",
+          "skills": [
+            "greetings",
+            "politeness"
+          ],
+          "area": "writing",
+          "alternatives": [
+            "Auf Wiedersehen und vielen Dank",
+            "Danke und auf Wiedersehen"
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Freut mich!",
+          "en": "Nice to meet you!",
+          "example": "Ich heiße Jonas. Freut mich!",
+          "exampleEn": "My name is Jonas. Nice to meet you!"
+        },
+        {
+          "de": "Herzlich willkommen!",
+          "en": "Welcome!",
+          "example": "Herzlich willkommen in Berlin!",
+          "exampleEn": "Welcome to Berlin!"
+        }
+      ],
+      "topics": [
+        "Everyday life",
+        "Travel",
+        "Introductions"
+      ],
+      "requires": [
+        "pre_a1_phone_wifi",
+        "pre_a1_not_understanding"
+      ]
+    },
+    {
       "id": "a1_articles",
       "level": "a1",
       "unit": "Daily life",

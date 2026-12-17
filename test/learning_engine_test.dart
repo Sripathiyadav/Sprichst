@@ -128,12 +128,14 @@ void main() {
     final curriculum = Curriculum(seedLessons);
 
     test('groups lessons into units by level and title', () {
-      expect(curriculum.units.map((u) => u.title).take(5), [
+      expect(curriculum.units.map((u) => u.title).take(7), [
         'First steps',
+        'Sounds of German',
+        'Polite basics',
+        'First words',
+        'Putting it together',
         'Daily life',
         'Sentences',
-        'People and things',
-        'Numbers and time'
       ]);
       expect(curriculum.units.first.lessons, hasLength(3));
     });
@@ -142,7 +144,7 @@ void main() {
       expect(
           curriculum.levelProgress(
               CefrLevel.preA1, (id) => id == 'pre_a1_greetings'),
-          closeTo(1 / 3, 1e-9));
+          closeTo(1 / curriculum.lessonsAt(CefrLevel.preA1).length, 1e-9));
       expect(curriculum.levelProgress(CefrLevel.c1, (_) => false), 0);
       expect(curriculum.levelProgress(CefrLevel.c1, (_) => true), 1);
     });
