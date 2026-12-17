@@ -187,9 +187,12 @@ abstract final class CurriculumParser {
         }
         _requireAnswerInOptions(exercise, context);
       case ExerciseKind.wordOrder:
-        final bank = [...exercise.options]..sort();
+        // Tiles keep their capital letter wherever they go, so an answer that
+        // moves the first word may spell it in lower case.
+        final bank = [for (final o in exercise.options) o.toLowerCase()]
+          ..sort();
         for (final answer in exercise.acceptedAnswers) {
-          if (!_sameItems(bank, answer.split(' '))) {
+          if (!_sameItems(bank, answer.toLowerCase().split(' '))) {
             throw FormatException(
                 '$context: "$answer" must use exactly the words in the word bank.');
           }

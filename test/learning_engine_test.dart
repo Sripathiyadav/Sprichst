@@ -76,6 +76,30 @@ void main() {
           contains('masculine'));
     });
 
+    test('word-order tiles accept another order whatever their capital', () {
+      const story = Exercise(
+        id: 'story_x',
+        kind: ExerciseKind.wordOrder,
+        prompt: 'Build: Yesterday I found a wallet.',
+        options: ['ein', 'Gestern', 'ich', 'fand', 'Portemonnaie'],
+        answer: 'Gestern fand ich ein Portemonnaie',
+        alternatives: ['Ich fand gestern ein Portemonnaie'],
+        explanation: 'Verb second.',
+        skills: ['word_order'],
+      );
+      // The tiles read "ich" and "Gestern" wherever the learner puts them.
+      expect(
+          evaluator
+              .evaluate(story, 'ich fand Gestern ein Portemonnaie')
+              .isCorrect,
+          isTrue);
+      expect(
+          evaluator
+              .evaluate(story, 'fand ich Gestern ein Portemonnaie')
+              .isCorrect,
+          isFalse);
+    });
+
     test('rejects wrong answers and reveals the correct one', () {
       final result = evaluator.evaluate(_article, 'die');
       expect(result.isCorrect, isFalse);
@@ -121,7 +145,8 @@ void main() {
           curriculum.levelProgress(
               CefrLevel.preA1, (id) => id == 'pre_a1_greetings'),
           closeTo(1 / curriculum.lessonsAt(CefrLevel.preA1).length, 1e-9));
-      expect(curriculum.levelProgress(CefrLevel.c1, (_) => true), 0);
+      expect(curriculum.levelProgress(CefrLevel.c1, (_) => false), 0);
+      expect(curriculum.levelProgress(CefrLevel.c1, (_) => true), 1);
     });
 
     test('finds the first incomplete lesson, staying on the last when done',

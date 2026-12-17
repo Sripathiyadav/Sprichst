@@ -1,6 +1,6 @@
 # Sprichst documentation
 
-Sprichst teaches German by speaking it: short lessons from Pre-A1 to B2, daily
+Sprichst teaches German by speaking it: short lessons from Pre-A1 to C1, daily
 quests, flashcards, five mini-games, writing practice, a translator and an AI
 tutor that runs on the phone or with the learner's own AI key.
 
