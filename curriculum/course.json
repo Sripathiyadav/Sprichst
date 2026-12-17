@@ -50455,12 +50455,6 @@
           "exampleEn": "The procedure takes three months."
         },
         {
-          "de": "veröffentlichen",
-          "en": "to publish",
-          "example": "Die Ergebnisse werden im Mai veröffentlicht.",
-          "exampleEn": "The results will be published in May."
-        },
-        {
           "de": "beschließen",
           "en": "to decide, to pass (a law)",
           "example": "Der Rat hat das Gesetz beschlossen.",
@@ -50622,23 +50616,10 @@
       ],
       "vocabulary": [
         {
-          "de": "Antrag",
-          "en": "application, request",
-          "article": "der",
-          "example": "Ich habe einen Antrag auf ein Visum gestellt.",
-          "exampleEn": "I've applied for a visa."
-        },
-        {
           "de": "einreichen",
           "en": "to submit",
           "example": "Bitte reichen Sie die Arbeit bis Montag ein.",
           "exampleEn": "Please submit the paper by Monday."
-        },
-        {
-          "de": "vermeiden",
-          "en": "to avoid",
-          "example": "Wir wollen Missverständnisse vermeiden.",
-          "exampleEn": "We want to avoid misunderstandings."
         },
         {
           "de": "umsetzen",
@@ -50778,12 +50759,6 @@
           "exampleEn": "He denies all the accusations."
         },
         {
-          "de": "vermutlich",
-          "en": "presumably",
-          "example": "Der Zug kommt vermutlich später.",
-          "exampleEn": "The train will presumably be late."
-        },
-        {
           "de": "Gerücht",
           "en": "rumour",
           "article": "das",
@@ -50917,18 +50892,6 @@
         }
       ],
       "vocabulary": [
-        {
-          "de": "bereuen",
-          "en": "to regret",
-          "example": "Ich bereue nichts.",
-          "exampleEn": "I regret nothing."
-        },
-        {
-          "de": "losfahren",
-          "en": "to set off",
-          "example": "Wir fahren um sechs Uhr los.",
-          "exampleEn": "We're setting off at six."
-        },
         {
           "de": "ahnen",
           "en": "to suspect, have an inkling",
@@ -51403,12 +51366,6 @@
       ],
       "vocabulary": [
         {
-          "de": "halt",
-          "en": "just, simply (colloquial)",
-          "example": "Das ist halt so.",
-          "exampleEn": "That's just how it is."
-        },
-        {
           "de": "wohl",
           "en": "probably",
           "example": "Sie hat den Termin wohl vergessen.",
@@ -51875,13 +51832,6 @@
           "article": "das",
           "example": "Danke für Ihr Verständnis.",
           "exampleEn": "Thank you for your understanding."
-        },
-        {
-          "de": "Quelle",
-          "en": "source",
-          "article": "die",
-          "example": "Bitte nennen Sie Ihre Quellen.",
-          "exampleEn": "Please cite your sources."
         }
       ],
       "topics": [
@@ -52356,22 +52306,10 @@
           "exampleEn": "Demand for bicycles is high."
         },
         {
-          "de": "folglich",
-          "en": "consequently",
-          "example": "Er war krank, folglich fehlte er.",
-          "exampleEn": "He was ill, so he was absent."
-        },
-        {
           "de": "zumal",
           "en": "especially since",
           "example": "Ich gehe nicht, zumal ich müde bin.",
           "exampleEn": "I'm not going, especially since I'm tired."
-        },
-        {
-          "de": "sofern",
-          "en": "provided that",
-          "example": "Sofern nichts dazwischenkommt, komme ich.",
-          "exampleEn": "Provided nothing comes up, I'll come."
         },
         {
           "de": "Auswirkung",
@@ -52677,13 +52615,6 @@
           "exampleEn": "Let's note: the project has started."
         },
         {
-          "de": "Ehrenamt",
-          "en": "voluntary work",
-          "article": "das",
-          "example": "Sie arbeitet im Ehrenamt für die Tafel.",
-          "exampleEn": "She volunteers at the food bank."
-        },
-        {
           "de": "unverzichtbar",
           "en": "indispensable",
           "example": "Gute Lehrer sind unverzichtbar.",
@@ -52831,20 +52762,6 @@
         }
       ],
       "vocabulary": [
-        {
-          "de": "Tagesordnung",
-          "en": "agenda",
-          "article": "die",
-          "example": "Was steht heute auf der Tagesordnung?",
-          "exampleEn": "What's on the agenda today?"
-        },
-        {
-          "de": "Protokoll",
-          "en": "minutes, record",
-          "article": "das",
-          "example": "Wer schreibt heute das Protokoll?",
-          "exampleEn": "Who's taking the minutes today?"
-        },
         {
           "de": "vertagen",
           "en": "to postpone, adjourn",
@@ -53174,13 +53091,6 @@
           "exampleEn": "The text is clearly structured."
         },
         {
-          "de": "Aufmerksamkeit",
-          "en": "attention",
-          "article": "die",
-          "example": "Danke für Ihre Aufmerksamkeit.",
-          "exampleEn": "Thank you for your attention."
-        },
-        {
           "de": "Fernarbeit",
           "en": "remote work",
           "article": "die",
@@ -53344,19 +53254,6 @@
       ],
       "vocabulary": [
         {
-          "de": "Klimawandel",
-          "en": "climate change",
-          "article": "der",
-          "example": "Der Klimawandel betrifft alle.",
-          "exampleEn": "Climate change affects everyone."
-        },
-        {
-          "de": "nachhaltig",
-          "en": "sustainable",
-          "example": "Wir wollen nachhaltig leben.",
-          "exampleEn": "We want to live sustainably."
-        },
-        {
           "de": "Verzicht",
           "en": "doing without, giving up",
           "article": "der",
@@ -53488,13 +53385,6 @@
         }
       ],
       "vocabulary": [
-        {
-          "de": "Datenschutz",
-          "en": "data protection",
-          "article": "der",
-          "example": "Der Datenschutz ist in der EU streng geregelt.",
-          "exampleEn": "Data protection is strictly regulated in the EU."
-        },
         {
           "de": "Privatsphäre",
           "en": "privacy",
@@ -53675,13 +53565,6 @@
         }
       ],
       "vocabulary": [
-        {
-          "de": "Vorurteil",
-          "en": "prejudice",
-          "article": "das",
-          "example": "Das ist ein altes Vorurteil.",
-          "exampleEn": "That's an old prejudice."
-        },
         {
           "de": "keineswegs",
           "en": "by no means",
@@ -53867,13 +53750,6 @@
           "en": "disappointing",
           "example": "Das Ergebnis war enttäuschend.",
           "exampleEn": "The result was disappointing."
-        },
-        {
-          "de": "Ausstellung",
-          "en": "exhibition",
-          "article": "die",
-          "example": "Die Ausstellung läuft bis Mai.",
-          "exampleEn": "The exhibition runs until May."
         }
       ],
       "topics": [
@@ -54064,23 +53940,10 @@
           "exampleEn": "Many are calling for the fee to be abolished."
         },
         {
-          "de": "Rückmeldung",
-          "en": "feedback; reply",
-          "article": "die",
-          "example": "Danke für die schnelle Rückmeldung!",
-          "exampleEn": "Thanks for the quick feedback!"
-        },
-        {
           "de": "vergleichbar",
           "en": "comparable",
           "example": "Die Ergebnisse sind nicht vergleichbar.",
           "exampleEn": "The results are not comparable."
-        },
-        {
-          "de": "einwenden",
-          "en": "to object",
-          "example": "Er wandte ein, dass es zu teuer sei.",
-          "exampleEn": "He objected that it was too expensive."
         },
         {
           "de": "Erörterung",
@@ -54621,12 +54484,6 @@
           "article": "die",
           "example": "Diese Annahme ist falsch.",
           "exampleEn": "This assumption is wrong."
-        },
-        {
-          "de": "umstritten",
-          "en": "controversial, disputed",
-          "example": "Das Projekt ist politisch umstritten.",
-          "exampleEn": "The project is politically controversial."
         },
         {
           "de": "erforderlich",
@@ -55363,12 +55220,6 @@
           "article": "die",
           "example": "Diese Hypothese muss man prüfen.",
           "exampleEn": "This hypothesis needs to be tested."
-        },
-        {
-          "de": "abwägen",
-          "en": "to weigh up",
-          "example": "Wir müssen die Vor- und Nachteile abwägen.",
-          "exampleEn": "We have to weigh up the pros and cons."
         },
         {
           "de": "Betreuer",
