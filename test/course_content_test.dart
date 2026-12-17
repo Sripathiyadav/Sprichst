@@ -143,12 +143,13 @@ void main() {
     }
   });
 
-  test('every level from A1 to B2 has a real body of lessons', () {
+  test('every level from A1 to C1 has a real body of lessons', () {
     for (final entry in {
       CefrLevel.a1: 10,
       CefrLevel.a2: 10,
       CefrLevel.b1: 8,
       CefrLevel.b2: 8,
+      CefrLevel.c1: 25,
     }.entries) {
       expect(lessons.where((l) => l.level == entry.key).length,
           greaterThanOrEqualTo(entry.value),

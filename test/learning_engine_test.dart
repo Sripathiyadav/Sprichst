@@ -143,7 +143,8 @@ void main() {
           curriculum.levelProgress(
               CefrLevel.preA1, (id) => id == 'pre_a1_greetings'),
           closeTo(1 / 3, 1e-9));
-      expect(curriculum.levelProgress(CefrLevel.c1, (_) => true), 0);
+      expect(curriculum.levelProgress(CefrLevel.c1, (_) => false), 0);
+      expect(curriculum.levelProgress(CefrLevel.c1, (_) => true), 1);
     });
 
     test('finds the first incomplete lesson, staying on the last when done',
