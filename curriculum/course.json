@@ -67625,6 +67625,1834 @@
       "requires": [
         "c1_regional_variety"
       ]
+    },
+    {
+      "id": "c1_goethe_reading",
+      "level": "c1",
+      "unit": "Goethe C1",
+      "title": "Goethe C1 · Reading",
+      "durationMinutes": 24,
+      "objective": "Understand longer newspaper and opinion texts, find the author's view and fill gaps, as in the Goethe C1 Lesen module.",
+      "introduction": "The Goethe-Zertifikat C1 Lesen module has longer texts from newspapers, science and work: you identify the author's view, find details and fill gaps in a text. Read the questions first, look for paraphrases rather than the same words, and watch for negation and hedging: kaum, keineswegs (by no means), nicht unbedingt (not necessarily), nicht ohne Weiteres (not easily).",
+      "examples": [
+        "keineswegs — by no means",
+        "nicht unbedingt — not necessarily",
+        "Die Autorin bezweifelt, dass … — The author doubts that …"
+      ],
+      "exercises": [
+        {
+          "id": "gc1r_1",
+          "kind": "multipleChoice",
+          "prompt": "Was ist mit der Produktivität passiert?",
+          "options": [
+            "Sie ist nicht gesunken, teilweise sogar gestiegen.",
+            "Sie ist stark gesunken.",
+            "Sie hat sich verdoppelt."
+          ],
+          "answer": "Sie ist nicht gesunken, teilweise sogar gestiegen.",
+          "explanation": "“… keineswegs eingebrochen, in einigen Firmen … sogar leicht gestiegen.”",
+          "skills": [
+            "reading_articles"
+          ],
+          "area": "reading",
+          "context": "Seit einem Jahr testen rund fünfzig deutsche Unternehmen die Vier-Tage-Woche bei vollem Lohn. Die ersten Ergebnisse sind überraschend positiv: Die meisten Beschäftigten fühlen sich weniger gestresst, und die Zahl der Krankheitstage ist deutlich gesunken. Die Produktivität ist keineswegs eingebrochen, in einigen Firmen ist sie sogar leicht gestiegen. Kritiker geben allerdings zu bedenken, dass sich das Modell nicht ohne Weiteres auf alle Branchen übertragen lasse. In der Pflege oder im Handel etwa sei ein zusätzlicher freier Tag kaum zu organisieren, ohne neues Personal einzustellen.",
+          "examPart": "Lesen Teil 1"
+        },
+        {
+          "id": "gc1r_2",
+          "kind": "multipleChoice",
+          "prompt": "Was sagen die Kritiker?",
+          "options": [
+            "Das Modell passt nicht ohne Weiteres zu allen Branchen.",
+            "Das Modell sollte sofort beendet werden.",
+            "Die Beschäftigten sind gestresster."
+          ],
+          "answer": "Das Modell passt nicht ohne Weiteres zu allen Branchen.",
+          "explanation": "“… nicht ohne Weiteres auf alle Branchen übertragen …”",
+          "skills": [
+            "reading_articles"
+          ],
+          "area": "reading",
+          "context": "Seit einem Jahr testen rund fünfzig deutsche Unternehmen die Vier-Tage-Woche bei vollem Lohn. Die ersten Ergebnisse sind überraschend positiv: Die meisten Beschäftigten fühlen sich weniger gestresst, und die Zahl der Krankheitstage ist deutlich gesunken. Die Produktivität ist keineswegs eingebrochen, in einigen Firmen ist sie sogar leicht gestiegen. Kritiker geben allerdings zu bedenken, dass sich das Modell nicht ohne Weiteres auf alle Branchen übertragen lasse. In der Pflege oder im Handel etwa sei ein zusätzlicher freier Tag kaum zu organisieren, ohne neues Personal einzustellen.",
+          "examPart": "Lesen Teil 1"
+        },
+        {
+          "id": "gc1r_3",
+          "kind": "multipleChoice",
+          "prompt": "„nicht ohne Weiteres“ bedeutet:",
+          "options": [
+            "nicht einfach so",
+            "nicht mehr",
+            "ohne Verzögerung"
+          ],
+          "answer": "nicht einfach so",
+          "explanation": "ohne Weiteres = easily, just like that.",
+          "skills": [
+            "reading_articles"
+          ],
+          "area": "reading",
+          "context": "Seit einem Jahr testen rund fünfzig deutsche Unternehmen die Vier-Tage-Woche bei vollem Lohn. Die ersten Ergebnisse sind überraschend positiv: Die meisten Beschäftigten fühlen sich weniger gestresst, und die Zahl der Krankheitstage ist deutlich gesunken. Die Produktivität ist keineswegs eingebrochen, in einigen Firmen ist sie sogar leicht gestiegen. Kritiker geben allerdings zu bedenken, dass sich das Modell nicht ohne Weiteres auf alle Branchen übertragen lasse. In der Pflege oder im Handel etwa sei ein zusätzlicher freier Tag kaum zu organisieren, ohne neues Personal einzustellen.",
+          "examPart": "Lesen Teil 1"
+        },
+        {
+          "id": "gc1r_4",
+          "kind": "multipleChoice",
+          "prompt": "Welche Meinung vertritt der Autor?",
+          "options": [
+            "Jugendliche lesen anders, aber nicht unbedingt schlechter.",
+            "Jugendliche lesen gar nicht mehr.",
+            "Lesen am Bildschirm ist schädlich."
+          ],
+          "answer": "Jugendliche lesen anders, aber nicht unbedingt schlechter.",
+          "explanation": "“Sie lesen anders … Ob das schlechter ist, wage ich zu bezweifeln.”",
+          "skills": [
+            "reading_opinion"
+          ],
+          "area": "reading",
+          "context": "Man liest oft, Jugendliche läsen heute nicht mehr. Das halte ich für ein Vorurteil. Sie lesen anders: kürzer, digitaler, oft auf Englisch. Ob das schlechter ist, wage ich zu bezweifeln.",
+          "examPart": "Lesen Teil 2"
+        },
+        {
+          "id": "gc1r_5",
+          "kind": "multipleChoice",
+          "prompt": "„Ob das schlechter ist, wage ich zu bezweifeln.“ bedeutet:",
+          "options": [
+            "Ich glaube nicht, dass es schlechter ist.",
+            "Ich bin sicher, dass es schlechter ist.",
+            "Ich traue mich nicht zu lesen."
+          ],
+          "answer": "Ich glaube nicht, dass es schlechter ist.",
+          "explanation": "bezweifeln = to doubt.",
+          "skills": [
+            "reading_opinion"
+          ],
+          "area": "reading",
+          "context": "Man liest oft, Jugendliche läsen heute nicht mehr. Das halte ich für ein Vorurteil. Sie lesen anders: kürzer, digitaler, oft auf Englisch. Ob das schlechter ist, wage ich zu bezweifeln.",
+          "examPart": "Lesen Teil 2"
+        },
+        {
+          "id": "gc1r_6",
+          "kind": "cloze",
+          "prompt": "Ergänzen Sie den Text.",
+          "answer": "als, Als, von denen",
+          "explanation": "gelten als, als for one event in the past, von denen for “of whom”.",
+          "skills": [
+            "reading_articles"
+          ],
+          "area": "reading",
+          "context": "Die Stadt Freiburg gilt {1} Vorbild für nachhaltige Stadtplanung. {2} der Stadtteil Vauban gebaut wurde, spielte das Auto kaum eine Rolle. Heute leben dort rund 5.500 Menschen, {3} viele kein eigenes Auto besitzen.",
+          "gaps": [
+            {
+              "options": [
+                "als",
+                "wie",
+                "für"
+              ],
+              "answer": "als"
+            },
+            {
+              "options": [
+                "Als",
+                "Wenn",
+                "Wann"
+              ],
+              "answer": "Als"
+            },
+            {
+              "options": [
+                "von denen",
+                "die",
+                "deren"
+              ],
+              "answer": "von denen"
+            }
+          ],
+          "examPart": "Lesen Teil 3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "keineswegs",
+          "en": "by no means",
+          "example": "Das ist keineswegs sicher.",
+          "exampleEn": "That is by no means certain."
+        },
+        {
+          "de": "bezweifeln",
+          "en": "to doubt",
+          "example": "Ich bezweifle, dass das stimmt.",
+          "exampleEn": "I doubt that's true."
+        },
+        {
+          "de": "übertragen",
+          "en": "to transfer, apply",
+          "example": "Lässt sich das auf andere Länder übertragen?",
+          "exampleEn": "Can that be applied to other countries?"
+        },
+        {
+          "de": "Produktivität",
+          "en": "productivity",
+          "article": "die",
+          "example": "Die Produktivität ist gestiegen.",
+          "exampleEn": "Productivity has risen."
+        }
+      ],
+      "topics": [
+        "Work",
+        "Culture"
+      ],
+      "goals": [
+        "goethe"
+      ],
+      "requires": [
+        "c1_summarising",
+        "b2_goethe_reading_listening"
+      ],
+      "exam": "goethe"
+    },
+    {
+      "id": "c1_goethe_listening",
+      "level": "c1",
+      "unit": "Goethe C1",
+      "title": "Goethe C1 · Listening",
+      "durationMinutes": 24,
+      "objective": "Follow a voicemail, a radio interview, a lecture and a discussion, and catch opinions and implications.",
+      "introduction": "The Goethe C1 Hören module mixes short messages, interviews, lectures and discussions. Questions rarely repeat the words you hear: listen for meaning, for the speaker's attitude, and for small words that turn a statement around, such as aber, allerdings, eher and pauschal (as a blanket statement).",
+      "examples": [
+        "Pauschal kann man das nicht sagen. — You can't generalise about that.",
+        "Das kann man so nicht stehen lassen. — That can't go unchallenged.",
+        "Allein dafür hat es sich gelohnt. — It was worth it for that alone."
+      ],
+      "exercises": [
+        {
+          "id": "gc1h_1",
+          "kind": "listening",
+          "prompt": "Was soll die Person tun?",
+          "audioText": "Guten Tag, hier ist die Praxis Dr. Kühn. Ihr Termin am Donnerstag muss leider entfallen, da die Ärztin kurzfristig verhindert ist. Wir können Ihnen stattdessen Montag um 8 Uhr oder Dienstag um 15 Uhr anbieten. Bitte rufen Sie uns bis morgen Mittag zurück.",
+          "options": [
+            "bis morgen Mittag zurückrufen",
+            "am Donnerstag kommen",
+            "am Montag einfach vorbeikommen"
+          ],
+          "answer": "bis morgen Mittag zurückrufen",
+          "explanation": "“Bitte rufen Sie uns bis morgen Mittag zurück.”",
+          "skills": [
+            "listening_c1"
+          ],
+          "area": "listening",
+          "examPart": "Hören Teil 1"
+        },
+        {
+          "id": "gc1h_2",
+          "kind": "listening",
+          "prompt": "Was ist laut Dr. Seidel das Hauptproblem?",
+          "audioText": "Frau Dr. Seidel, Sie forschen zum Thema Schlaf. Schlafen wir zu wenig? – Pauschal kann man das nicht sagen. Viele schlafen ausreichend, aber zu unregelmäßig. Und gerade dieser ständige Wechsel ist für den Körper oft belastender als eine etwas kürzere Nacht.",
+          "options": [
+            "unregelmäßiger Schlaf",
+            "zu wenig Schlaf bei allen",
+            "zu langer Schlaf"
+          ],
+          "answer": "unregelmäßiger Schlaf",
+          "explanation": "“… aber zu unregelmäßig … dieser ständige Wechsel ist … belastender.”",
+          "skills": [
+            "listening_c1"
+          ],
+          "area": "listening",
+          "examPart": "Hören Teil 2"
+        },
+        {
+          "id": "gc1h_3",
+          "kind": "listening",
+          "prompt": "Was macht der Dozent zuerst?",
+          "audioText": "In der heutigen Vorlesung geht es um die Frage, warum Sprachen sich verändern. Ich werde zunächst drei Ursachen vorstellen und anschließend an Beispielen aus dem Deutschen zeigen, wie schnell solche Veränderungen ablaufen können.",
+          "options": [
+            "Er stellt drei Ursachen vor.",
+            "Er zeigt Beispiele aus dem Deutschen.",
+            "Er beantwortet Fragen."
+          ],
+          "answer": "Er stellt drei Ursachen vor.",
+          "explanation": "zunächst … anschließend: first the causes, then the examples.",
+          "skills": [
+            "listening_c1"
+          ],
+          "area": "listening",
+          "examPart": "Hören Teil 3"
+        },
+        {
+          "id": "gc1h_4",
+          "kind": "listening",
+          "prompt": "Welche Position hat die zweite Person?",
+          "audioText": "Ich finde, Museen sollten keinen Eintritt mehr verlangen. – Grundsätzlich sympathisch, aber wer bezahlt dann die Ausstellungen? – Der Staat. Kultur ist schließlich ein öffentliches Gut. – Mag sein, aber dann fehlt das Geld woanders, etwa bei den Schulen.",
+          "options": [
+            "Sie hat Bedenken wegen der Finanzierung.",
+            "Sie ist ganz dafür.",
+            "Sie möchte die Museen schließen."
+          ],
+          "answer": "Sie hat Bedenken wegen der Finanzierung.",
+          "explanation": "“… wer bezahlt dann …? … dann fehlt das Geld woanders.”",
+          "skills": [
+            "listening_c1"
+          ],
+          "area": "listening",
+          "examPart": "Hören Teil 4"
+        },
+        {
+          "id": "gc1h_5",
+          "kind": "listening",
+          "prompt": "Wie bewertet die Person die Konferenz?",
+          "audioText": "Wie war denn die Konferenz? – Na ja, die Vorträge waren eher enttäuschend, aber ich habe in den Pausen unglaublich viele interessante Leute kennengelernt. Allein dafür hat es sich gelohnt.",
+          "options": [
+            "Wegen der Kontakte hat sie sich gelohnt.",
+            "Die Vorträge waren hervorragend.",
+            "Sie war völlig nutzlos."
+          ],
+          "answer": "Wegen der Kontakte hat sie sich gelohnt.",
+          "explanation": "“Allein dafür hat es sich gelohnt.”",
+          "skills": [
+            "listening_c1"
+          ],
+          "area": "listening",
+          "examPart": "Hören Teil 1"
+        },
+        {
+          "id": "gc1h_6",
+          "kind": "multipleChoice",
+          "prompt": "You hear: „Das kann man so nicht stehen lassen.“ The speaker …",
+          "options": [
+            "disagrees with what was just said",
+            "agrees completely",
+            "wants to stand up"
+          ],
+          "answer": "disagrees with what was just said",
+          "explanation": "etwas nicht stehen lassen = to challenge it.",
+          "skills": [
+            "listening_c1"
+          ],
+          "area": "listening",
+          "examPart": "Hören Teil 4"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "verhindert",
+          "en": "unable to attend",
+          "example": "Ich bin morgen leider verhindert.",
+          "exampleEn": "Unfortunately I can't make it tomorrow."
+        },
+        {
+          "de": "pauschal",
+          "en": "as a blanket statement, across the board",
+          "example": "Das kann man nicht pauschal sagen.",
+          "exampleEn": "You can't generalise about that."
+        },
+        {
+          "de": "unregelmäßig",
+          "en": "irregular",
+          "example": "Er isst sehr unregelmäßig.",
+          "exampleEn": "He eats very irregularly."
+        },
+        {
+          "de": "enttäuschend",
+          "en": "disappointing",
+          "example": "Das Ergebnis war enttäuschend.",
+          "exampleEn": "The result was disappointing."
+        }
+      ],
+      "topics": [
+        "Culture",
+        "Study",
+        "Health"
+      ],
+      "goals": [
+        "goethe"
+      ],
+      "requires": [
+        "c1_goethe_reading"
+      ],
+      "exam": "goethe"
+    },
+    {
+      "id": "c1_goethe_essay",
+      "level": "c1",
+      "unit": "Goethe C1",
+      "title": "Goethe C1 · Writing: discussing a question",
+      "durationMinutes": 28,
+      "objective": "Write a structured text that describes a situation, weighs arguments and ends with your view and a proposal.",
+      "introduction": "Goethe C1 Schreiben Teil 1 asks for a discursive text (Erörterung or forum post) on a social question, with set content points. Introduce the topic, give arguments for and against with formal connectors (einerseits … andererseits, zudem, hinzu kommt, demgegenüber), and close with your view: Alles in allem bin ich der Ansicht, dass …",
+      "examples": [
+        "In den letzten Jahren wird immer häufiger darüber diskutiert, ob … — In recent years there has been more and more debate about whether …",
+        "Gegner wenden ein, dass … — Opponents object that …",
+        "Alles in allem bin ich der Ansicht, dass … — All in all I believe that …"
+      ],
+      "exercises": [
+        {
+          "id": "gc1s_1",
+          "kind": "multipleChoice",
+          "prompt": "Which sentence is a good introduction?",
+          "options": [
+            "In den letzten Jahren wird immer häufiger darüber diskutiert, ob Schulnoten abgeschafft werden sollten.",
+            "Ich schreibe jetzt über Noten.",
+            "Noten sind schlecht, finde ich."
+          ],
+          "answer": "In den letzten Jahren wird immer häufiger darüber diskutiert, ob Schulnoten abgeschafft werden sollten.",
+          "explanation": "Introduce the debate neutrally before giving your view.",
+          "skills": [
+            "essay_writing"
+          ],
+          "area": "writing",
+          "examPart": "Schreiben Teil 1"
+        },
+        {
+          "id": "gc1s_2",
+          "kind": "multipleChoice",
+          "prompt": "Which phrase introduces the opposing view most formally?",
+          "options": [
+            "Gegner der Abschaffung wenden ein, dass …",
+            "Die anderen sagen halt, dass …",
+            "Manche Leute meinen so, dass …"
+          ],
+          "answer": "Gegner der Abschaffung wenden ein, dass …",
+          "explanation": "einwenden = to object; halt and so are colloquial.",
+          "skills": [
+            "essay_writing",
+            "register"
+          ],
+          "area": "writing",
+          "examPart": "Schreiben Teil 1"
+        },
+        {
+          "id": "gc1s_3",
+          "kind": "cloze",
+          "prompt": "Complete the paragraph.",
+          "answer": "Einerseits, Andererseits, Alles in allem",
+          "explanation": "einerseits … andererseits weighs both sides; alles in allem concludes.",
+          "skills": [
+            "essay_writing",
+            "advanced_connectors"
+          ],
+          "area": "writing",
+          "context": "{1} machen Noten Leistungen vergleichbar. {2} setzen sie viele Schüler unter Druck. {3} bin ich der Ansicht, dass schriftliche Rückmeldungen sinnvoller wären.",
+          "gaps": [
+            {
+              "options": [
+                "Einerseits",
+                "Andererseits",
+                "Alles in allem"
+              ],
+              "answer": "Einerseits"
+            },
+            {
+              "options": [
+                "Andererseits",
+                "Einerseits",
+                "Alles in allem"
+              ],
+              "answer": "Andererseits"
+            },
+            {
+              "options": [
+                "Alles in allem",
+                "Einerseits",
+                "Andererseits"
+              ],
+              "answer": "Alles in allem"
+            }
+          ],
+          "examPart": "Schreiben Teil 1"
+        },
+        {
+          "id": "gc1s_4",
+          "kind": "wordOrder",
+          "prompt": "Build the sentence: “In my view, the disadvantages clearly outweigh.”",
+          "options": [
+            "Nachteile",
+            "deutlich",
+            "Aus",
+            "Sicht",
+            "die",
+            "überwiegen",
+            "meiner"
+          ],
+          "answer": "Aus meiner Sicht überwiegen die Nachteile deutlich",
+          "explanation": "Aus meiner Sicht in position 1, then the verb.",
+          "skills": [
+            "essay_writing"
+          ],
+          "area": "writing",
+          "examPart": "Schreiben Teil 1"
+        },
+        {
+          "id": "gc1s_5",
+          "kind": "writing",
+          "prompt": "Forum „Sollten Schulnoten abgeschafft werden?“ Schreiben Sie einen Beitrag (mindestens 150 Wörter): 1) Beschreiben Sie die aktuelle Situation. 2) Nennen Sie Argumente für die Abschaffung. 3) Nennen Sie Argumente dagegen. 4) Sagen Sie Ihre Meinung und machen Sie einen Vorschlag.",
+          "answer": "In den letzten Jahren wird immer häufiger darüber diskutiert, ob Schulnoten abgeschafft werden sollten. Einige Schulen in Deutschland verzichten bereits in den ersten Klassen auf Noten und geben stattdessen schriftliche Rückmeldungen. Für die Abschaffung spricht vor allem, dass Noten viele Schülerinnen und Schüler unter Druck setzen. Außerdem sagt eine Zahl wenig darüber aus, was ein Kind wirklich kann und woran es noch arbeiten muss. Eine ausführliche Rückmeldung ist hier deutlich hilfreicher, weil sie konkrete Hinweise für das weitere Lernen gibt. Andererseits machen Noten Leistungen vergleichbar, was etwa bei Bewerbungen um einen Studienplatz oder eine Ausbildung wichtig ist. Zudem empfinden manche Jugendliche gute Noten als Motivation. Alles in allem bin ich der Ansicht, dass Noten nicht vollständig abgeschafft, aber ergänzt werden sollten. Ich schlage deshalb vor, dass Schulen bis zur achten Klasse nur schriftliche Rückmeldungen geben und erst danach zusätzlich Noten vergeben. So könnten jüngere Kinder ohne Angst lernen, während ältere Schüler gut auf Prüfungen und Bewerbungen vorbereitet wären.",
+          "explanation": "Good: the situation, arguments on both sides joined with clear connectors, and a view with a concrete proposal.",
+          "skills": [
+            "essay_writing",
+            "opinion_writing"
+          ],
+          "area": "writing",
+          "examPart": "Schreiben Teil 1",
+          "brief": {
+            "minWords": 150,
+            "register": "essay",
+            "points": [
+              {
+                "label": "Describe the current situation",
+                "keywords": [
+                  "in den letzten jahren",
+                  "bereits",
+                  "derzeit",
+                  "aktuell"
+                ]
+              },
+              {
+                "label": "Give arguments for abolishing grades",
+                "keywords": [
+                  "für die abschaffung",
+                  "spricht",
+                  "vorteil",
+                  "unter druck"
+                ]
+              },
+              {
+                "label": "Give arguments against",
+                "keywords": [
+                  "andererseits",
+                  "dagegen",
+                  "nachteil",
+                  "vergleichbar"
+                ]
+              },
+              {
+                "label": "Give your view and a proposal",
+                "keywords": [
+                  "ich bin der ansicht",
+                  "meiner meinung",
+                  "schlage",
+                  "vorschlag"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Abschaffung",
+          "en": "abolition",
+          "article": "die",
+          "example": "Viele fordern die Abschaffung der Gebühr.",
+          "exampleEn": "Many are calling for the fee to be abolished."
+        },
+        {
+          "de": "vergleichbar",
+          "en": "comparable",
+          "example": "Die Ergebnisse sind nicht vergleichbar.",
+          "exampleEn": "The results are not comparable."
+        },
+        {
+          "de": "Erörterung",
+          "en": "discursive essay",
+          "article": "die",
+          "example": "Wir schreiben eine Erörterung.",
+          "exampleEn": "We're writing a discursive essay."
+        }
+      ],
+      "topics": [
+        "Study",
+        "Education"
+      ],
+      "goals": [
+        "goethe"
+      ],
+      "requires": [
+        "c1_goethe_listening",
+        "c1_essay_arguments"
+      ],
+      "exam": "goethe"
+    },
+    {
+      "id": "c1_goethe_letter",
+      "level": "c1",
+      "unit": "Goethe C1",
+      "title": "Goethe C1 · Writing: a formal letter",
+      "durationMinutes": 24,
+      "objective": "Write a formal letter or complaint to an institution with the right register, structure and requests.",
+      "introduction": "Goethe C1 Schreiben Teil 2 is a formal message to an institution, such as a complaint or a request for information. Keep the register formal throughout: Sehr geehrte Damen und Herren, … Mit freundlichen Grüßen. Refer to the occasion (Ich beziehe mich auf …), state the facts, and make your request politely with Konjunktiv II: Ich wäre Ihnen dankbar, wenn …",
+      "examples": [
+        "Ich beziehe mich auf Ihre Anzeige vom 3. März. — I am writing with reference to your advertisement of 3 March.",
+        "Ich wäre Ihnen dankbar, wenn Sie mir … zusenden könnten. — I would be grateful if you could send me …",
+        "Für Rückfragen stehe ich Ihnen gern zur Verfügung. — I am happy to answer any questions."
+      ],
+      "exercises": [
+        {
+          "id": "gc1b_1",
+          "kind": "multipleChoice",
+          "prompt": "You don't know the contact person. Which opening is right?",
+          "options": [
+            "Sehr geehrte Damen und Herren,",
+            "Liebe Leute,",
+            "Hallo zusammen,"
+          ],
+          "answer": "Sehr geehrte Damen und Herren,",
+          "explanation": "The standard formal opening.",
+          "skills": [
+            "formal_letter"
+          ],
+          "area": "writing",
+          "examPart": "Schreiben Teil 2"
+        },
+        {
+          "id": "gc1b_2",
+          "kind": "multipleChoice",
+          "prompt": "Which request is the most polite?",
+          "options": [
+            "Ich wäre Ihnen dankbar, wenn Sie mir die Unterlagen zusenden könnten.",
+            "Schicken Sie mir die Unterlagen.",
+            "Ich will die Unterlagen haben."
+          ],
+          "answer": "Ich wäre Ihnen dankbar, wenn Sie mir die Unterlagen zusenden könnten.",
+          "explanation": "Konjunktiv II makes the request polite.",
+          "skills": [
+            "formal_letter"
+          ],
+          "area": "writing",
+          "examPart": "Schreiben Teil 2"
+        },
+        {
+          "id": "gc1b_3",
+          "kind": "fillBlank",
+          "prompt": "Complete: “Ich ___ mich auf Ihre Anzeige vom 3. März.” (refer)",
+          "answer": "beziehe",
+          "explanation": "sich beziehen auf + accusative.",
+          "skills": [
+            "formal_letter",
+            "prepositional_verbs"
+          ],
+          "area": "writing",
+          "examPart": "Schreiben Teil 2"
+        },
+        {
+          "id": "gc1b_4",
+          "kind": "cloze",
+          "prompt": "Complete the letter.",
+          "answer": "Bezug nehmend, beglichen, stornieren",
+          "explanation": "Bezug nehmend auf = with reference to; eine Rechnung begleichen = to settle a bill; stornieren = to cancel.",
+          "skills": [
+            "formal_letter"
+          ],
+          "area": "writing",
+          "context": "Sehr geehrte Damen und Herren, {1} auf Ihr Schreiben vom 12. Mai möchte ich Folgendes klarstellen: Die Rechnung wurde bereits am 2. Mai {2}. Ich bitte Sie daher, die Mahnung zu {3}. Mit freundlichen Grüßen",
+          "gaps": [
+            {
+              "options": [
+                "Bezug nehmend",
+                "Beziehung habend",
+                "Bezüglich"
+              ],
+              "answer": "Bezug nehmend"
+            },
+            {
+              "options": [
+                "beglichen",
+                "begleitet",
+                "beglückt"
+              ],
+              "answer": "beglichen"
+            },
+            {
+              "options": [
+                "stornieren",
+                "bestellen",
+                "bestätigen"
+              ],
+              "answer": "stornieren"
+            }
+          ],
+          "examPart": "Schreiben Teil 2"
+        },
+        {
+          "id": "gc1b_5",
+          "kind": "writing",
+          "prompt": "Ihr Sprachkurs entsprach nicht der Beschreibung. Schreiben Sie an die Sprachschule (mindestens 100 Wörter): 1) Nennen Sie den Kurs und den Zeitraum. 2) Beschreiben Sie zwei Probleme. 3) Formulieren Sie eine Forderung.",
+          "answer": "Sehr geehrte Damen und Herren, vom 3. bis 28. Juni habe ich an Ihrem Intensivkurs Deutsch C1 teilgenommen. Leider muss ich mich über den Kurs beschweren, da er in mehreren Punkten nicht Ihrer Beschreibung entsprach. Erstens waren statt der angekündigten zwölf Teilnehmenden über zwanzig Personen in der Gruppe, sodass kaum Zeit für Sprechübungen blieb. Zweitens fielen insgesamt vier Unterrichtstage ohne Ersatz aus. Da ich für den Kurs 890 Euro bezahlt habe, halte ich eine teilweise Erstattung der Kursgebühr für angemessen. Ich bitte Sie daher, mir bis zum 15. Juli 30 Prozent der Gebühr zurückzuzahlen. Für Rückfragen stehe ich Ihnen gern zur Verfügung. Mit freundlichen Grüßen Maria Costa",
+          "explanation": "Good: formal frame, the course and dates, two clear problems, and a precise demand with a deadline.",
+          "skills": [
+            "formal_letter",
+            "complaints"
+          ],
+          "area": "writing",
+          "examPart": "Schreiben Teil 2",
+          "brief": {
+            "minWords": 100,
+            "register": "formal",
+            "points": [
+              {
+                "label": "Name the course and the dates",
+                "keywords": [
+                  "kurs",
+                  "juni",
+                  "zeitraum"
+                ]
+              },
+              {
+                "label": "Describe two problems",
+                "keywords": [
+                  "erstens",
+                  "zweitens",
+                  "problem"
+                ]
+              },
+              {
+                "label": "Make a demand",
+                "keywords": [
+                  "erstattung",
+                  "zurückzuzahlen",
+                  "zurückzahlen",
+                  "fordere",
+                  "bitte sie"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "gc1b_6",
+          "kind": "multipleChoice",
+          "prompt": "Which sentence fits at the end of a formal complaint?",
+          "options": [
+            "Ich sehe Ihrer Antwort bis zum 15. Juli entgegen.",
+            "Melde dich mal!",
+            "Tschüss und bis bald!"
+          ],
+          "answer": "Ich sehe Ihrer Antwort bis zum 15. Juli entgegen.",
+          "explanation": "einer Antwort entgegensehen = to await a reply.",
+          "skills": [
+            "formal_letter"
+          ],
+          "area": "writing",
+          "examPart": "Schreiben Teil 2"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Erstattung",
+          "en": "refund, reimbursement",
+          "article": "die",
+          "example": "Ich bitte um Erstattung der Kosten.",
+          "exampleEn": "I request reimbursement of the costs."
+        },
+        {
+          "de": "Mahnung",
+          "en": "payment reminder",
+          "article": "die",
+          "example": "Wir haben eine Mahnung bekommen.",
+          "exampleEn": "We received a payment reminder."
+        },
+        {
+          "de": "begleichen",
+          "en": "to settle (a bill)",
+          "example": "Bitte begleichen Sie die Rechnung bis Montag.",
+          "exampleEn": "Please settle the invoice by Monday."
+        },
+        {
+          "de": "angemessen",
+          "en": "appropriate, reasonable",
+          "example": "Der Preis ist angemessen.",
+          "exampleEn": "The price is reasonable."
+        },
+        {
+          "de": "stornieren",
+          "en": "to cancel (a booking, an order)",
+          "example": "Ich möchte meine Buchung stornieren.",
+          "exampleEn": "I'd like to cancel my booking."
+        }
+      ],
+      "topics": [
+        "Work",
+        "Education"
+      ],
+      "goals": [
+        "goethe",
+        "work"
+      ],
+      "requires": [
+        "c1_goethe_essay",
+        "c1_register_switch"
+      ],
+      "exam": "goethe"
+    },
+    {
+      "id": "c1_goethe_speaking",
+      "level": "c1",
+      "unit": "Goethe C1",
+      "title": "Goethe C1 · Speaking: talk and discussion",
+      "durationMinutes": 24,
+      "objective": "Give a short structured talk and hold your own in a discussion, as in the Goethe C1 Sprechen module.",
+      "introduction": "Goethe C1 Sprechen has two parts: a short talk on a topic you choose (Teil 1), where you present the topic, describe the situation in your country and weigh advantages and disadvantages; and a discussion with a partner (Teil 2), where you react to arguments, disagree politely, involve your partner and look for a compromise.",
+      "examples": [
+        "In meinem Vortrag möchte ich mich mit der Frage beschäftigen, ob … — In my talk I'd like to look at the question of whether …",
+        "Das sehe ich etwas anders. — I see that somewhat differently.",
+        "Wie sehen Sie das denn? — What's your view on that?"
+      ],
+      "exercises": [
+        {
+          "id": "gc1m_1",
+          "kind": "speaking",
+          "prompt": "Say in German: “In my talk I would like to look at the question of whether cities should become car-free.”",
+          "answer": "In meinem Vortrag möchte ich mich mit der Frage beschäftigen ob Städte autofrei werden sollten",
+          "explanation": "sich beschäftigen mit der Frage, ob …",
+          "skills": [
+            "speaking_practice",
+            "exam_speaking"
+          ],
+          "area": "speaking",
+          "examPart": "Sprechen Teil 1"
+        },
+        {
+          "id": "gc1m_2",
+          "kind": "speaking",
+          "prompt": "Say in German: “In my home country the situation is different.”",
+          "answer": "In meinem Heimatland ist die Situation anders",
+          "alternatives": [
+            "In meinem Heimatland sieht die Situation anders aus"
+          ],
+          "explanation": "Teil 1 asks you to compare with your own country.",
+          "skills": [
+            "speaking_practice",
+            "exam_speaking"
+          ],
+          "area": "speaking",
+          "examPart": "Sprechen Teil 1"
+        },
+        {
+          "id": "gc1m_3",
+          "kind": "speaking",
+          "prompt": "Say in German: “I see that somewhat differently.”",
+          "answer": "Das sehe ich etwas anders",
+          "explanation": "A polite way to disagree.",
+          "skills": [
+            "speaking_practice",
+            "exam_speaking"
+          ],
+          "area": "speaking",
+          "examPart": "Sprechen Teil 2"
+        },
+        {
+          "id": "gc1m_4",
+          "kind": "speaking",
+          "prompt": "Say in German: “What do you think of this suggestion?”",
+          "answer": "Was halten Sie von diesem Vorschlag",
+          "explanation": "halten von + dative = to think of.",
+          "skills": [
+            "speaking_practice",
+            "exam_speaking"
+          ],
+          "area": "speaking",
+          "examPart": "Sprechen Teil 2"
+        },
+        {
+          "id": "gc1m_5",
+          "kind": "speaking",
+          "prompt": "Say in German: “Could we agree on a compromise?”",
+          "answer": "Könnten wir uns auf einen Kompromiss einigen",
+          "explanation": "sich einigen auf + accusative.",
+          "skills": [
+            "speaking_practice",
+            "exam_speaking",
+            "negotiation"
+          ],
+          "area": "speaking",
+          "examPart": "Sprechen Teil 2"
+        },
+        {
+          "id": "gc1m_6",
+          "kind": "multipleChoice",
+          "prompt": "In the discussion your partner hasn't spoken for a while. You say:",
+          "options": [
+            "Wie sehen Sie das denn?",
+            "Ich bin noch nicht fertig.",
+            "Das ist falsch."
+          ],
+          "answer": "Wie sehen Sie das denn?",
+          "explanation": "Involving your partner is part of the assessment.",
+          "skills": [
+            "exam_speaking"
+          ],
+          "area": "speaking",
+          "examPart": "Sprechen Teil 2"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Heimatland",
+          "en": "home country",
+          "article": "das",
+          "example": "In meinem Heimatland ist das anders.",
+          "exampleEn": "It's different in my home country."
+        },
+        {
+          "de": "autofrei",
+          "en": "car-free",
+          "example": "Die Altstadt ist autofrei.",
+          "exampleEn": "The old town is car-free."
+        },
+        {
+          "de": "Kompromiss",
+          "en": "compromise",
+          "article": "der",
+          "example": "Wir haben einen Kompromiss gefunden.",
+          "exampleEn": "We found a compromise."
+        },
+        {
+          "de": "Gesprächspartner",
+          "en": "conversation partner",
+          "article": "der",
+          "example": "Hören Sie Ihrem Gesprächspartner zu.",
+          "exampleEn": "Listen to your conversation partner."
+        }
+      ],
+      "topics": [
+        "Culture",
+        "Town"
+      ],
+      "goals": [
+        "goethe"
+      ],
+      "requires": [
+        "c1_goethe_letter",
+        "c1_presentation"
+      ],
+      "exam": "goethe"
+    },
+    {
+      "id": "c1_testdaf_reading",
+      "level": "c1",
+      "unit": "TestDaF",
+      "title": "TestDaF · Reading: a research summary",
+      "durationMinutes": 24,
+      "objective": "Decide whether statements are supported, contradicted or not covered by a demanding academic text.",
+      "introduction": "At the top TestDaF level (TDN 5) the texts are denser and the statements paraphrase them closely. Watch for words that limit a claim: weitgehend (largely), anfangs (at first), zwar … jedoch, umstritten (disputed). A statement that the text calls disputed is not proven, so the answer is Nein, not Ja.",
+      "examples": [
+        "Neuere Studien widerlegen diese Annahme. — Recent studies disprove this assumption.",
+        "Das ist in der Forschung umstritten. — That is disputed among researchers.",
+        "Darüber hinaus … — Moreover …"
+      ],
+      "exercises": [
+        {
+          "id": "c1tr_1",
+          "kind": "multipleChoice",
+          "prompt": "„Früher dachte man, Zweisprachigkeit schade dem Spracherwerb.“",
+          "options": [
+            "Ja",
+            "Nein",
+            "Text sagt dazu nichts"
+          ],
+          "answer": "Ja",
+          "explanation": "“Mehrsprachigkeit galt lange als Belastung … keine der beiden richtig lernen.”",
+          "skills": [
+            "reading_academic"
+          ],
+          "area": "reading",
+          "context": "Mehrsprachigkeit galt lange als Belastung für Kinder. Man befürchtete, dass Kinder, die mit zwei Sprachen aufwachsen, keine der beiden richtig lernen. Neuere Studien widerlegen diese Annahme weitgehend. Zwar verfügen zweisprachige Kinder anfangs in jeder einzelnen Sprache oft über einen etwas kleineren Wortschatz, ihr Gesamtwortschatz ist jedoch mindestens genauso groß. Darüber hinaus zeigen sie in Tests häufig eine bessere Fähigkeit, ihre Aufmerksamkeit zu steuern. Ob Mehrsprachigkeit auch das Risiko für Demenz im Alter senkt, ist in der Forschung dagegen umstritten.",
+          "examPart": "Leseverstehen Teil 3"
+        },
+        {
+          "id": "c1tr_2",
+          "kind": "multipleChoice",
+          "prompt": "„Zweisprachige Kinder haben insgesamt einen kleineren Wortschatz.“",
+          "options": [
+            "Ja",
+            "Nein",
+            "Text sagt dazu nichts"
+          ],
+          "answer": "Nein",
+          "explanation": "Only in each single language; the total vocabulary is at least as large.",
+          "skills": [
+            "reading_academic"
+          ],
+          "area": "reading",
+          "context": "Mehrsprachigkeit galt lange als Belastung für Kinder. Man befürchtete, dass Kinder, die mit zwei Sprachen aufwachsen, keine der beiden richtig lernen. Neuere Studien widerlegen diese Annahme weitgehend. Zwar verfügen zweisprachige Kinder anfangs in jeder einzelnen Sprache oft über einen etwas kleineren Wortschatz, ihr Gesamtwortschatz ist jedoch mindestens genauso groß. Darüber hinaus zeigen sie in Tests häufig eine bessere Fähigkeit, ihre Aufmerksamkeit zu steuern. Ob Mehrsprachigkeit auch das Risiko für Demenz im Alter senkt, ist in der Forschung dagegen umstritten.",
+          "examPart": "Leseverstehen Teil 3"
+        },
+        {
+          "id": "c1tr_3",
+          "kind": "multipleChoice",
+          "prompt": "„Zweisprachige Kinder lernen früher lesen.“",
+          "options": [
+            "Ja",
+            "Nein",
+            "Text sagt dazu nichts"
+          ],
+          "answer": "Text sagt dazu nichts",
+          "explanation": "The text does not mention reading.",
+          "skills": [
+            "reading_academic"
+          ],
+          "area": "reading",
+          "context": "Mehrsprachigkeit galt lange als Belastung für Kinder. Man befürchtete, dass Kinder, die mit zwei Sprachen aufwachsen, keine der beiden richtig lernen. Neuere Studien widerlegen diese Annahme weitgehend. Zwar verfügen zweisprachige Kinder anfangs in jeder einzelnen Sprache oft über einen etwas kleineren Wortschatz, ihr Gesamtwortschatz ist jedoch mindestens genauso groß. Darüber hinaus zeigen sie in Tests häufig eine bessere Fähigkeit, ihre Aufmerksamkeit zu steuern. Ob Mehrsprachigkeit auch das Risiko für Demenz im Alter senkt, ist in der Forschung dagegen umstritten.",
+          "examPart": "Leseverstehen Teil 3"
+        },
+        {
+          "id": "c1tr_4",
+          "kind": "multipleChoice",
+          "prompt": "„Es ist erwiesen, dass Mehrsprachigkeit vor Demenz schützt.“",
+          "options": [
+            "Ja",
+            "Nein",
+            "Text sagt dazu nichts"
+          ],
+          "answer": "Nein",
+          "explanation": "The text says this is umstritten (disputed), so it is not proven.",
+          "skills": [
+            "reading_academic"
+          ],
+          "area": "reading",
+          "context": "Mehrsprachigkeit galt lange als Belastung für Kinder. Man befürchtete, dass Kinder, die mit zwei Sprachen aufwachsen, keine der beiden richtig lernen. Neuere Studien widerlegen diese Annahme weitgehend. Zwar verfügen zweisprachige Kinder anfangs in jeder einzelnen Sprache oft über einen etwas kleineren Wortschatz, ihr Gesamtwortschatz ist jedoch mindestens genauso groß. Darüber hinaus zeigen sie in Tests häufig eine bessere Fähigkeit, ihre Aufmerksamkeit zu steuern. Ob Mehrsprachigkeit auch das Risiko für Demenz im Alter senkt, ist in der Forschung dagegen umstritten.",
+          "examPart": "Leseverstehen Teil 3"
+        },
+        {
+          "id": "c1tr_5",
+          "kind": "multipleChoice",
+          "prompt": "„widerlegen“ means:",
+          "options": [
+            "to disprove",
+            "to confirm",
+            "to ignore"
+          ],
+          "answer": "to disprove",
+          "explanation": "Studien widerlegen eine Annahme: they show it is wrong.",
+          "skills": [
+            "reading_academic"
+          ],
+          "area": "vocabulary",
+          "context": "Mehrsprachigkeit galt lange als Belastung für Kinder. Man befürchtete, dass Kinder, die mit zwei Sprachen aufwachsen, keine der beiden richtig lernen. Neuere Studien widerlegen diese Annahme weitgehend. Zwar verfügen zweisprachige Kinder anfangs in jeder einzelnen Sprache oft über einen etwas kleineren Wortschatz, ihr Gesamtwortschatz ist jedoch mindestens genauso groß. Darüber hinaus zeigen sie in Tests häufig eine bessere Fähigkeit, ihre Aufmerksamkeit zu steuern. Ob Mehrsprachigkeit auch das Risiko für Demenz im Alter senkt, ist in der Forschung dagegen umstritten.",
+          "examPart": "Leseverstehen Teil 3"
+        },
+        {
+          "id": "c1tr_6",
+          "kind": "cloze",
+          "prompt": "Complete the abstract.",
+          "answer": "stützt, widerlegen, erforderlich",
+          "explanation": "sich stützen auf, Annahmen widerlegen, erforderlich = required.",
+          "skills": [
+            "reading_academic"
+          ],
+          "area": "reading",
+          "context": "Die Studie {1} sich auf Daten von 2.000 Familien. Die Ergebnisse {2} frühere Annahmen. Weitere Untersuchungen sind jedoch {3}.",
+          "gaps": [
+            {
+              "options": [
+                "stützt",
+                "stellt",
+                "setzt"
+              ],
+              "answer": "stützt"
+            },
+            {
+              "options": [
+                "widerlegen",
+                "widerfahren",
+                "wiederholen"
+              ],
+              "answer": "widerlegen"
+            },
+            {
+              "options": [
+                "erforderlich",
+                "erfolgreich",
+                "erfahren"
+              ],
+              "answer": "erforderlich"
+            }
+          ],
+          "examPart": "Leseverstehen Teil 3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Mehrsprachigkeit",
+          "en": "multilingualism",
+          "article": "die",
+          "example": "Mehrsprachigkeit ist in Europa normal.",
+          "exampleEn": "Multilingualism is normal in Europe."
+        },
+        {
+          "de": "widerlegen",
+          "en": "to disprove, refute",
+          "example": "Die These wurde widerlegt.",
+          "exampleEn": "The thesis was refuted."
+        },
+        {
+          "de": "Annahme",
+          "en": "assumption",
+          "article": "die",
+          "example": "Diese Annahme ist falsch.",
+          "exampleEn": "This assumption is wrong."
+        },
+        {
+          "de": "erforderlich",
+          "en": "required, necessary",
+          "example": "Ein Visum ist nicht erforderlich.",
+          "exampleEn": "A visa is not required."
+        }
+      ],
+      "topics": [
+        "Study"
+      ],
+      "goals": [
+        "testdaf"
+      ],
+      "requires": [
+        "c1_hedging",
+        "b2_testdaf_reading"
+      ],
+      "exam": "testdaf"
+    },
+    {
+      "id": "c1_testdaf_listening",
+      "level": "c1",
+      "unit": "TestDaF",
+      "title": "TestDaF · Listening: lectures and interviews",
+      "durationMinutes": 24,
+      "objective": "Follow a lecture, an expert interview and a campus conversation, and pick the answer that paraphrases them.",
+      "introduction": "TestDaF Hörverstehen uses lectures, interviews and campus talk. Lecturers signal structure (in der letzten Sitzung … heute wenden wir uns … zu), and experts often reject a common view before giving their own: Entgegen einer weit verbreiteten Annahme … The answers paraphrase what you hear, so listen for meaning, not matching words.",
+      "examples": [
+        "Heute wenden wir uns den Folgen zu. — Today we turn to the consequences.",
+        "Entgegen einer weit verbreiteten Annahme … — Contrary to a widespread assumption …",
+        "Die Gründe sind vielfältig. — There are many different reasons."
+      ],
+      "exercises": [
+        {
+          "id": "c1th_1",
+          "kind": "listening",
+          "prompt": "Worum geht es in der heutigen Vorlesung?",
+          "audioText": "Meine Damen und Herren, in der letzten Sitzung haben wir die Ursachen der Inflation besprochen. Heute wenden wir uns den Folgen zu, und zwar insbesondere für Haushalte mit geringem Einkommen.",
+          "options": [
+            "um die Folgen der Inflation",
+            "um die Ursachen der Inflation",
+            "um hohe Einkommen"
+          ],
+          "answer": "um die Folgen der Inflation",
+          "explanation": "“Heute wenden wir uns den Folgen zu …”",
+          "skills": [
+            "listening_lecture"
+          ],
+          "area": "listening",
+          "examPart": "Hörverstehen Teil 3"
+        },
+        {
+          "id": "c1th_2",
+          "kind": "listening",
+          "prompt": "Was sagt der Dozent über Zeitdruck?",
+          "audioText": "Entgegen einer weit verbreiteten Annahme treffen Menschen unter Zeitdruck nicht automatisch schlechtere Entscheidungen. Bei einfachen Aufgaben schneiden sie oft sogar besser ab. Bei komplexen Problemen allerdings steigt die Fehlerquote deutlich.",
+          "options": [
+            "Er schadet vor allem bei komplexen Problemen.",
+            "Er führt immer zu schlechteren Entscheidungen.",
+            "Er hat keinen Einfluss."
+          ],
+          "answer": "Er schadet vor allem bei komplexen Problemen.",
+          "explanation": "“Bei komplexen Problemen allerdings steigt die Fehlerquote.”",
+          "skills": [
+            "listening_lecture"
+          ],
+          "area": "listening",
+          "examPart": "Hörverstehen Teil 3"
+        },
+        {
+          "id": "c1th_3",
+          "kind": "listening",
+          "prompt": "Was ist laut Professor Lang der wichtigste Grund für einen Studienabbruch?",
+          "audioText": "Herr Professor Lang, warum brechen so viele Studierende ihr Studium ab? – Die Gründe sind vielfältig. Finanzielle Probleme spielen eine Rolle, entscheidend ist aber meist etwas anderes: falsche Erwartungen an das Fach. Viele wissen vor Studienbeginn schlicht zu wenig darüber, was sie erwartet.",
+          "options": [
+            "falsche Erwartungen an das Fach",
+            "finanzielle Probleme",
+            "zu schwere Prüfungen"
+          ],
+          "answer": "falsche Erwartungen an das Fach",
+          "explanation": "“… entscheidend ist aber meist … falsche Erwartungen …”",
+          "skills": [
+            "listening_lecture"
+          ],
+          "area": "listening",
+          "examPart": "Hörverstehen Teil 2"
+        },
+        {
+          "id": "c1th_4",
+          "kind": "listening",
+          "prompt": "Was schlägt Professor Lang vor?",
+          "audioText": "Was schlagen Sie vor? – Verpflichtende Orientierungswochen vor dem ersten Semester. Dort lernen die Studierenden typische Inhalte kennen und können sich noch umentscheiden.",
+          "options": [
+            "Orientierungswochen vor Studienbeginn",
+            "höhere Stipendien",
+            "leichtere Prüfungen"
+          ],
+          "answer": "Orientierungswochen vor Studienbeginn",
+          "explanation": "“Verpflichtende Orientierungswochen vor dem ersten Semester.”",
+          "skills": [
+            "listening_lecture"
+          ],
+          "area": "listening",
+          "examPart": "Hörverstehen Teil 2"
+        },
+        {
+          "id": "c1th_5",
+          "kind": "listening",
+          "prompt": "Was rät die Freundin?",
+          "audioText": "Ich wollte mich eigentlich für das Seminar über Migration anmelden, aber das ist schon voll. – Frag doch mal bei Frau Dr. Ahmadi nach. Sie führt eine Warteliste, und erfahrungsgemäß springen in der ersten Woche immer ein paar Leute ab.",
+          "options": [
+            "sich auf die Warteliste setzen lassen",
+            "ein anderes Seminar wählen",
+            "bis zum nächsten Semester warten"
+          ],
+          "answer": "sich auf die Warteliste setzen lassen",
+          "explanation": "“Sie führt eine Warteliste …”",
+          "skills": [
+            "listening_campus"
+          ],
+          "area": "listening",
+          "examPart": "Hörverstehen Teil 1"
+        },
+        {
+          "id": "c1th_6",
+          "kind": "multipleChoice",
+          "prompt": "A lecturer says: „Entgegen einer weit verbreiteten Annahme …“ What comes next?",
+          "options": [
+            "a view that contradicts what many people believe",
+            "a summary of the last session",
+            "a list of sources"
+          ],
+          "answer": "a view that contradicts what many people believe",
+          "explanation": "entgegen = contrary to.",
+          "skills": [
+            "listening_lecture"
+          ],
+          "area": "listening",
+          "examPart": "Hörverstehen Teil 3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Inflation",
+          "en": "inflation",
+          "article": "die",
+          "example": "Die Inflation ist gestiegen.",
+          "exampleEn": "Inflation has risen."
+        },
+        {
+          "de": "Fehlerquote",
+          "en": "error rate",
+          "article": "die",
+          "example": "Die Fehlerquote ist gesunken.",
+          "exampleEn": "The error rate has fallen."
+        },
+        {
+          "de": "verbreitet",
+          "en": "widespread",
+          "example": "Das ist eine weit verbreitete Meinung.",
+          "exampleEn": "That's a widespread opinion."
+        },
+        {
+          "de": "Warteliste",
+          "en": "waiting list",
+          "article": "die",
+          "example": "Ich stehe auf der Warteliste.",
+          "exampleEn": "I'm on the waiting list."
+        },
+        {
+          "de": "Studienabbruch",
+          "en": "dropping out of university",
+          "article": "der",
+          "example": "Die Zahl der Studienabbrüche sinkt.",
+          "exampleEn": "The number of dropouts is falling."
+        }
+      ],
+      "topics": [
+        "Study"
+      ],
+      "goals": [
+        "testdaf"
+      ],
+      "requires": [
+        "c1_testdaf_reading",
+        "b2_testdaf_listening"
+      ],
+      "exam": "testdaf"
+    },
+    {
+      "id": "c1_testdaf_graph",
+      "level": "c1",
+      "unit": "TestDaF",
+      "title": "TestDaF · Graphs: precise figures and comparisons",
+      "durationMinutes": 24,
+      "objective": "Describe a graph precisely: um and auf, peaks and lows, fractions and comparisons.",
+      "introduction": "C1 graph descriptions are precise. Watch um and auf: Der Anteil stieg um fünf Prozentpunkte (by) auf 30 Prozent (to). Use sich verdoppeln / sich halbieren, stagnieren, den Höchststand / Tiefstand erreichen, knapp (just under) and gut (just over) ein Drittel, im Vergleich zu, and während (whereas) for contrasts.",
+      "examples": [
+        "Die Zahl der Studierenden hat sich seit 2000 nahezu verdoppelt. — The number of students has almost doubled since 2000.",
+        "Der Anteil stieg um fünf Prozentpunkte auf 30 Prozent. — The share rose by five percentage points to 30 percent.",
+        "Knapp ein Drittel der Befragten … — Just under a third of those surveyed …"
+      ],
+      "exercises": [
+        {
+          "id": "c1tg_1",
+          "kind": "multipleChoice",
+          "prompt": "The share rose from 20 % to 25 %. Choose: “Der Anteil stieg ___ fünf Prozentpunkte.”",
+          "options": [
+            "um",
+            "auf",
+            "von"
+          ],
+          "answer": "um",
+          "explanation": "um = by how much; auf = to which value.",
+          "skills": [
+            "graph_description"
+          ],
+          "area": "writing",
+          "examPart": "Schriftlicher Ausdruck Teil 1"
+        },
+        {
+          "id": "c1tg_2",
+          "kind": "multipleChoice",
+          "prompt": "In „Der Anteil stieg auf 25 Prozent.“ the 25 % is …",
+          "options": [
+            "the new value",
+            "the size of the increase",
+            "the old value"
+          ],
+          "answer": "the new value",
+          "explanation": "auf + the final value.",
+          "skills": [
+            "graph_description"
+          ],
+          "area": "writing",
+          "examPart": "Schriftlicher Ausdruck Teil 1"
+        },
+        {
+          "id": "c1tg_3",
+          "kind": "multipleChoice",
+          "prompt": "32 % of those surveyed agree. Which is correct?",
+          "options": [
+            "Knapp ein Drittel der Befragten stimmt zu.",
+            "Gut die Hälfte der Befragten stimmt zu.",
+            "Knapp ein Viertel der Befragten stimmt zu."
+          ],
+          "answer": "Knapp ein Drittel der Befragten stimmt zu.",
+          "explanation": "32 % is just under a third (33 %).",
+          "skills": [
+            "graph_description"
+          ],
+          "area": "writing",
+          "examPart": "Schriftlicher Ausdruck Teil 1"
+        },
+        {
+          "id": "c1tg_4",
+          "kind": "fillBlank",
+          "prompt": "Complete: “Von 2010 bis 2020 ___ sich die Zahl der Elektroautos.” (doubled)",
+          "answer": "verdoppelte",
+          "explanation": "sich verdoppeln, in the past tense.",
+          "skills": [
+            "graph_description"
+          ],
+          "area": "writing",
+          "examPart": "Schriftlicher Ausdruck Teil 1"
+        },
+        {
+          "id": "c1tg_5",
+          "kind": "cloze",
+          "prompt": "Complete the description.",
+          "answer": "stieg, Höchststand, erholt",
+          "explanation": "steigen, den Höchststand erreichen, sich erholen = to recover.",
+          "skills": [
+            "graph_description"
+          ],
+          "area": "writing",
+          "context": "Die Grafik zeigt die Zahl der Fahrgäste von 2015 bis 2023. Bis 2019 {1} die Zahl kontinuierlich und erreichte mit 12 Millionen ihren {2}. Nach einem starken Einbruch im Jahr 2020 {3} sie sich seitdem langsam.",
+          "gaps": [
+            {
+              "options": [
+                "stieg",
+                "sank",
+                "stagnierte"
+              ],
+              "answer": "stieg"
+            },
+            {
+              "options": [
+                "Höchststand",
+                "Tiefstand",
+                "Durchschnitt"
+              ],
+              "answer": "Höchststand"
+            },
+            {
+              "options": [
+                "erholt",
+                "entspannt",
+                "ergibt"
+              ],
+              "answer": "erholt"
+            }
+          ],
+          "examPart": "Schriftlicher Ausdruck Teil 1"
+        },
+        {
+          "id": "c1tg_6",
+          "kind": "writing",
+          "prompt": "Beschreiben Sie die Grafik „Anteil der Studierenden, die neben dem Studium arbeiten“ (mindestens 80 Wörter): 2005: 60 %, 2012: 63 %, 2016: 68 %, 2021: 59 %. 1) Nennen Sie das Thema. 2) Beschreiben Sie die Entwicklung bis 2016. 3) Beschreiben Sie den Rückgang danach. 4) Nennen Sie eine mögliche Ursache.",
+          "answer": "Die Grafik zeigt, wie hoch der Anteil der Studierenden war, die neben dem Studium arbeiten. Insgesamt wird der Zeitraum von 2005 bis 2021 dargestellt. Zunächst stieg der Anteil von 60 Prozent im Jahr 2005 leicht auf 63 Prozent im Jahr 2012. Danach nahm er weiter zu und erreichte 2016 mit 68 Prozent seinen Höchststand. Bis 2021 ging der Anteil jedoch deutlich um neun Prozentpunkte auf 59 Prozent zurück. Auffällig ist also vor allem dieser Rückgang. Eine mögliche Ursache könnte die Pandemie sein, weil in dieser Zeit viele Nebenjobs, zum Beispiel in der Gastronomie, weggefallen sind.",
+          "explanation": "Good: the topic, the rise to the peak, the fall with um and auf, and a cautious explanation.",
+          "skills": [
+            "graph_description"
+          ],
+          "area": "writing",
+          "examPart": "Schriftlicher Ausdruck Teil 1",
+          "brief": {
+            "minWords": 80,
+            "register": "essay",
+            "points": [
+              {
+                "label": "Name the topic",
+                "keywords": [
+                  "die grafik zeigt",
+                  "grafik",
+                  "thema"
+                ]
+              },
+              {
+                "label": "Describe the rise to 2016",
+                "keywords": [
+                  "stieg",
+                  "nahm",
+                  "höchststand",
+                  "anstieg"
+                ]
+              },
+              {
+                "label": "Describe the fall after 2016",
+                "keywords": [
+                  "rückgang",
+                  "zurück",
+                  "sank"
+                ]
+              },
+              {
+                "label": "Suggest a cause",
+                "keywords": [
+                  "ursache",
+                  "grund",
+                  "könnte"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Höchststand",
+          "en": "peak, highest level",
+          "article": "der",
+          "example": "Die Preise haben einen Höchststand erreicht.",
+          "exampleEn": "Prices have reached a peak."
+        },
+        {
+          "de": "Tiefstand",
+          "en": "low, lowest level",
+          "article": "der",
+          "example": "Die Arbeitslosigkeit ist auf einem Tiefstand.",
+          "exampleEn": "Unemployment is at a low."
+        },
+        {
+          "de": "stagnieren",
+          "en": "to stagnate",
+          "example": "Die Löhne stagnieren seit Jahren.",
+          "exampleEn": "Wages have stagnated for years."
+        },
+        {
+          "de": "Prozentpunkt",
+          "en": "percentage point",
+          "article": "der",
+          "example": "Der Wert stieg um drei Prozentpunkte.",
+          "exampleEn": "The figure rose by three percentage points."
+        }
+      ],
+      "topics": [
+        "Study",
+        "Work"
+      ],
+      "goals": [
+        "testdaf"
+      ],
+      "requires": [
+        "c1_testdaf_listening",
+        "b2_testdaf_graph"
+      ],
+      "exam": "testdaf"
+    },
+    {
+      "id": "c1_testdaf_essay",
+      "level": "c1",
+      "unit": "TestDaF",
+      "title": "TestDaF · Written argument: a compulsory semester abroad?",
+      "durationMinutes": 28,
+      "objective": "Write a well-argued text with C1 connectors, a fair counter-position and a reasoned conclusion.",
+      "introduction": "For the top TestDaF level, the argument should be balanced and precise. Present the counter-position fairly (Kritiker geben zu bedenken, dass …), concede where it is strong (Dieses Argument ist nicht von der Hand zu weisen), and link ideas with C1 connectors: wenngleich (although), demzufolge (consequently), insofern (in that respect), zweifellos (undoubtedly).",
+      "examples": [
+        "Kritiker geben zu bedenken, dass … — Critics point out that …",
+        "Dieses Argument ist nicht von der Hand zu weisen. — This argument cannot be dismissed.",
+        "wenngleich es teuer ist — although it is expensive"
+      ],
+      "exercises": [
+        {
+          "id": "c1te_1",
+          "kind": "multipleChoice",
+          "prompt": "Which sentence introduces the counter-position most elegantly?",
+          "options": [
+            "Kritiker eines Pflichtsemesters geben jedoch zu bedenken, dass nicht alle es sich leisten können.",
+            "Aber andere sagen das Gegenteil.",
+            "Das finden nicht alle gut, glaube ich."
+          ],
+          "answer": "Kritiker eines Pflichtsemesters geben jedoch zu bedenken, dass nicht alle es sich leisten können.",
+          "explanation": "zu bedenken geben = to point out (a concern).",
+          "skills": [
+            "essay_writing"
+          ],
+          "area": "writing",
+          "examPart": "Schriftlicher Ausdruck Teil 2"
+        },
+        {
+          "id": "c1te_2",
+          "kind": "multipleChoice",
+          "prompt": "„wenngleich“ means:",
+          "options": [
+            "although",
+            "whenever",
+            "as if"
+          ],
+          "answer": "although",
+          "explanation": "wenngleich = obwohl, in formal writing; the verb goes to the end.",
+          "skills": [
+            "advanced_connectors"
+          ],
+          "area": "writing",
+          "examPart": "Schriftlicher Ausdruck Teil 2"
+        },
+        {
+          "id": "c1te_3",
+          "kind": "cloze",
+          "prompt": "Complete the paragraph.",
+          "answer": "wenngleich, demzufolge, Insofern",
+          "explanation": "wenngleich concedes, demzufolge draws a consequence, insofern concludes from it.",
+          "skills": [
+            "advanced_connectors",
+            "essay_writing"
+          ],
+          "area": "writing",
+          "context": "Ein Auslandssemester ist zweifellos eine wertvolle Erfahrung, {1} es auch mit hohen Kosten verbunden ist. Viele Studierende arbeiten nebenbei; {2} können sie nicht einfach für ein halbes Jahr ins Ausland gehen. {3} halte ich eine Pflicht für problematisch.",
+          "gaps": [
+            {
+              "options": [
+                "wenngleich",
+                "sodass",
+                "weshalb"
+              ],
+              "answer": "wenngleich"
+            },
+            {
+              "options": [
+                "demzufolge",
+                "zumal",
+                "sofern"
+              ],
+              "answer": "demzufolge"
+            },
+            {
+              "options": [
+                "Insofern",
+                "Obwohl",
+                "Indem"
+              ],
+              "answer": "Insofern"
+            }
+          ],
+          "examPart": "Schriftlicher Ausdruck Teil 2"
+        },
+        {
+          "id": "c1te_4",
+          "kind": "wordOrder",
+          "prompt": "Build the sentence: “This argument cannot be dismissed.”",
+          "options": [
+            "Hand",
+            "nicht",
+            "von",
+            "der",
+            "Dieses",
+            "zu",
+            "Argument",
+            "weisen",
+            "ist"
+          ],
+          "answer": "Dieses Argument ist nicht von der Hand zu weisen",
+          "explanation": "nicht von der Hand zu weisen = undeniable.",
+          "skills": [
+            "essay_writing",
+            "idioms"
+          ],
+          "area": "writing",
+          "examPart": "Schriftlicher Ausdruck Teil 2"
+        },
+        {
+          "id": "c1te_5",
+          "kind": "writing",
+          "prompt": "Sollte ein Auslandssemester für alle Studierenden verpflichtend sein? Schreiben Sie einen argumentativen Text (mindestens 150 Wörter): 1) Führen Sie in das Thema ein. 2) Nennen Sie Argumente dafür. 3) Nennen Sie Argumente dagegen. 4) Ziehen Sie ein begründetes Fazit.",
+          "answer": "Immer mehr Hochschulen ermutigen ihre Studierenden, einen Teil des Studiums im Ausland zu verbringen. Manche fordern sogar, ein Auslandssemester für alle verpflichtend zu machen. Für eine solche Pflicht spricht zunächst, dass Studierende im Ausland ihre Sprachkenntnisse erheblich verbessern. Außerdem lernen sie, sich in einer fremden Umgebung selbstständig zurechtzufinden, was später im Beruf von großem Vorteil ist. Arbeitgeber schätzen internationale Erfahrung zunehmend, gerade in international tätigen Unternehmen. Kritiker geben jedoch zu bedenken, dass ein Aufenthalt im Ausland mit hohen Kosten verbunden ist. Wer neben dem Studium arbeiten muss oder Familie hat, kann nicht ohne Weiteres für ein halbes Jahr wegziehen. Dieses Argument ist nicht von der Hand zu weisen, da eine Pflicht soziale Ungleichheiten verstärken könnte. Alles in allem bin ich der Ansicht, dass ein Auslandssemester zwar sehr wertvoll ist, aber freiwillig bleiben sollte. Sinnvoller wäre es, mehr Stipendien anzubieten, damit sich mehr Studierende diese Erfahrung leisten können, unabhängig von ihrer finanziellen Lage.",
+          "explanation": "Good: a neutral introduction, arguments on both sides, a fair concession, and a reasoned conclusion with a proposal.",
+          "skills": [
+            "essay_writing",
+            "opinion_writing",
+            "advanced_connectors"
+          ],
+          "area": "writing",
+          "examPart": "Schriftlicher Ausdruck Teil 2",
+          "brief": {
+            "minWords": 150,
+            "register": "essay",
+            "points": [
+              {
+                "label": "Introduce the topic",
+                "keywords": [
+                  "immer mehr",
+                  "hochschulen",
+                  "in den letzten jahren"
+                ]
+              },
+              {
+                "label": "Give arguments for",
+                "keywords": [
+                  "für eine solche pflicht",
+                  "spricht",
+                  "vorteil"
+                ]
+              },
+              {
+                "label": "Give arguments against",
+                "keywords": [
+                  "kritiker",
+                  "dagegen",
+                  "nachteil",
+                  "kosten"
+                ]
+              },
+              {
+                "label": "Draw a reasoned conclusion",
+                "keywords": [
+                  "alles in allem",
+                  "fazit",
+                  "insgesamt",
+                  "ich bin der ansicht"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Auslandssemester",
+          "en": "semester abroad",
+          "article": "das",
+          "example": "Ich mache ein Auslandssemester in Wien.",
+          "exampleEn": "I'm doing a semester abroad in Vienna."
+        },
+        {
+          "de": "verpflichtend",
+          "en": "compulsory",
+          "example": "Der Kurs ist verpflichtend.",
+          "exampleEn": "The course is compulsory."
+        },
+        {
+          "de": "wenngleich",
+          "en": "although (formal)",
+          "example": "Er kam, wenngleich er müde war.",
+          "exampleEn": "He came, although he was tired."
+        },
+        {
+          "de": "zweifellos",
+          "en": "undoubtedly",
+          "example": "Das ist zweifellos richtig.",
+          "exampleEn": "That is undoubtedly right."
+        },
+        {
+          "de": "Ungleichheit",
+          "en": "inequality",
+          "article": "die",
+          "example": "Die soziale Ungleichheit wächst.",
+          "exampleEn": "Social inequality is growing."
+        }
+      ],
+      "topics": [
+        "Study",
+        "Education"
+      ],
+      "goals": [
+        "testdaf"
+      ],
+      "requires": [
+        "c1_testdaf_graph",
+        "b2_testdaf_essay"
+      ],
+      "exam": "testdaf"
+    },
+    {
+      "id": "c1_testdaf_speaking",
+      "level": "c1",
+      "unit": "TestDaF",
+      "title": "TestDaF · Speaking: hypotheses and recommendations",
+      "durationMinutes": 24,
+      "objective": "Speculate about developments, weigh options and give reasoned advice, as in the TestDaF oral tasks.",
+      "introduction": "The harder TestDaF speaking tasks ask you to form hypotheses about a development (Wenn sich dieser Trend fortsetzt, …), to weigh options before recommending one (Nach Abwägung aller Argumente …), and to advise someone (Ich würde Ihnen raten, …). Be explicit about how sure you are: vermutlich, es ist zu erwarten, dass …",
+      "examples": [
+        "Wenn sich dieser Trend fortsetzt, … — If this trend continues, …",
+        "Nach Abwägung aller Argumente würde ich … — Having weighed up all the arguments, I would …",
+        "Ich würde Ihnen raten, … — I would advise you to …"
+      ],
+      "exercises": [
+        {
+          "id": "c1ts_1",
+          "kind": "speaking",
+          "prompt": "Say in German: “If this trend continues, rents will rise even further.”",
+          "answer": "Wenn sich dieser Trend fortsetzt werden die Mieten weiter steigen",
+          "alternatives": [
+            "Falls sich dieser Trend fortsetzt werden die Mieten weiter steigen"
+          ],
+          "explanation": "A hypothesis about the future.",
+          "skills": [
+            "speaking_practice",
+            "exam_speaking",
+            "hypotheses"
+          ],
+          "area": "speaking",
+          "examPart": "Mündlicher Ausdruck Aufgabe 7"
+        },
+        {
+          "id": "c1ts_2",
+          "kind": "speaking",
+          "prompt": "Say in German: “One possible reason could be that more people are moving to the cities.”",
+          "answer": "Ein möglicher Grund könnte sein dass mehr Menschen in die Städte ziehen",
+          "explanation": "könnte keeps the explanation cautious.",
+          "skills": [
+            "speaking_practice",
+            "exam_speaking",
+            "hypotheses"
+          ],
+          "area": "speaking",
+          "examPart": "Mündlicher Ausdruck Aufgabe 3"
+        },
+        {
+          "id": "c1ts_3",
+          "kind": "speaking",
+          "prompt": "Say in German: “I would advise you to talk to your supervisor first.”",
+          "answer": "Ich würde Ihnen raten zuerst mit Ihrem Betreuer zu sprechen",
+          "alternatives": [
+            "Ich würde Ihnen raten zuerst mit Ihrer Betreuerin zu sprechen"
+          ],
+          "explanation": "raten + dative, then zu + infinitive.",
+          "skills": [
+            "speaking_practice",
+            "exam_speaking",
+            "advisory_speaking"
+          ],
+          "area": "speaking",
+          "examPart": "Mündlicher Ausdruck Aufgabe 1"
+        },
+        {
+          "id": "c1ts_4",
+          "kind": "speaking",
+          "prompt": "Say in German: “Having weighed up all the arguments, I would choose the second option.”",
+          "answer": "Nach Abwägung aller Argumente würde ich mich für die zweite Möglichkeit entscheiden",
+          "explanation": "sich entscheiden für + accusative.",
+          "skills": [
+            "speaking_practice",
+            "exam_speaking",
+            "advisory_speaking"
+          ],
+          "area": "speaking",
+          "examPart": "Mündlicher Ausdruck Aufgabe 5"
+        },
+        {
+          "id": "c1ts_5",
+          "kind": "speaking",
+          "prompt": "Say in German: “It is to be expected that the number will continue to rise.”",
+          "answer": "Es ist zu erwarten dass die Zahl weiter steigen wird",
+          "explanation": "sein + zu: it is to be expected.",
+          "skills": [
+            "speaking_practice",
+            "exam_speaking",
+            "hypotheses"
+          ],
+          "area": "speaking",
+          "examPart": "Mündlicher Ausdruck Aufgabe 6"
+        },
+        {
+          "id": "c1ts_6",
+          "kind": "multipleChoice",
+          "prompt": "You are asked to speculate about future developments. Which answer fits best?",
+          "options": [
+            "Vermutlich wird sich dieser Trend in den nächsten Jahren fortsetzen, zumal die Nachfrage weiter wächst.",
+            "Das weiß niemand.",
+            "Die Zahl ist hoch."
+          ],
+          "answer": "Vermutlich wird sich dieser Trend in den nächsten Jahren fortsetzen, zumal die Nachfrage weiter wächst.",
+          "explanation": "A cautious prediction with a reason.",
+          "skills": [
+            "exam_speaking",
+            "hypotheses"
+          ],
+          "area": "speaking",
+          "examPart": "Mündlicher Ausdruck Aufgabe 7"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Hypothese",
+          "en": "hypothesis",
+          "article": "die",
+          "example": "Diese Hypothese muss man prüfen.",
+          "exampleEn": "This hypothesis needs to be tested."
+        },
+        {
+          "de": "Betreuer",
+          "en": "supervisor (at university)",
+          "article": "der",
+          "example": "Mein Betreuer hat die Arbeit gelesen.",
+          "exampleEn": "My supervisor has read the paper."
+        },
+        {
+          "de": "fortsetzen",
+          "en": "to continue",
+          "example": "Wir setzen das Gespräch morgen fort.",
+          "exampleEn": "We'll continue the conversation tomorrow."
+        },
+        {
+          "de": "Abwägung",
+          "en": "weighing up, consideration",
+          "article": "die",
+          "example": "Nach sorgfältiger Abwägung haben wir entschieden.",
+          "exampleEn": "After careful consideration we decided."
+        }
+      ],
+      "topics": [
+        "Study"
+      ],
+      "goals": [
+        "testdaf"
+      ],
+      "requires": [
+        "c1_testdaf_essay",
+        "b2_testdaf_speaking"
+      ],
+      "exam": "testdaf"
     }
   ],
   "dialogues": [

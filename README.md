@@ -20,7 +20,7 @@ Sprichst is a German-learning app built around a **curriculum and a learning eng
 
 | 🎯 | What you get |
 | --- | --- |
-| 📚 **Lessons** | 454 lessons from Pre-A1 to C1, 1,495 words, 13 dialogues, Goethe and TestDaF exam tracks |
+| 📚 **Lessons** | 610 lessons from Pre-A1 to C1 (100 per level, plus 10 C1 exam lessons), 1,471 words, 13 dialogues, Goethe exam tracks from A1 to C1 (18 lessons) and TestDaF at B2 and C1 (10 lessons) |
 | 🤖 **AI coach** | Chat and voice practice with corrections, reasons, and an **English translation of every question** so new words come with meanings |
 | 🧠 **Smart practice** | A deterministic planner picks the next review, weak-skill drill or lesson from *your own answers*; spaced repetition brings things back |
 | ⌨️ **Writing practice** | Type German sentences with **ä ö ü ß** keys at hand, with live feedback, speed and accuracy |
