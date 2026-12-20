@@ -120,6 +120,7 @@ List<Override> testOverrides(InMemoryLearningRepository learning,
       aiRepositoryProvider.overrideWithValue(MockAIRepository()),
       onDeviceRuntimeProvider.overrideWithValue(FakeRuntime()),
       studyTimeStoreProvider.overrideWithValue(MemoryStudyTimeStore()),
+      germanSpellerLoaderProvider.overrideWithValue(null),
       cloudAISettingsProvider
           .overrideWith((ref) => CloudAISettings(store: MemorySecretStore())),
       ...extra,

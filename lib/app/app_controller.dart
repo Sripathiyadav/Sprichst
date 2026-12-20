@@ -4,6 +4,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../data/ai/ai_server_settings.dart';
+import '../data/local/german_lexicon_loader.dart';
 import '../data/ai/cloud_ai_repository.dart';
 import '../data/ai/cloud_ai_settings.dart';
 import '../data/ai/http_ai_repository.dart';
@@ -18,6 +19,7 @@ import '../domain/games/word_pool.dart';
 import '../domain/games/dialogue_game.dart';
 import '../domain/learning/achievements.dart';
 import '../domain/learning/conversation_guard.dart';
+import '../domain/learning/german_spelling.dart';
 import '../domain/learning/adaptive_planner.dart';
 import '../domain/learning/exam_readiness.dart';
 import '../domain/learning/flashcard_deck.dart';
@@ -100,12 +102,19 @@ final studyTimeStoreProvider =
         // A guest has no uid; nothing is recorded when nobody is learning.
         () => ref.read(authRepositoryProvider).currentUser?.uid ?? 'guest'));
 
+/// Loads the German dictionary for the coach's spell check. Widget tests set
+/// it to null: the background isolate does not run under the test clock.
+final germanSpellerLoaderProvider =
+    Provider<Future<GermanSpellChecker> Function()?>(
+        (ref) => () async => GermanSpellChecker(await loadGermanLexicon()));
+
 final appControllerProvider = ChangeNotifierProvider<AppController>((ref) {
   final ai = ref.watch(aiRepositoryProvider);
   final controller = AppController(
     learningRepository: ref.watch(learningRepositoryProvider),
     aiRepository: ai,
     studyTimeStore: ref.watch(studyTimeStoreProvider),
+    loadSpeller: ref.watch(germanSpellerLoaderProvider),
   );
   // The repository follows the learner's setting. It is wired here, in one
   // direction only: reading the controller from inside the repository's own
@@ -122,10 +131,33 @@ class AppController extends ChangeNotifier {
   AppController(
       {required LearningRepository learningRepository,
       required AIRepository aiRepository,
-      StudyTimeStore? studyTimeStore})
+      StudyTimeStore? studyTimeStore,
+      Future<GermanSpellChecker> Function()? loadSpeller})
       : _learningRepository = learningRepository,
         _aiRepository = aiRepository,
-        _studyTimeStore = studyTimeStore ?? MemoryStudyTimeStore();
+        _studyTimeStore = studyTimeStore ?? MemoryStudyTimeStore(),
+        _loadSpeller = loadSpeller;
+
+  /// Loads the German dictionary for the coach's spell check; null in tests
+  /// that do not need it.
+  final Future<GermanSpellChecker> Function()? _loadSpeller;
+  Future<GermanSpellChecker?>? _speller;
+
+  /// What the dictionary finds in [text]. Never fails the coach: without the
+  /// word list the model corrects on its own, as before.
+  Future<SpellReport> _spellCheck(String text) async {
+    final load = _loadSpeller;
+    if (load == null) return SpellReport.empty;
+    _speller ??=
+        load().then<GermanSpellChecker?>((c) => c, onError: (_) => null);
+    final checker = await _speller;
+    if (checker == null) return SpellReport.empty;
+    try {
+      return checker.check(text);
+    } catch (_) {
+      return SpellReport.empty;
+    }
+  }
 
   final LearningRepository _learningRepository;
   final AIRepository _aiRepository;
@@ -257,6 +289,9 @@ class AppController extends ChangeNotifier {
     error = null;
     profile = null;
     _conversation.clear();
+    _scenario = null;
+    _sceneAsked.clear();
+    _sceneSaid.clear();
     notifyListeners();
 
     try {
@@ -271,6 +306,8 @@ class AppController extends ChangeNotifier {
       notifyListeners();
     }
     warmUpCloud();
+    // Load the word list now so the first coach message does not wait for it.
+    if (_loadSpeller != null) unawaited(_spellCheck(''));
   }
 
   /// Pull-to-refresh: sends anything not yet saved, then reads the learner's
@@ -320,6 +357,9 @@ class AppController extends ChangeNotifier {
 
   Future<void> resetLearningProgress() async {
     _conversation.clear();
+    _scenario = null;
+    _sceneAsked.clear();
+    _sceneSaid.clear();
     final current = profile;
     if (current == null) return;
     await _commit(_withNextLesson(current.resetLearningProgress()));
@@ -509,8 +549,13 @@ class AppController extends ChangeNotifier {
   Future<String> transcribe(AudioCapture audio) async =>
       (await _aiRepository.transcribeAudio(audio, tutorContext)).text;
 
-  Future<CoachReply> correctGerman(String text) =>
-      _aiRepository.correctGerman(_nonEmpty(text), tutorContext);
+  Future<CoachReply> correctGerman(String text) async {
+    final clean = _nonEmpty(text);
+    final spelling = await _spellCheck(clean);
+    final reply = await _aiRepository.correctGerman(
+        clean, tutorContext.copyWith(spellingNotes: spelling.notes));
+    return coachWithSpelling(reply, spelling);
+  }
 
   /// Sends profile changes that are still waiting to the cloud (they are
   /// gathered for a few seconds to save writes). Never throws: whatever cannot
@@ -531,8 +576,50 @@ class AppController extends ChangeNotifier {
   /// learner after the cloud could not answer; never done on its own.
   Future<T> onThePhone<T>(Future<T> Function() action) => runOnPhone(action);
 
-  /// Forgets the conversation so far; the next message starts a new one.
-  void startNewConversation() => _conversation.clear();
+  /// Forgets the conversation so far; the next message starts a new one,
+  /// outside any scene.
+  void startNewConversation() {
+    _conversation.clear();
+    _scenario = null;
+    _sceneAsked.clear();
+    _sceneSaid.clear();
+  }
+
+  CoachScenario? _scenario;
+
+  /// The questions the coach has asked in the current scene.
+  final List<String> _sceneAsked = [];
+
+  /// What the learner has said in the current scene.
+  final List<String> _sceneSaid = [];
+
+  /// The role-play the coach is in, if any.
+  CoachScenario? get scenario => _scenario;
+
+  /// Starts a role-play: a new conversation in which the coach plays its part.
+  /// A built-in scene's opening line counts as the coach's first turn, so its
+  /// question is not asked again.
+  void startScenario(CoachScenario scenario) {
+    _conversation.clear();
+    _scenario = scenario;
+    _sceneAsked.clear();
+    _sceneSaid.clear();
+    final opener = scenario.opener;
+    if (opener != null) {
+      _remember(ConversationTurn.tutor(opener));
+      _sceneAsked.add(opener);
+    }
+    notifyListeners();
+  }
+
+  /// Leaves the scene; the coach goes back to ordinary conversation.
+  void endScenario() {
+    _conversation.clear();
+    _scenario = null;
+    _sceneAsked.clear();
+    _sceneSaid.clear();
+    notifyListeners();
+  }
 
   /// Translates a pasted or typed text. It needs no profile: translating is a
   /// tool, not a lesson.
@@ -544,17 +631,34 @@ class AppController extends ChangeNotifier {
 
   Future<TutorReply> chat(String message) async {
     final text = _nonEmpty(message);
+    final scene = _scenario;
     final context = tutorContext;
     final earlier = List<ConversationTurn>.of(_conversation);
+    final spelling = await _spellCheck(text);
     final raw = await _aiRepository.chat(
       text,
-      context.withConversation(earlier),
+      context.copyWith(
+          conversation: earlier,
+          scenario: scene,
+          askedInScene: List.of(_sceneAsked),
+          saidInScene: List.of(_sceneSaid),
+          spellingNotes: spelling.notes),
     );
     // What the learner just said counts too: if it answers the question the
     // model is about to ask (their name, say), asking it would be silly.
-    final reply = _guard.freshen(
-        raw, [...earlier, ConversationTurn.learner(text)],
-        level: context.level);
+    final checker = await _speller;
+    final checked =
+        checker == null ? raw : withoutBadCorrection(raw, text, checker);
+    final reply = _guard.freshen(withSpelling(checked, text, spelling),
+        [...earlier, ConversationTurn.learner(text)],
+        level: context.level,
+        scenario: scene,
+        askedInScene: _sceneAsked,
+        saidInScene: _sceneSaid);
+    if (scene != null) {
+      _sceneAsked.add(reply.followUp);
+      _sceneSaid.add(text);
+    }
     _remember(ConversationTurn.learner(text));
     _remember(ConversationTurn.tutor(
         [reply.reply, reply.followUp].where((p) => p.isNotEmpty).join(' ')));

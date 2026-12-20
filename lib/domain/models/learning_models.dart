@@ -1,9 +1,11 @@
+import 'coach_scenario.dart';
 import 'exam_models.dart';
 import 'gamification_models.dart';
 import 'progress_models.dart';
 import 'vocab_models.dart';
 import 'voice_models.dart';
 
+export 'coach_scenario.dart';
 export 'exam_models.dart';
 export 'gamification_models.dart';
 export 'progress_models.dart';
@@ -646,6 +648,10 @@ class TutorContext {
     this.knownVocabulary = const [],
     this.recentMistakes = const [],
     this.conversation = const [],
+    this.scenario,
+    this.askedInScene = const [],
+    this.saidInScene = const [],
+    this.spellingNotes = const [],
   });
 
   final String level;
@@ -660,14 +666,43 @@ class TutorContext {
   /// it; the name is still never included.
   final List<ConversationTurn> conversation;
 
-  TutorContext withConversation(List<ConversationTurn> turns) => TutorContext(
+  /// The role-play the learner chose, if any: the coach stays in that scene.
+  final CoachScenario? scenario;
+
+  /// Every question the coach has asked since the scene began, which can be
+  /// more than [conversation] holds; a scene question is never asked twice.
+  final List<String> askedInScene;
+
+  /// Everything the learner has said since the scene began: a scene question
+  /// they already answered ("vier Brötchen") is not asked.
+  final List<String> saidInScene;
+
+  /// What the on-phone German dictionary found in the learner's message
+  /// ("zwolf" should be "zwölf"; "nurse" is not German), for the tutor.
+  final List<String> spellingNotes;
+
+  TutorContext withConversation(List<ConversationTurn> turns) =>
+      copyWith(conversation: turns);
+
+  TutorContext copyWith({
+    List<ConversationTurn>? conversation,
+    CoachScenario? scenario,
+    List<String>? askedInScene,
+    List<String>? saidInScene,
+    List<String>? spellingNotes,
+  }) =>
+      TutorContext(
         level: level,
         unit: unit,
         lesson: lesson,
         weakSkills: weakSkills,
         knownVocabulary: knownVocabulary,
         recentMistakes: recentMistakes,
-        conversation: turns,
+        conversation: conversation ?? this.conversation,
+        scenario: scenario ?? this.scenario,
+        askedInScene: askedInScene ?? this.askedInScene,
+        saidInScene: saidInScene ?? this.saidInScene,
+        spellingNotes: spellingNotes ?? this.spellingNotes,
       );
 }
 

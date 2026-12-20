@@ -19,7 +19,7 @@ There is no Sprichst AI server.
 | --- | --- | --- | --- |
 | Light (Qwen2.5 0.5B) | 491 MB | Apache 2.0 | under 3 GB |
 | Balanced (Gemma 3 1B) | 806 MB | Gemma terms | 3–5 GB |
-| Better (Qwen2.5 1.5B) | 1.1 GB | Apache 2.0 | 5–7 GB |
+| Better (Sprichst tutor 1.5B) | 986 MB | Apache 2.0 | 5–7 GB |
 | Best (Gemma 3 4B) | 2.5 GB | Gemma terms | 7 GB or more |
 
 Speech recognition: Whisper tiny (104 MB) or base (160 MB, recommended from
@@ -62,10 +62,34 @@ Phone-sized models make more mistakes than the server's model, so:
   always right, followed by the model's reason, which can be wrong on small
   models.
 
+- A German word list from Wiktionary (`assets/dictionary/`, about 478,000
+  forms) checks the learner's words first. It fixes only what it is sure of (a
+  lower-case noun, a missing umlaut or ß); the words it is unsure about go to
+  the model as hints. A model correction that brings in a word the dictionary
+  does not know ("kaputt" → "kaput") is dropped.
+- In a built-in scene (café, doctor, interview…) the follow-up question comes
+  from the scene's checked question bank, limited by the schema to questions
+  not yet asked or already answered ("dunkles Brot" answers "helles oder
+  dunkles Brot?"). When none are left the coach closes politely. A scene the
+  learner describes lets the model write its own questions; it says "Sie"
+  unless the scene is among friends, family or colleagues.
+- A follow-up that repeats an earlier question is replaced, and a made-up form
+  of address ("Sprichst", "[learner's name]") is removed.
+
+`tool/coach_eval/` replays scripted conversations (`finetune/scene_test.jsonl`,
+`chat_test.jsonl`, `chat_test_v2.jsonl`; 228 turns) through this exact
+pipeline against a GGUF model in `llama-server`, for grading by hand.
+
 Measured on five learner sentences (iOS simulator): Gemma 3 1B caught all four
 mistakes and left the correct sentence alone; Qwen2.5 1.5B caught three of
 four; Qwen2.5 0.5B is inconsistent. Grammar *reasons* are the weak spot of all
 of them, Gemma 3 4B included.
+
+The Better tutor is Qwen2.5 1.5B fine-tuned on Sprichst lessons (see
+`finetune/`). On 575 held-out test items it changed 1.3% of correct sentences
+(the base model: 52%) and fixed 83% of injected mistakes exactly (base: 50%).
+It is hosted at
+[sripathi-yadav/sprichst-tutor-qwen2.5-1.5b-gguf](https://huggingface.co/sripathi-yadav/sprichst-tutor-qwen2.5-1.5b-gguf).
 
 ## Platform notes
 
@@ -104,3 +128,25 @@ On the iPhone 17 Pro simulator and an Android 15 (API 35) emulator: download,
 chat, correction, speech, playback and transcription all on the device. On
 Android the same run was repeated in airplane mode (network unreachable) and
 everything still worked.
+
+## Best tutor: Gemma 4 E4B with the Sprichst adapter
+
+`sprichst-tutor-gemma4` downloads two files: stock Gemma 4 E4B (Q4_K_M, from
+unsloth) and the 70 MB Sprichst LoRA adapter. llamadart applies the adapter at
+half strength (`OnDeviceModel.loraScale = 0.5`).
+
+Hand-graded on the 228-turn coach eval (scenes, two chat sets):
+
+| Model | Scenes | Chat 1 | Chat 2 | Total |
+|---|---|---|---|---|
+| Merged v7 | 75.0% | 75.0% | 81.3% | 77.6% |
+| v9 adapter, full strength | 75.0% | 81.0% | 69.8% | 75.0% |
+| v9 adapter, 0.65 | ~77% | ~93% | ~91% | 88.6% |
+| **v9 adapter, 0.5** | **83.3%** | **94.0%** | **91.7%** | **90.8%** |
+
+At full strength the training wears down the base model's German (invented
+words, wrong explanations); at half strength it keeps the tutor behaviour and
+the base model's German. The adapter was trained partly on MERLIN (CC BY-SA
+4.0), so it is published under CC BY-SA 4.0 with that credit.
+
+Reproduce: `LLAMA_ARGS="--lora-scaled lora.gguf:0.5" tool/coach_eval/run.sh model.gguf finetune/chat_test.jsonl out.txt`.

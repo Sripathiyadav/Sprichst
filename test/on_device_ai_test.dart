@@ -26,15 +26,17 @@ void main() {
     test('recommends a bigger tutor the more memory the phone has', () {
       expect(recommendedTutor(2048).id, 'qwen2.5-0.5b');
       expect(recommendedTutor(3800).id, 'gemma-3-1b');
-      expect(recommendedTutor(5632).id, 'qwen2.5-1.5b');
-      expect(recommendedTutor(7680).id, 'gemma-3-4b');
+      expect(recommendedTutor(5632).id, 'sprichst-tutor-1.5b');
+      expect(recommendedTutor(7680).id, 'sprichst-tutor-gemma4-small');
+      expect(recommendedTutor(12288).id, 'sprichst-tutor-gemma4');
       expect(recommendedTutor(null).id, 'gemma-3-1b');
     });
 
     test('flags models too large for the phone', () {
       final big = tutorModels.last;
       expect(fitFor(big, 3800, recommendedTutor(3800)), ModelFit.tight);
-      expect(fitFor(big, 7680, recommendedTutor(7680)), ModelFit.recommended);
+      expect(fitFor(big, 7680, recommendedTutor(7680)), ModelFit.tight);
+      expect(fitFor(big, 12288, recommendedTutor(12288)), ModelFit.recommended);
     });
 
     test('every download is pinned to a checksum, and to a commit on HF', () {
@@ -138,6 +140,13 @@ void main() {
       expect(m.recommendedTutorModel.id, 'gemma-3-1b');
     });
 
+    test('removes a retired model left from an older version', () async {
+      final runtime = FakeRuntime(installed: {'qwen2.5-1.5b'});
+      final m = await manager(runtime);
+      expect(runtime.installed, isEmpty);
+      expect(m.activeTutor, isNull);
+    });
+
     test('falls back to any installed tutor', () async {
       final m = await manager(FakeRuntime(installed: {'qwen2.5-0.5b'}));
       expect(m.activeTutor?.id, 'qwen2.5-0.5b');
@@ -149,7 +158,7 @@ void main() {
       expect(await m.download('qwen2.5-0.5b'), isTrue);
       expect(m.selectedTutor.id, 'qwen2.5-0.5b');
       // Once the chosen one is here, another download does not take over.
-      expect(await m.download('qwen2.5-1.5b'), isTrue);
+      expect(await m.download('sprichst-tutor-1.5b'), isTrue);
       expect(m.selectedTutor.id, 'qwen2.5-0.5b');
     });
 
@@ -171,13 +180,13 @@ void main() {
 
   group('on-device repository', () {
     test('chat runs on the active tutor', () async {
-      final runtime = FakeRuntime(installed: {'qwen2.5-1.5b'})
+      final runtime = FakeRuntime(installed: {'sprichst-tutor-1.5b'})
         ..reply =
             '{"reply":"Hallo!","correction":"","explanation":"","followUp":"Wie geht es dir?"}';
       final repo = OnDeviceAIRepository(await manager(runtime));
       final reply = await repo.chat('Hallo', context);
       expect(reply.reply, 'Hallo!');
-      expect(runtime.calls, ['generate:qwen2.5-1.5b']);
+      expect(runtime.calls, ['generate:sprichst-tutor-1.5b']);
     });
 
     test('says what to download when nothing is installed', () async {

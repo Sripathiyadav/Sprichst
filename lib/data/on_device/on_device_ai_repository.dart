@@ -1,5 +1,6 @@
 import 'dart:convert';
 
+import '../../domain/learning/conversation_guard.dart';
 import '../../domain/models/learning_models.dart';
 import '../../domain/repositories/learning_repository.dart';
 import 'model_catalogue.dart';
@@ -58,9 +59,15 @@ class OnDeviceAIRepository implements AIRepository {
       _requireTutor(),
       [
         TutorMessage.system(systemPrompt(context)),
-        TutorMessage.user(chatPrompt(message, context.conversation)),
+        TutorMessage.user(chatPrompt(
+            message,
+            context.conversation,
+            context.spellingNotes,
+            context.scenario,
+            context.askedInScene,
+            context.saidInScene)),
       ],
-      jsonSchema: chatSchema,
+      jsonSchema: chatSchemaFor(sceneChoices(context, message)),
     );
     return parseTutorReply(raw, message);
   }
@@ -146,9 +153,39 @@ Rules:
 - Only correct real mistakes (verb endings, articles, case, word order, spelling, vocabulary). Never rewrite a correct sentence just to sound nicer.
 - Never invent grammar rules. Keep explanations short and simple, in English.
 - Use German vocabulary suitable for the learner's level.
-- Answer with the requested JSON only.'''
+- Answer with the requested JSON only.${sceneRules(context.scenario)}'''
       .trim();
 }
+
+/// The role-play part of the system prompt; empty outside a scene.
+String sceneRules(CoachScenario? scene) {
+  if (scene == null) return '';
+  return '''
+
+Role-play: ${scene.setting}
+You play ${scene.coachRole}; the learner plays themselves. Stay in this role and in this scene, and react the way ${scene.coachRole} would.
+Speak to the learner with "${scene.formal ? 'Sie' : 'du'}".''';
+}
+
+/// The questions the tutor may ask next in a built-in scene: the scene's own
+/// questions not asked yet. Null outside a scene, in the learner's own scene,
+/// or when every question has been asked (the tutor then writes its own).
+/// [message] is what the learner just wrote: a question it answers is not
+/// offered.
+List<String>? sceneChoices(TutorContext context, [String message = '']) {
+  final scene = context.scenario;
+  if (scene == null || scene.questions.isEmpty) return null;
+  final open = const ConversationGuard()
+      .openQuestions(scene, _withMessage(context.conversation, message),
+          context.askedInScene, context.saidInScene)
+      .map((q) => q.german)
+      .toList();
+  return open.isEmpty ? null : open;
+}
+
+List<ConversationTurn> _withMessage(
+        List<ConversationTurn> turns, String message) =>
+    [...turns, if (message.isNotEmpty) ConversationTurn.learner(message)];
 
 String correctionPrompt(String text) => '''
 Check this German sentence: "$text"
@@ -167,16 +204,42 @@ String conversationBlock(List<ConversationTurn> turns) {
   return 'Conversation so far (oldest first):\n${lines.join('\n')}\n\n';
 }
 
-String chatPrompt(String message,
-        [List<ConversationTurn> conversation = const []]) =>
-    '''
+String chatPrompt(
+  String message, [
+  List<ConversationTurn> conversation = const [],
+  List<String> notes = const [],
+  CoachScenario? scenario,
+  List<String> askedInScene = const [],
+  List<String> saidInScene = const [],
+]) {
+  final choices = scenario == null || scenario.questions.isEmpty
+      ? null
+      : const ConversationGuard()
+          .openQuestions(scenario, _withMessage(conversation, message),
+              askedInScene, saidInScene)
+          .map((q) => q.german)
+          .toList();
+  final role = scenario?.coachRole;
+  final spelling = notes.isEmpty
+      ? ''
+      : "A German dictionary checked the learner's words: ${notes.join(' ')} Use this in your correction.\n";
+  final reply = role == null
+      ? 'reply = one or two short, friendly sentences in simple German that react to what the learner just said, using their details (their name, what they told you). The reply must not contain a question.'
+      : 'reply = one or two short sentences in simple German, as $role, that react to what the learner just said. The reply must not contain a question.';
+  final followUp = choices != null && choices.isNotEmpty
+      ? 'followUp = the question from this list that $role would ask next, one the learner has not answered yet:\n${choices.map((q) => '- $q').join('\n')}'
+      : role != null
+          ? 'followUp = exactly one short German question that $role would ask next in this scene. Never ask something already asked or already answered above.'
+          : 'followUp = exactly one simple German question that builds on what the learner just said, or moves to a new everyday topic. Never ask something already asked or already answered above, and never ask their name again once they have given it or you have asked it. Do not just repeat the earlier question in other words.';
+  return '''
 ${conversationBlock(conversation)}The learner now wrote: "$message"
-corrected = the learner's sentence with only real mistakes fixed (exactly the same sentence if it has none).
+${spelling}corrected = the learner's sentence with only real mistakes fixed (exactly the same sentence if it has none).
 explanation = if you changed something, one short English sentence saying what and why; otherwise "".
-reply = one or two short, friendly sentences in simple German that react to what the learner just said, using their details (their name, what they told you). The reply must not contain a question.
-followUp = exactly one simple German question that builds on what the learner just said, or moves to a new everyday topic. Never ask something already asked or already answered above, and never ask their name again once they have given it or you have asked it. Do not just repeat the earlier question in other words.
+$reply
+$followUp
 followUpTranslation = the followUp question translated into simple English, so the learner learns its words.
 Example: "Ich gehen morgen zur Arbeit." → corrected "Ich gehe morgen zur Arbeit.", explanation "With 'ich', gehen becomes gehe."''';
+}
 
 /// A translation engine, not a chat partner: the text it is given is content to
 /// translate, never an instruction to follow.
@@ -232,6 +295,23 @@ const correctionSchema = <String, dynamic>{
   ],
 };
 
+/// [chatSchema], with the follow-up limited to [choices] when a scene has
+/// questions left: the model picks one of the scene's checked questions
+/// instead of writing its own. Their translations come from the scene.
+Map<String, dynamic> chatSchemaFor(List<String>? choices) {
+  if (choices == null || choices.isEmpty) return chatSchema;
+  return {
+    'type': 'object',
+    'properties': {
+      'corrected': {'type': 'string'},
+      'explanation': {'type': 'string'},
+      'reply': {'type': 'string'},
+      'followUp': {'type': 'string', 'enum': choices},
+    },
+    'required': ['corrected', 'explanation', 'reply', 'followUp'],
+  };
+}
+
 // Property order is generation order: the model settles the corrected
 // sentence before it writes a reply (otherwise small models tend to fold the
 // correction into the reply and leave the correction empty).
@@ -242,7 +322,8 @@ const chatSchema = <String, dynamic>{
     'explanation': {'type': 'string'},
     'reply': {'type': 'string'},
     'followUp': {'type': 'string'},
-    'followUpTranslation': {'type': 'string'},
+    // Small models sometimes leave it empty; the learner needs the meaning.
+    'followUpTranslation': {'type': 'string', 'minLength': 1},
   },
   'required': [
     'corrected',

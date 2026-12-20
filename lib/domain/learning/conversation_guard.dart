@@ -19,7 +19,21 @@ class ConversationGuard {
     TutorReply reply,
     List<ConversationTurn> history, {
     required String level,
+    CoachScenario? scenario,
+    List<String> askedInScene = const [],
+    List<String> saidInScene = const [],
   }) {
+    reply = TutorReply(
+      reply: withoutPlaceholderName(reply.reply),
+      correction: reply.correction,
+      explanation: reply.explanation,
+      followUp: withoutPlaceholderName(reply.followUp),
+      followUpTranslation: reply.followUpTranslation,
+    );
+    if (scenario != null && scenario.questions.isNotEmpty) {
+      return _inScene(
+          reply, history, scenario, level, askedInScene, saidInScene);
+    }
     final sentences = _sentences(reply.reply);
     final statements = [
       for (final s in sentences)
@@ -46,7 +60,14 @@ class ConversationGuard {
     // The model translated its own question; a question taken from our list
     // brings its own translation. Any other chosen question has none.
     String translation;
-    if (chosen == null) {
+    if (chosen == null && scenario != null) {
+      // A learner's own scene: an everyday starter ("Was trinkst du gern?")
+      // would leave the scene, so close it politely instead.
+      chosen = _closing(scenario);
+      translation = scenario.formal
+          ? 'Can I do anything else for you?'
+          : 'And otherwise, what is new?';
+    } else if (chosen == null) {
       chosen = _fallback(level, asked, nameKnown, history);
       translation = translationOf(chosen);
     } else if (chosen == reply.followUp.trim()) {
@@ -63,6 +84,101 @@ class ConversationGuard {
       followUpTranslation: translation,
     );
   }
+
+  // Small models address the learner as the app ("Sprichst") or leave a
+  // template slot such as "[learner's name]".
+  static final _placeholderName = RegExp(
+      r",?\s*(\bSprichst\b(?!\s+\p{L})|\[[^\]]*name[^\]]*\])(?=\s*[!?.,]|\s*$)",
+      caseSensitive: false,
+      unicode: true);
+
+  /// [text] without a made-up form of address.
+  static String withoutPlaceholderName(String text) =>
+      text.replaceAll(_placeholderName, '');
+
+  /// The scene's questions not yet asked, in the scene's order.
+  List<ScenarioQuestion> openQuestions(
+      CoachScenario scenario, List<ConversationTurn> history,
+      [List<String> askedInScene = const [],
+      List<String> saidInScene = const []]) {
+    final asked = askedQuestions([
+      ...history,
+      for (final q in askedInScene) ConversationTurn.tutor(q),
+    ]);
+    final askedKeys = {for (final a in asked) _key(a)};
+    final said = [
+      ...saidInScene,
+      for (final t in history)
+        if (t.fromLearner) t.text,
+    ].join('\n');
+    return [
+      for (final q in scenario.questions)
+        if (!q.answeredIn(said))
+          // Scene questions are fixed text, so the same question is the same
+          // words; a near match ("Wann möchten Sie fahren?" after the opener
+          // "Wohin möchten Sie fahren?") is a different question. Compare the
+          // question sentence itself: a lead-in ("Wir haben heute Kuchen.")
+          // is said once and never asked.
+          if (!askedKeys.contains(_key(_sentences(q.german).last))) q,
+    ];
+  }
+
+  /// In a built-in scene the question must be one of the scene's own: the
+  /// model's choice when it is one that is still open, else the next open one.
+  /// When all have been asked, the model's own question is kept if it is new.
+  TutorReply _inScene(
+      TutorReply reply,
+      List<ConversationTurn> history,
+      CoachScenario scenario,
+      String level,
+      List<String> askedInScene,
+      List<String> saidInScene) {
+    final open = openQuestions(scenario, history, askedInScene, saidInScene);
+    final picked = scenario.questionFor(reply.followUp);
+    final ScenarioQuestion? chosen =
+        picked != null && open.any((q) => q.german == picked.german)
+            ? picked
+            : (open.isEmpty ? null : open.first);
+    if (chosen == null) {
+      // Every scene question is asked or answered: keep the model's own
+      // question if it is new, else close the scene rather than jump to an
+      // unrelated everyday topic.
+      final own = reply.followUp.trim();
+      final asked = askedQuestions([
+        ...history,
+        for (final q in askedInScene) ConversationTurn.tutor(q),
+      ]);
+      final fresh = own.endsWith('?') && !repeats(own, asked, nameKnown: true);
+      return TutorReply(
+        reply: [
+          for (final s in _sentences(reply.reply))
+            if (!s.endsWith('?')) s,
+        ].join(' '),
+        correction: reply.correction,
+        explanation: reply.explanation,
+        followUp: fresh ? own : _closing(scenario),
+        followUpTranslation: fresh
+            ? reply.followUpTranslation.trim()
+            : (scenario.formal
+                ? 'Can I do anything else for you?'
+                : 'And otherwise, what is new?'),
+      );
+    }
+    return TutorReply(
+      reply: [
+        for (final s in _sentences(reply.reply))
+          if (!s.endsWith('?')) s,
+      ].join(' '),
+      correction: reply.correction,
+      explanation: reply.explanation,
+      followUp: chosen.german,
+      followUpTranslation: chosen.english,
+    );
+  }
+
+  static String _closing(CoachScenario scene) => scene.formal
+      ? 'Kann ich sonst noch etwas für Sie tun?'
+      : 'Und sonst, was gibt es Neues?';
 
   /// The English for one of [conversationStarters]; empty for any other text.
   static String translationOf(String question) {
@@ -141,6 +257,11 @@ class ConversationGuard {
     if (upper.contains('A1') && !upper.contains('PRE')) return 1;
     return 0;
   }
+
+  static String _key(String s) => s
+      .toLowerCase()
+      .replaceAll(RegExp(r'[^\p{L}\p{N}]+', unicode: true), ' ')
+      .trim();
 
   static final _split = RegExp(r'(?<=[.!?…])\s+');
 

@@ -66,7 +66,8 @@ class CloudAIRepository implements AIRepository {
     final text = sanitizeText(message);
     final raw = await _complete(
       '${systemPrompt(context)}\n$_jsonShapeChat',
-      chatPrompt(text, context.conversation),
+      chatPrompt(text, context.conversation, context.spellingNotes,
+          context.scenario, context.askedInScene, context.saidInScene),
     );
     return parseTutorReply(raw, text);
   }

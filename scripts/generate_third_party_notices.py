@@ -90,6 +90,7 @@ STATIC = """\
 | Flutter engine and CanvasKit (web build) | BSD-3-Clause | Served from our own origin |
 | Material Icons (Flutter SDK) | Apache-2.0 | |
 | App icon, orbit mark and artwork | Project-owned | assets/brand/, written to every platform by scripts/make_app_icons.py |
+| German word list (assets/dictionary/de_words.txt.gz) | CC BY-SA 4.0 (and GFDL) | Word forms from Wiktionary (wiktionary.org), via kaikki.org, used by the coach's spell check. Built by scripts/build_german_words.py; the list is shared under the same licence |
 
 ## AI models and voices (downloaded on request, not bundled)
 
@@ -97,6 +98,8 @@ STATIC = """\
 |---|---|---|
 | Qwen2.5 0.5B and 1.5B Instruct | Apache-2.0 | huggingface.co/Qwen |
 | Gemma 3 1B and 4B (unsloth GGUF builds) | Gemma Terms of Use and Prohibited Use Policy | huggingface.co/unsloth |
+| Gemma 4 E2B and E4B | Apache-2.0 | huggingface.co/google |
+| Sprichst tutor (Gemma 4 fine-tune, trained partly on the MERLIN learner corpus by Boyd et al., 2014) | CC BY-SA 4.0 | huggingface.co/sripathi-yadav |
 | Whisper tiny and base (sherpa-onnx builds) | MIT | huggingface.co/csukuangfj |
 | Piper German voices Thorsten, Kerstin | CC0 1.0 | huggingface.co/rhasspy/piper-voices |
 | Piper German voices Ramona, Karlsson, Eva | M-AILABS open data | huggingface.co/rhasspy/piper-voices |

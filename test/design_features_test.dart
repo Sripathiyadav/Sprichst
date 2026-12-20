@@ -5,7 +5,6 @@ import 'package:sprichst/app/app_controller.dart';
 import 'package:sprichst/domain/learning/exercise_evaluator.dart';
 import 'package:sprichst/domain/learning/study_time.dart';
 import 'package:sprichst/domain/models/learning_models.dart';
-import 'package:sprichst/features/ai_coach/ai_coach_view.dart';
 
 import 'support/fakes.dart';
 
@@ -138,23 +137,55 @@ void main() {
     expect(find.byKey(const ValueKey('other-level-note')), findsNothing);
   });
 
-  testWidgets('a coach situation starts the conversation', (tester) async {
+  testWidgets('a coach scene opens with the coach\'s line and can be ended',
+      (tester) async {
     await _pump(tester, _learner());
     await tester.tap(find.text('Coach').last);
     await tester.pumpAndSettle();
-    // Close the first-visit guide above the situations.
+    // Close the first-visit guide above the scenes.
     await tester.ensureVisible(find.text('Got it'));
     await tester.pumpAndSettle();
     await tester.tap(find.text('Got it'));
     await tester.pumpAndSettle();
-    expect(find.text('OR PICK A SITUATION'), findsOneWidget);
-    final cafe = coachSituations.first;
-    final chip = find.byKey(ValueKey('situation-${cafe.label}'));
+    expect(find.text('OR PLAY A SCENE'), findsOneWidget);
+    final cafe = builtInScenarios.first;
+    final chip = find.byKey(ValueKey('scenario-${cafe.id}'));
     await tester.ensureVisible(chip);
     await tester.pumpAndSettle();
     await tester.tap(chip);
     await tester.pumpAndSettle();
-    expect(find.text(cafe.opener), findsOneWidget);
-    expect(find.text('OR PICK A SITUATION'), findsNothing);
+    expect(find.text(cafe.opener!), findsOneWidget);
+    expect(find.text(cafe.openerEnglish!), findsOneWidget);
+    expect(find.text('OR PLAY A SCENE'), findsNothing);
+
+    await tester.tap(find.byKey(const ValueKey('end-scene')));
+    await tester.pumpAndSettle();
+    expect(find.text(cafe.opener!), findsNothing);
+    expect(find.text('OR PLAY A SCENE'), findsOneWidget);
+  });
+
+  testWidgets('the learner can describe their own scene', (tester) async {
+    await _pump(tester, _learner());
+    await tester.tap(find.text('Coach').last);
+    await tester.pumpAndSettle();
+    await tester.ensureVisible(find.text('Got it'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Got it'));
+    await tester.pumpAndSettle();
+    final chip = find.byKey(const ValueKey('scenario-custom'));
+    await tester.ensureVisible(chip);
+    await tester.pumpAndSettle();
+    await tester.tap(chip);
+    await tester.pumpAndSettle();
+    await tester.enterText(find.byKey(const ValueKey('scene-setting')),
+        'I return a broken phone to a shop');
+    await tester.enterText(
+        find.byKey(const ValueKey('scene-role')), 'the shop assistant');
+    await tester.pump();
+    await tester.tap(find.byKey(const ValueKey('scene-start')));
+    await tester.pumpAndSettle();
+    expect(find.text('I return a broken phone to a shop'), findsOneWidget);
+    expect(find.textContaining('The coach plays the shop assistant'),
+        findsOneWidget);
   });
 }

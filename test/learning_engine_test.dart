@@ -76,6 +76,30 @@ void main() {
           contains('masculine'));
     });
 
+    test('word-order tiles accept another order whatever their capital', () {
+      const story = Exercise(
+        id: 'story_x',
+        kind: ExerciseKind.wordOrder,
+        prompt: 'Build: Yesterday I found a wallet.',
+        options: ['ein', 'Gestern', 'ich', 'fand', 'Portemonnaie'],
+        answer: 'Gestern fand ich ein Portemonnaie',
+        alternatives: ['Ich fand gestern ein Portemonnaie'],
+        explanation: 'Verb second.',
+        skills: ['word_order'],
+      );
+      // The tiles read "ich" and "Gestern" wherever the learner puts them.
+      expect(
+          evaluator
+              .evaluate(story, 'ich fand Gestern ein Portemonnaie')
+              .isCorrect,
+          isTrue);
+      expect(
+          evaluator
+              .evaluate(story, 'fand ich Gestern ein Portemonnaie')
+              .isCorrect,
+          isFalse);
+    });
+
     test('rejects wrong answers and reveals the correct one', () {
       final result = evaluator.evaluate(_article, 'die');
       expect(result.isCorrect, isFalse);
@@ -106,10 +130,10 @@ void main() {
     test('groups lessons into units by level and title', () {
       expect(curriculum.units.map((u) => u.title).take(5), [
         'First steps',
-        'Daily life',
-        'Sentences',
-        'People and things',
-        'Numbers and time'
+        'Letters and sounds',
+        'Numbers and time',
+        'About me',
+        'Family and people'
       ]);
       expect(curriculum.units.first.lessons, hasLength(3));
     });
@@ -118,8 +142,8 @@ void main() {
       expect(
           curriculum.levelProgress(
               CefrLevel.preA1, (id) => id == 'pre_a1_greetings'),
-          closeTo(1 / 3, 1e-9));
-      expect(curriculum.levelProgress(CefrLevel.c1, (_) => true), 0);
+          closeTo(1 / 100, 1e-9));
+      expect(curriculum.levelProgress(CefrLevel.c1, (_) => true), 1);
     });
 
     test('finds the first incomplete lesson, staying on the last when done',

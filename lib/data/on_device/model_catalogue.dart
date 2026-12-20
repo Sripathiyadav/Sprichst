@@ -86,25 +86,25 @@ const tutorModels = <OnDeviceModel>[
     ],
   ),
   OnDeviceModel(
-    id: 'qwen2.5-1.5b',
+    id: 'sprichst-tutor-1.5b',
     kind: ModelKind.tutor,
-    label: 'Better (Qwen2.5 1.5B)',
+    label: 'Better (Sprichst tutor 1.5B)',
     description:
-        'Clearly better German explanations. Best on phones with 6 GB of memory or more.',
+        'Qwen2.5 1.5B trained on Sprichst lessons: fixes real mistakes and leaves correct German alone. Best on phones with 6 GB of memory or more.',
     license: 'Apache 2.0',
     minRamMb: 4096,
     files: [
       ModelFile(
-          '$_hf/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/91cad51170dc346986eccefdc2dd33a9da36ead9/qwen2.5-1.5b-instruct-q4_k_m.gguf',
+          '$_hf/sripathi-yadav/sprichst-tutor-qwen2.5-1.5b-gguf/resolve/5254ceaff2c2ef4cbe0ea801475138026f667011/sprichst-tutor-qwen2.5-1.5b-q4_k_m.gguf',
           'model.gguf',
-          1117320736,
-          '6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e'),
+          986048288,
+          'e1f3606fbd0b060b24d4c8f3e563f6df1201b2559ce04152a8ccf640b3943e85'),
     ],
   ),
   OnDeviceModel(
     id: 'gemma-3-4b',
     kind: ModelKind.tutor,
-    label: 'Best (Gemma 3 4B)',
+    label: 'Large (Gemma 3 4B)',
     description:
         'The most capable tutor that fits on a phone. Needs a recent high-end phone with 8 GB of memory.',
     license: 'Gemma terms of use',
@@ -117,9 +117,59 @@ const tutorModels = <OnDeviceModel>[
           '04a43a22e8d2003deda5acc262f68ec1005fa76c735a9962a8c77042a74a7d19'),
     ],
   ),
+  OnDeviceModel(
+    id: 'sprichst-tutor-gemma4-small',
+    kind: ModelKind.tutor,
+    label: 'Sprichst tutor Small (Gemma 4 E2B)',
+    description:
+        'Our tutor in one 3.4 GB file for phones with 6 to 8 GB of memory. Makes more mistakes than the Large tutor.',
+    license: 'Apache 2.0 (Gemma 4); tutor training CC BY-SA 4.0',
+    minRamMb: 6144,
+    files: [
+      ModelFile(
+          '$_hf/sripathi-yadav/sprichst-tutor-gemma4-gguf/resolve/$_tutorCommit/sprichst-tutor-gemma4-e2b-q4_k_m.gguf',
+          'model.gguf',
+          3426663872,
+          '6171d674e5ceced37892ca73eff70b81958376cf97fe8c938be34a89bcb25824'),
+    ],
+  ),
+  OnDeviceModel(
+    id: 'sprichst-tutor-gemma4',
+    kind: ModelKind.tutor,
+    label: 'Sprichst tutor Large (Gemma 4 E4B)',
+    description:
+        'Our tutor in one 5.3 GB file: plays scenes, explains mistakes and answers questions about German. Needs a flagship phone with 12 GB of memory.',
+    license: 'Apache 2.0 (Gemma 4); tutor training CC BY-SA 4.0',
+    minRamMb: 11264,
+    files: [
+      ModelFile(
+          '$_hf/sripathi-yadav/sprichst-tutor-gemma4-gguf/resolve/$_largeCommit/sprichst-tutor-gemma4-e4b-q4_k_m.gguf',
+          'model.gguf',
+          5331575232,
+          '0286f02292889ff1c7f44e0bed9ae95e7b08ad3d06378a0fd4a64c2a5e2252ca'),
+    ],
+  ),
 ];
 
+/// The commits of the tutor files on Hugging Face.
+const _largeCommit = 'e02f6cd36ab166788de039117e787312476e9bdb';
+const _tutorCommit = '5a616d61c386dced7c6d5e13acb3178e967e6f95';
+
 /// Whisper models for understanding what the learner says.
+/// Models the app no longer offers. Their folders are deleted on start so an
+/// old download does not keep using storage; only the id matters here.
+const retiredModels = <OnDeviceModel>[
+  OnDeviceModel(
+    id: 'qwen2.5-1.5b',
+    kind: ModelKind.tutor,
+    label: 'Better (Qwen2.5 1.5B)',
+    description: '',
+    license: 'Apache 2.0',
+    minRamMb: 4096,
+    files: [],
+  ),
+];
+
 const speechRecognitionModels = <OnDeviceModel>[
   OnDeviceModel(
     id: 'whisper-tiny',
@@ -220,7 +270,8 @@ OnDeviceModel? findModel(String id) {
 /// that leaves the OS and app enough room. Null RAM (unknown) gets Balanced.
 OnDeviceModel recommendedTutor(int? ramMb) {
   if (ramMb == null) return tutorModels[1];
-  if (ramMb >= 7168) return tutorModels[3];
+  if (ramMb >= 11264) return tutorModels[5];
+  if (ramMb >= 6144) return tutorModels[4];
   if (ramMb >= 5120) return tutorModels[2];
   if (ramMb >= 3072) return tutorModels[1];
   return tutorModels[0];

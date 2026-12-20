@@ -56,6 +56,9 @@ class ModelManager extends ChangeNotifier {
       ]) {
         if (await runtime.isInstalled(model)) _installed.add(model.id);
       }
+      for (final model in retiredModels) {
+        await runtime.delete(model);
+      }
     } catch (_) {
       // No storage or plugins (e.g. tests): treat as nothing installed.
     }

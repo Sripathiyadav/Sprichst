@@ -52,8 +52,12 @@ void main() {
         if (looksLikeNoun && word.article == null) {
           // Allowed exceptions: weekdays handled with articles, adverbs, etc.
           expect(
-            const {'Hallo', 'Tschüss', 'Danke', 'Bitte', 'Guten Morgen'}
-                .contains(word.german),
+            const {
+              'Hallo', 'Tschüss', 'Danke', 'Bitte', 'Guten Morgen',
+              // Pronouns, an interjection and countries used without one.
+              'Sie', 'Letzteres', 'Entschuldigung!', 'Deutschland',
+              'Österreich',
+            }.contains(word.german),
             isTrue,
             reason: '${word.id} looks like a noun with no article',
           );

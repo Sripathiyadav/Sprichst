@@ -273,5 +273,16 @@ class HttpAIRepository implements AIRepository {
             max: InputLimits.vocabulary, maxLength: InputLimits.short),
         'recent_mistakes': sanitizeList(context.recentMistakes,
             max: InputLimits.mistakes, maxLength: InputLimits.medium),
+        if (context.scenario != null)
+          'scenario': {
+            'setting': sanitizeText(context.scenario!.setting,
+                maxLength: InputLimits.medium),
+            'coach_role': sanitizeText(context.scenario!.coachRole,
+                maxLength: InputLimits.medium),
+            'formal': context.scenario!.formal,
+          },
+        if (context.spellingNotes.isNotEmpty)
+          'spelling_notes': sanitizeList(context.spellingNotes,
+              max: InputLimits.mistakes, maxLength: InputLimits.medium),
       };
 }

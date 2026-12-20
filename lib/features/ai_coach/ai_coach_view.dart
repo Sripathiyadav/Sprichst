@@ -108,18 +108,30 @@ class _AICoachViewState extends ConsumerState<AICoachView> {
                 child: ListView(
                   controller: _scroll,
                   children: [
-                    if (_messages.isEmpty)
+                    if (_messages.isEmpty && app.scenario == null)
                       CoachIntroCard(onOpenSettings: _openSettings),
                     const _ProviderChip(),
                     const SizedBox(height: AppSpacing.sm),
                     const WebAiNotice(),
                     const _OfflineSetupBanner(),
-                    if (_messages.isEmpty)
+                    if (app.scenario != null)
+                      Padding(
+                        padding: const EdgeInsets.only(bottom: AppSpacing.md),
+                        child: _SceneBanner(
+                          scenario: app.scenario!,
+                          onEnd: _sending ? null : _endScenario,
+                        ),
+                      ),
+                    if (_messages.isEmpty && app.scenario == null)
                       _CoachEmptyState(
                         onVoiceMode: _openVoiceMode,
-                        onSituation: _sending || _recording || _transcribing
+                        onScenario: _sending || _recording || _transcribing
                             ? null
-                            : _startSituation,
+                            : _startScenario,
+                        onCustomScenario:
+                            _sending || _recording || _transcribing
+                                ? null
+                                : _createScenario,
                       )
                     else
                       for (final message in _messages)
@@ -281,11 +293,38 @@ class _AICoachViewState extends ConsumerState<AICoachView> {
     });
   }
 
-  /// Starts a conversation from one of the suggested situations: the learner's
-  /// opening line is sent as if they had typed it.
-  void _startSituation(CoachSituation situation) {
-    _text.text = situation.opener;
-    _send();
+  /// Starts a role-play: the coach takes its part and, in a built-in scene,
+  /// opens with its first line. A learner's own scene starts with their line.
+  void _startScenario(CoachScenario scenario) {
+    ref.read(appControllerProvider).startScenario(scenario);
+    setState(() {
+      _messages.clear();
+      final opener = scenario.opener;
+      if (opener != null) {
+        _messages.add(_Message(
+          text: opener,
+          kind: _Kind.tutor,
+          translation: scenario.openerEnglish,
+        ));
+      }
+    });
+  }
+
+  void _endScenario() {
+    ref.read(appControllerProvider).endScenario();
+    setState(_messages.clear);
+  }
+
+  /// Asks the learner for their own scene, then starts it.
+  Future<void> _createScenario() async {
+    final scenario = await showModalBottomSheet<CoachScenario>(
+      context: context,
+      isScrollControlled: true,
+      showDragHandle: true,
+      builder: (_) => const _CustomScenarioSheet(),
+    );
+    if (!mounted || scenario == null) return;
+    _startScenario(scenario);
   }
 
   /// Opens the hands-free conversation and keeps what was said in the chat.
@@ -675,35 +714,18 @@ class _OfflineSetupBanner extends ConsumerWidget {
   }
 }
 
-/// A conversation to start with one tap: the label, and the learner's first
-/// line in German.
-class CoachSituation {
-  const CoachSituation(this.label, this.opener);
-
-  final String label;
-  final String opener;
-}
-
-const coachSituations = <CoachSituation>[
-  CoachSituation(
-      'At the café', 'Hallo! Ich möchte gern einen Kaffee bestellen.'),
-  CoachSituation(
-      'Introduce yourself', 'Hallo! Ich möchte mich kurz vorstellen.'),
-  CoachSituation('Weekend plans',
-      'Ich möchte über meine Pläne für das Wochenende sprechen.'),
-  CoachSituation(
-      'At the doctor’s', 'Guten Tag, ich habe heute einen Termin beim Arzt.'),
-  CoachSituation(
-      'Flat viewing', 'Guten Tag, ich komme wegen der Wohnungsbesichtigung.'),
-];
-
 class _CoachEmptyState extends StatelessWidget {
-  const _CoachEmptyState({required this.onVoiceMode, this.onSituation});
+  const _CoachEmptyState({
+    required this.onVoiceMode,
+    this.onScenario,
+    this.onCustomScenario,
+  });
 
   final VoidCallback onVoiceMode;
 
   /// Null while a message is on its way.
-  final ValueChanged<CoachSituation>? onSituation;
+  final ValueChanged<CoachScenario>? onScenario;
+  final VoidCallback? onCustomScenario;
 
   @override
   Widget build(BuildContext context) {
@@ -720,7 +742,16 @@ class _CoachEmptyState extends StatelessWidget {
         ),
         Align(
           alignment: Alignment.centerLeft,
-          child: Text('OR PICK A SITUATION', style: theme.textTheme.labelSmall),
+          child: Text('OR PLAY A SCENE', style: theme.textTheme.labelSmall),
+        ),
+        const SizedBox(height: AppSpacing.xxs),
+        Align(
+          alignment: Alignment.centerLeft,
+          child: Text(
+            'The coach plays the other person and corrects you as you go.',
+            style: theme.textTheme.bodySmall
+                ?.copyWith(color: context.tokens.inkMuted),
+          ),
         ),
         const SizedBox(height: AppSpacing.sm),
         Align(
@@ -729,19 +760,152 @@ class _CoachEmptyState extends StatelessWidget {
             spacing: AppSpacing.xs,
             runSpacing: AppSpacing.xs,
             children: [
-              for (final situation in coachSituations)
+              for (final scenario in builtInScenarios)
                 ActionChip(
-                  key: ValueKey('situation-${situation.label}'),
-                  label: Text(situation.label),
-                  tooltip: situation.opener,
-                  onPressed: onSituation == null
-                      ? null
-                      : () => onSituation!(situation),
+                  key: ValueKey('scenario-${scenario.id}'),
+                  label: Text(scenario.title),
+                  tooltip: 'The coach plays ${scenario.coachRole}',
+                  onPressed:
+                      onScenario == null ? null : () => onScenario!(scenario),
                 ),
+              ActionChip(
+                key: const ValueKey('scenario-custom'),
+                avatar: const Icon(Icons.add, size: 18),
+                label: const Text('Your own scene'),
+                tooltip: 'Describe any situation to practise',
+                onPressed: onCustomScenario,
+              ),
             ],
           ),
         ),
       ],
+    );
+  }
+}
+
+/// Shows the scene the coach is playing, with a way out of it.
+class _SceneBanner extends StatelessWidget {
+  const _SceneBanner({required this.scenario, this.onEnd});
+
+  final CoachScenario scenario;
+  final VoidCallback? onEnd;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    return SoftCard(
+      color: context.softSurface,
+      child: Row(
+        children: [
+          Icon(Icons.theater_comedy_outlined, color: context.tokens.ink),
+          const SizedBox(width: AppSpacing.sm),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(scenario.title, style: theme.textTheme.titleSmall),
+                Text(
+                  scenario.opener == null
+                      ? 'The coach plays ${scenario.coachRole}. Start with your first line in German.'
+                      : 'The coach plays ${scenario.coachRole}. Answer in German.',
+                  style: theme.textTheme.bodySmall
+                      ?.copyWith(color: context.tokens.inkMuted),
+                ),
+              ],
+            ),
+          ),
+          TextButton(
+            key: const ValueKey('end-scene'),
+            onPressed: onEnd,
+            child: const Text('End scene'),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// The learner describes their own scene: what is happening and, if they
+/// like, who the coach should be.
+class _CustomScenarioSheet extends StatefulWidget {
+  const _CustomScenarioSheet();
+
+  @override
+  State<_CustomScenarioSheet> createState() => _CustomScenarioSheetState();
+}
+
+class _CustomScenarioSheetState extends State<_CustomScenarioSheet> {
+  final _setting = TextEditingController();
+  final _role = TextEditingController();
+
+  @override
+  void dispose() {
+    _setting.dispose();
+    _role.dispose();
+    super.dispose();
+  }
+
+  void _start() {
+    final setting = sanitizeText(_setting.text, maxLength: InputLimits.medium);
+    if (setting.isEmpty) return;
+    final role = sanitizeText(_role.text, maxLength: InputLimits.short);
+    Navigator.of(context).pop(CoachScenario.custom(setting, coachRole: role));
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    return Padding(
+      padding: EdgeInsets.fromLTRB(AppSpacing.lg, 0, AppSpacing.lg,
+          AppSpacing.lg + MediaQuery.viewInsetsOf(context).bottom),
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Text('Your own scene', style: theme.textTheme.titleLarge),
+          const SizedBox(height: AppSpacing.xs),
+          Text(
+            'Describe a situation you want to practise, in English or German. The coach plays the other person.',
+            style: theme.textTheme.bodyMedium,
+          ),
+          const SizedBox(height: AppSpacing.md),
+          TextField(
+            key: const ValueKey('scene-setting'),
+            controller: _setting,
+            autofocus: true,
+            minLines: 2,
+            maxLines: 4,
+            inputFormatters: [
+              LengthLimitingTextInputFormatter(InputLimits.medium),
+            ],
+            onChanged: (_) => setState(() {}),
+            decoration: const InputDecoration(
+              labelText: 'The situation',
+              hintText: 'e.g. I return a broken phone to a shop',
+            ),
+          ),
+          const SizedBox(height: AppSpacing.sm),
+          TextField(
+            key: const ValueKey('scene-role'),
+            controller: _role,
+            inputFormatters: [
+              LengthLimitingTextInputFormatter(InputLimits.short),
+            ],
+            textInputAction: TextInputAction.done,
+            onSubmitted: (_) => _start(),
+            decoration: const InputDecoration(
+              labelText: 'Who the coach plays (optional)',
+              hintText: 'e.g. the shop assistant',
+            ),
+          ),
+          const SizedBox(height: AppSpacing.md),
+          FilledButton(
+            key: const ValueKey('scene-start'),
+            onPressed: _setting.text.trim().isEmpty ? null : _start,
+            child: const Text('Start scene'),
+          ),
+        ],
+      ),
     );
   }
 }
