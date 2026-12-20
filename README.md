@@ -20,7 +20,7 @@ Sprichst is a German-learning app built around a **curriculum and a learning eng
 
 | 🎯 | What you get |
 | --- | --- |
-| 📚 **Lessons** | 222 lessons from Pre-A1 to B2, 878 words, 13 dialogues, Goethe and TestDaF exam tracks |
+| 📚 **Lessons** | 454 lessons from Pre-A1 to C1, 1,495 words, 13 dialogues, Goethe and TestDaF exam tracks |
 | 🤖 **AI coach** | Chat and voice practice with corrections, reasons, and an **English translation of every question** so new words come with meanings |
 | 🧠 **Smart practice** | A deterministic planner picks the next review, weak-skill drill or lesson from *your own answers*; spaced repetition brings things back |
 | ⌨️ **Writing practice** | Type German sentences with **ä ö ü ß** keys at hand, with live feedback, speed and accuracy |
@@ -227,7 +227,7 @@ The full plan is in **[docs/DEPLOYMENT.md](docs/DEPLOYMENT.md)**. In short:
 1. ✅ App id is `com.sprichst.app` on Android, iOS and macOS, registered in Firebase. Check it is free in Play Console before the first upload; it is permanent after that.
 2. ✅ Legal fields are filled and the policies are public at `https://sprichst.app/legal/`. Have the terms read by a lawyer.
 3. 🔑 **Play App Signing fingerprints** in Firebase after the first upload, and an **Apple Developer account** for iOS and macOS.
-4. ✅ The web build is live on Firebase Hosting (`scripts/deploy_web.sh`) at [sprichst.app](https://sprichst.app), the main address. The same site also answers at [sprichst.de](https://sprichst.de), [sprichst.eu](https://sprichst.eu) and [sprichst-74bed.firebaseapp.com](https://sprichst-74bed.firebaseapp.com).
+4. ✅ The web build is live on Firebase Hosting (`scripts/deploy_web.sh`) at [sprichst.app](https://sprichst.app), the main address. The same site also answers at [sprichst.de](https://sprichst.de), [sprichst.eu](https://sprichst.eu), [sprichst-74bed.web.app](https://sprichst-74bed.web.app) and [sprichst-74bed.firebaseapp.com](https://sprichst-74bed.firebaseapp.com). The launch website is separate, at [sprichstweb.web.app](https://sprichstweb.web.app) ([Sprichst_Launch_web](https://github.com/Sripathiyadav/Sprichst_Launch_web)).
 5. ✅ **Android is live on [Google Play](https://play.google.com/store/apps/details?id=com.sprichst.app).** 🤖 Next: **TestFlight**, then the iOS launch.
 6. 💡 **Ideas after launch:** XP and a daily quest for writing practice, typing speed over time, more B1/B2 lessons, a Windows build, a translated app interface.
 

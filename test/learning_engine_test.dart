@@ -142,7 +142,8 @@ void main() {
       expect(
           curriculum.levelProgress(
               CefrLevel.preA1, (id) => id == 'pre_a1_greetings'),
-          closeTo(1 / 100, 1e-9));
+          closeTo(1 / curriculum.lessonsAt(CefrLevel.preA1).length, 1e-9));
+      expect(curriculum.levelProgress(CefrLevel.c1, (_) => false), 0);
       expect(curriculum.levelProgress(CefrLevel.c1, (_) => true), 1);
     });
 
